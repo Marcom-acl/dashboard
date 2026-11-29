@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "next_edition": "",
   "editions": [
     {
@@ -481,18 +481,55 @@
     {
       "date": "2026-11-28",
       "label": "Semaine du 2026-11-28"
+    },
+    {
+      "date": "2026-11-29",
+      "label": "Semaine du 2026-11-29"
     }
   ],
   "items": [
     {
-      "id": "2026-11-27-saaskia-web-qFsgGY",
+      "id": "2026-11-27-saaskia-web-gRkkXJ",
       "club": "4x3",
       "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "La voiture électrique pourrait jouer un rôle au service du réseau électrique, au-delà de son usage de mobilité.",
+      "badge": "SURVEILLER",
+      "content": "Présentation d'une solution complète pour gérer l'électromobilité des entreprises, du suivi des véhicules électriques à l'organisation de la recharge.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1795759672.8432.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795759672.8432.pdf",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795759063.9532.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795759063.9532.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-eyvrls",
+      "club": "4x3",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Article sur le rôle de la normalisation dans le développement d'une mobilité plus intelligente, sûre et durable.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795759100.1213.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795759100.1213.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-kAfSLR",
+      "club": "4x3",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le toolkit de la société IMS vise à promouvoir une mobilité plus durable au sein des entreprises.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795759277.1966.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795759277.1966.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-FI5bgU",
+      "club": "4x3",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Article sur les déplacements domicile-travail à vélo, en lien avec la mobilité des salariés.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795759362.8746.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795759362.8746.pdf",
       "date": "2026-11-27"
     },
     {
@@ -500,10 +537,43 @@
       "club": "4x3",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Le marché luxembourgeois des voitures électriques connaît une accélération de sa croissance.",
+      "content": "Le marché luxembourgeois des voitures électriques connaît une forte accélération selon les dernières données.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1795759590.4017.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795759590.4017.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-qFsgGY",
+      "club": "4x3",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "La voiture électrique pourrait jouer un rôle au-delà de la mobilité en contribuant à la stabilité du réseau électrique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795759672.8432.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795759672.8432.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-DOovfA",
+      "club": "4x3",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "La société Petro Center poursuit ses investissements dans les infrastructures de recharge pour véhicules électriques.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795760183.7422.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795760183.7422.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-D4aRLj",
+      "club": "4x3",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "PwC Luxembourg présente ses actions d'amélioration continue de la mobilité de ses collaborateurs.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795760558.0996.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795760558.0996.pdf",
       "date": "2026-11-27"
     },
     {
@@ -511,18 +581,29 @@
       "club": "4x3",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Article critique sur l'hybride rechargeable, présenté comme une fausse bonne idée. Catégorie ACL dans SAASKIA, mais ACL n'apparaît pas dans le titre.",
+      "content": "Analyse critique de l'hybride rechargeable, présentée comme une fausse bonne idée. Classée dans la catégorie ACL du portail, sans mention de l'ACL dans le titre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1795760800.897.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795760800.897.pdf",
       "date": "2026-11-27"
     },
     {
-      "id": "2026-11-27-saaskia-web-K5NiVv",
+      "id": "2026-11-27-saaskia-web-xzNGFd",
       "club": "4x3",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Pour les professionnels, l'électrification de la mobilité passe par la formation.",
+      "content": "40 millions d'euros d'aides distribués pour soutenir les projets d'économies d'énergie au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795761032.1321.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795761032.1321.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-K5NiVv",
+      "club": "4x3",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "L'électrification de la mobilité implique de former les professionnels, notamment les ateliers et techniciens.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1795761276.353.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795761276.353.pdf",
@@ -533,7 +614,7 @@
       "club": "4x3",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Selon Luxmobil 2025, les déplacements sont plus nombreux au Luxembourg mais plus durables.",
+      "content": "Les résultats de l'enquête Luxmobil 2025 montrent une hausse des déplacements, devenus plus durables.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1795761109.0129.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795761109.0129.pdf",
@@ -544,32 +625,10 @@
       "club": "4x3",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Panorama des solutions de mobilité pour les salariés au Luxembourg.",
+      "content": "Panorama des solutions de mobilité proposées aux salariés au Luxembourg.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1795761084.4029.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795761084.4029.pdf",
-      "date": "2026-11-27"
-    },
-    {
-      "id": "2026-11-27-saaskia-web-A2MzIH",
-      "club": "Le Quotidien",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Un projet de pôle de mobilité à Hollerich est annoncé, estimé à 280 millions d'euros.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1795761480.3804.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795761480.3804.pdf",
-      "date": "2026-11-27"
-    },
-    {
-      "id": "2026-11-27-saaskia-web-XQBoCk",
-      "club": "rtl.lu",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Important incendie rue de Beggen à Beggen, rue complètement fermée à la circulation. Catégorie ACL dans SAASKIA, mais ACL n'apparaît pas dans le titre.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1795763733.4533.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795763733.4533.pdf",
       "date": "2026-11-27"
     },
     {
@@ -577,21 +636,10 @@
       "club": "Luxemburger Wort",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Incendie de maison à Echternach avec trois blessés. Faits divers sans lien direct avec l'ACL, classé ACL par SAASKIA.",
+      "content": "Trois personnes blessées lors d'un incendie domestique à Echternach. Hors sujet mobilité, classée dans la catégorie ACL du portail sans mention de l'ACL.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1795758924.4234.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795758924.4234.pdf",
-      "date": "2026-11-27"
-    },
-    {
-      "id": "2026-11-27-saaskia-web-txPXwu",
-      "club": "infos.rtl.lu",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Important incendie rue de Beggen mobilisant les secours. Fait divers classé ACL par SAASKIA sans mention de l'ACL, possiblement lié à la fermeture de la voirie.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1795763732.1905.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795763732.1905.pdf",
       "date": "2026-11-27"
     },
     {
@@ -599,10 +647,65 @@
       "club": "RTL Télé Lëtzebuerg",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Journal télévisé RTL du 26 novembre 2026. Classé ACL par SAASKIA ; le sujet ACL éventuel est à vérifier dans le reportage.",
+      "content": "Sommaire du journal télévisé RTL du 26 novembre 2026. Contenu général, sans mention de l'ACL dans le titre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1795763755.0472.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795763755.0472.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-A2MzIH",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Projet de pôle de mobilité à Hollerich, estimé à 280 millions d'euros.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795761480.3804.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795761480.3804.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-txPXwu",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Important incendie à Beggen qui mobilise les secours, avec impact sur la circulation dans la rue de Beggen.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795763732.1905.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795763732.1905.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-XQBoCk",
+      "club": "rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Rue de Beggen entièrement fermée à la circulation suite à un grand incendie. Impact direct sur la mobilité locale.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795763733.4533.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795763733.4533.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-Swarkq",
+      "club": "today.RTL.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Rue de Beggen complètement fermée suite à un incendie majeur signalé à Beggen le jeudi soir. Impact direct sur la mobilité locale.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795763727.223.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795763727.223.pdf",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-saaskia-web-9o59XD",
+      "club": "Agefi.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le compte rendu de la BCE d'octobre fait état d'un débat sur une possible hausse des taux directeurs. Sujet économique sans lien direct avec l'ACL.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1795765722.9236.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795765722.9236.pdf",
       "date": "2026-11-27"
     },
     {
@@ -11932,16 +12035,6 @@
       "relevance": "La visibilité via les événements sportifs est une stratégie d'activation de marque efficace pour les clubs automobiles.",
       "badge": "INFO",
       "url": "https://www.tcs.ch/fr/news-events/evenements/tour-de-suisse.php"
-    },
-    {
-      "id": "2026-06-15-tcb-1",
-      "club": "Touring Belgique",
-      "category": "EU",
-      "badge": "NOTABLE",
-      "content": "AG Insurance rachète la participation de BNP Paribas Fortis (25%) dans Touring SA au 29 mai 2026, devenant l'actionnaire unique à 100%. Un programme d'investissement accompagne cette consolidation.",
-      "relevance": "Rapprochement structurel entre clubs automobiles et acteurs de l'assurance. AG Insurance contrôle désormais la totalité de la chaîne de valeur assistance + assurance en Belgique.",
-      "url": "https://newsroom.ag.be/ag-insurance-rachete-la-participation-de-bnp-paribas-fortis-dans-touring-sa",
-      "date": "2026-05-29"
     }
   ],
   "trends": [
