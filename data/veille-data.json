@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-30",
-  "next_edition": "2026-12-07",
+  "next_edition": "",
   "editions": [
     {
       "date": "2026-06-01",
@@ -493,44 +493,92 @@
   ],
   "items": [
     {
-      "id": "2026-11-30-adac-1",
-      "date": "2026-11-04",
-      "club": "ADAC",
-      "category": "EU",
-      "content": "Le permis de conduire numérique démarre fin novembre 2026 en Allemagne, intégré gratuitement à l'application officielle i-Kfz et accessible via l'identité numérique du Personalausweis ; la carte plastique reste valable et l'usage demeure facultatif (version harmonisée UE non attendue avant 2030).",
-      "relevance": "L'ACL pourrait étudier avec les autorités luxembourgeoises la faisabilité d'un équivalent numérique du permis, et se positionner comme relais d'information et d'accompagnement des membres lors d'une transition comparable.",
-      "badge": "NOTABLE",
-      "url": "https://presse.adac.de/meldungen/adac-ev/recht/der-fuehrerschein-kommt-aufs-smartphone.html"
-    },
-    {
-      "id": "2026-11-30-oeamtc-1",
-      "date": "2026-11-09",
-      "club": "ÖAMTC",
-      "category": "EU",
-      "content": "La vignette autoroutière autrichienne passera au tout-numérique dès 2027, avec une hausse de prix de 2% (106,80€ à 108,90€) au 1er janvier ; l'ÖAMTC propose dès maintenant l'achat anticipé au tarif 2026 dans ses points de vente, sans le délai de rétractation de 18 jours imposé aux achats en ligne.",
-      "relevance": "Modèle à étudier pour l'ACL : un club positionné comme point de vente privilégié d'une formalité administrative publique (vignette, immatriculation), avec un avantage commercial clair face à l'achat en ligne.",
-      "badge": "NOTABLE",
-      "url": "https://www.oeamtc.at/presse/oeamtc-vignette-2027-jetzt-erhaeltlich-kauf-heuer-noch-zum-alten-preis-90476210"
-    },
-    {
-      "id": "2026-11-30-aci-1",
-      "date": "2026-11-18",
-      "club": "ACI",
-      "category": "EU",
-      "content": "Le bilan ACI-Istat du premier semestre 2026 recense 89 754 accidents corporels (+7,5%), 1 297 morts (-3,1%) et 120 824 blessés (+7,7%) en Italie, confirmant une tendance où les accidents augmentent mais la mortalité recule grâce aux technologies de sécurité passive.",
-      "relevance": "Ce type de baromètre semestriel, croisant données officielles et analyse du club, pourrait inspirer une communication ACL sur la sécurité routière au Luxembourg pour peser dans le débat public.",
-      "badge": "SURVEILLER",
-      "url": "https://www.lautomobile.aci.it/?p=51933"
-    },
-    {
-      "id": "2026-11-30-aci-2",
-      "date": "2026-11-21",
-      "club": "ACI",
-      "category": "EU",
-      "content": "L'ACI et ACI Storico ont organisé un rassemblement de 60 Alfa Romeo Duetto au salon Milano AutoClassica (19-22 novembre) pour célébrer les 60 ans du modèle, avec remise de prix et présence d'un champion du monde des rallyes.",
-      "relevance": "Format d'événement patrimoine automobile fédérateur pour les membres passionnés, transposable à l'échelle de l'ACL pour renforcer l'engagement de sa communauté autour de véhicules historiques.",
+      "id": "2026-11-30-saaskia-web-ueCE6L",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
       "badge": "INFO",
-      "url": "https://www.lautomobile.aci.it/?p=51791"
+      "content": "Analyse des conséquences de l'arrivée du constructeur chinois BYD sur le marché automobile luxembourgeois. L'article relève des changements liés à cette implantation, dans un contexte de mobilité électrique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796020005.4558.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796020005.4558.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-QFNUgD",
+      "club": "today.RTL.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Article conseil à l'approche de l'hiver, qui compare pneus d'hiver et pneus toutes saisons et présente ce que les automobilistes doivent savoir. Le sujet touche à la sécurité routière.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021492.9952.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021492.9952.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-SoDeUY",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Interrogation sur la popularité réelle des transports publics au Luxembourg. L'article traite de la perception de la mobilité collective dans le pays.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021484.7797.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021484.7797.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-PxmSJF",
+      "club": "lequotidien.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Présentation de l'implantation d'une usine BYD en Moselle et de ses conséquences pour la filière automobile de la région frontalière. Le sujet concerne l'industrie automobile électrique au Luxembourg et dans la Grande Région.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021480.6633.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021480.6633.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-c5D0Ib",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Entretien avec Bob Binsfeld, CEO de la Garage Binsfeld, dans la série Automoto Talks. L'échange porte sur le secteur de la vente et de l'après-vente automobile au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021488.1626.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021488.1626.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-I5m15M",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Annonce de la mise en circulation des premiers véhicules autonomes de Bolt au Luxembourg. Le sujet concerne la mobilité partagée et les nouvelles technologies de transport dans le pays.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021479.3409.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021479.3409.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-ycx8lx",
+      "club": "paperjam.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Information sur la circulation de cinq voitures autonomes Bolt au Luxembourg. Le sujet touche à la mobilité et aux déplacements urbains dans le pays.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021470.3567.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021470.3567.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-ISbupZ",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Hausse du prix du diesel au Luxembourg après cinq baisses consécutives. L'information concerne directement le coût de la mobilité automobile pour les usagers luxembourgeois.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021464.1458.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021464.1458.pdf",
+      "date": "2026-11-30"
     },
     {
       "id": "2026-11-27-saaskia-web-gRkkXJ",
@@ -1281,6 +1329,16 @@
       "date": "2026-11-23"
     },
     {
+      "id": "2026-11-30-aci-2",
+      "date": "2026-11-21",
+      "club": "ACI",
+      "category": "EU",
+      "content": "L'ACI et ACI Storico ont organisé un rassemblement de 60 Alfa Romeo Duetto au salon Milano AutoClassica (19-22 novembre) pour célébrer les 60 ans du modèle, avec remise de prix et présence d'un champion du monde des rallyes.",
+      "relevance": "Format d'événement patrimoine automobile fédérateur pour les membres passionnés, transposable à l'échelle de l'ACL pour renforcer l'engagement de sa communauté autour de véhicules historiques.",
+      "badge": "INFO",
+      "url": "https://www.lautomobile.aci.it/?p=51791"
+    },
+    {
       "id": "2026-11-20-saaskia-web-II3N5I",
       "club": "Letzebuerghoje.lu",
       "category": "Veille presse LU",
@@ -1521,6 +1579,16 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1795067148.3672.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795067148.3672.pdf",
       "date": "2026-11-19"
+    },
+    {
+      "id": "2026-11-30-aci-1",
+      "date": "2026-11-18",
+      "club": "ACI",
+      "category": "EU",
+      "content": "Le bilan ACI-Istat du premier semestre 2026 recense 89 754 accidents corporels (+7,5%), 1 297 morts (-3,1%) et 120 824 blessés (+7,7%) en Italie, confirmant une tendance où les accidents augmentent mais la mortalité recule grâce aux technologies de sécurité passive.",
+      "relevance": "Ce type de baromètre semestriel, croisant données officielles et analyse du club, pourrait inspirer une communication ACL sur la sécurité routière au Luxembourg pour peser dans le débat public.",
+      "badge": "SURVEILLER",
+      "url": "https://www.lautomobile.aci.it/?p=51933"
     },
     {
       "id": "2026-11-23-rac-1",
@@ -2340,6 +2408,16 @@
       "date": "2026-11-10"
     },
     {
+      "id": "2026-11-30-oeamtc-1",
+      "date": "2026-11-09",
+      "club": "ÖAMTC",
+      "category": "EU",
+      "content": "La vignette autoroutière autrichienne passera au tout-numérique dès 2027, avec une hausse de prix de 2% (106,80€ à 108,90€) au 1er janvier ; l'ÖAMTC propose dès maintenant l'achat anticipé au tarif 2026 dans ses points de vente, sans le délai de rétractation de 18 jours imposé aux achats en ligne.",
+      "relevance": "Modèle à étudier pour l'ACL : un club positionné comme point de vente privilégié d'une formalité administrative publique (vignette, immatriculation), avec un avantage commercial clair face à l'achat en ligne.",
+      "badge": "NOTABLE",
+      "url": "https://www.oeamtc.at/presse/oeamtc-vignette-2027-jetzt-erhaeltlich-kauf-heuer-noch-zum-alten-preis-90476210"
+    },
+    {
       "id": "2026-11-16-anwb-2",
       "date": "2026-11-09",
       "club": "ANWB",
@@ -2532,6 +2610,16 @@
       "relevance": "La consolidation des services d'infomobilité et médias sous une marque et une structure uniques simplifie l'offre perçue par les membres. Question pour l'ACL : une clarification similaire de l'architecture de marques et services (application, infotrafic, médias) apporterait-elle plus de lisibilité aux membres ?",
       "badge": "NOTABLE",
       "url": "https://www.lautomobile.aci.it/?p=51638"
+    },
+    {
+      "id": "2026-11-30-adac-1",
+      "date": "2026-11-04",
+      "club": "ADAC",
+      "category": "EU",
+      "content": "Le permis de conduire numérique démarre fin novembre 2026 en Allemagne, intégré gratuitement à l'application officielle i-Kfz et accessible via l'identité numérique du Personalausweis ; la carte plastique reste valable et l'usage demeure facultatif (version harmonisée UE non attendue avant 2030).",
+      "relevance": "L'ACL pourrait étudier avec les autorités luxembourgeoises la faisabilité d'un équivalent numérique du permis, et se positionner comme relais d'information et d'accompagnement des membres lors d'une transition comparable.",
+      "badge": "NOTABLE",
+      "url": "https://presse.adac.de/meldungen/adac-ev/recht/der-fuehrerschein-kommt-aufs-smartphone.html"
     },
     {
       "id": "2026-11-23-adac-1",
