@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29",
-  "next_edition": "",
+  "generated_at": "2026-11-30",
+  "next_edition": "2026-12-07",
   "editions": [
     {
       "date": "2026-06-01",
@@ -485,9 +485,53 @@
     {
       "date": "2026-11-29",
       "label": "Semaine du 2026-11-29"
+    },
+    {
+      "date": "2026-11-30",
+      "label": "Semaine du 2026-11-30"
     }
   ],
   "items": [
+    {
+      "id": "2026-11-30-adac-1",
+      "date": "2026-11-04",
+      "club": "ADAC",
+      "category": "EU",
+      "content": "Le permis de conduire numérique démarre fin novembre 2026 en Allemagne, intégré gratuitement à l'application officielle i-Kfz et accessible via l'identité numérique du Personalausweis ; la carte plastique reste valable et l'usage demeure facultatif (version harmonisée UE non attendue avant 2030).",
+      "relevance": "L'ACL pourrait étudier avec les autorités luxembourgeoises la faisabilité d'un équivalent numérique du permis, et se positionner comme relais d'information et d'accompagnement des membres lors d'une transition comparable.",
+      "badge": "NOTABLE",
+      "url": "https://presse.adac.de/meldungen/adac-ev/recht/der-fuehrerschein-kommt-aufs-smartphone.html"
+    },
+    {
+      "id": "2026-11-30-oeamtc-1",
+      "date": "2026-11-09",
+      "club": "ÖAMTC",
+      "category": "EU",
+      "content": "La vignette autoroutière autrichienne passera au tout-numérique dès 2027, avec une hausse de prix de 2% (106,80€ à 108,90€) au 1er janvier ; l'ÖAMTC propose dès maintenant l'achat anticipé au tarif 2026 dans ses points de vente, sans le délai de rétractation de 18 jours imposé aux achats en ligne.",
+      "relevance": "Modèle à étudier pour l'ACL : un club positionné comme point de vente privilégié d'une formalité administrative publique (vignette, immatriculation), avec un avantage commercial clair face à l'achat en ligne.",
+      "badge": "NOTABLE",
+      "url": "https://www.oeamtc.at/presse/oeamtc-vignette-2027-jetzt-erhaeltlich-kauf-heuer-noch-zum-alten-preis-90476210"
+    },
+    {
+      "id": "2026-11-30-aci-1",
+      "date": "2026-11-18",
+      "club": "ACI",
+      "category": "EU",
+      "content": "Le bilan ACI-Istat du premier semestre 2026 recense 89 754 accidents corporels (+7,5%), 1 297 morts (-3,1%) et 120 824 blessés (+7,7%) en Italie, confirmant une tendance où les accidents augmentent mais la mortalité recule grâce aux technologies de sécurité passive.",
+      "relevance": "Ce type de baromètre semestriel, croisant données officielles et analyse du club, pourrait inspirer une communication ACL sur la sécurité routière au Luxembourg pour peser dans le débat public.",
+      "badge": "SURVEILLER",
+      "url": "https://www.lautomobile.aci.it/?p=51933"
+    },
+    {
+      "id": "2026-11-30-aci-2",
+      "date": "2026-11-21",
+      "club": "ACI",
+      "category": "EU",
+      "content": "L'ACI et ACI Storico ont organisé un rassemblement de 60 Alfa Romeo Duetto au salon Milano AutoClassica (19-22 novembre) pour célébrer les 60 ans du modèle, avec remise de prix et présence d'un champion du monde des rallyes.",
+      "relevance": "Format d'événement patrimoine automobile fédérateur pour les membres passionnés, transposable à l'échelle de l'ACL pour renforcer l'engagement de sa communauté autour de véhicules historiques.",
+      "badge": "INFO",
+      "url": "https://www.lautomobile.aci.it/?p=51791"
+    },
     {
       "id": "2026-11-27-saaskia-web-gRkkXJ",
       "club": "4x3",
@@ -12038,17 +12082,15 @@
     }
   ],
   "trends": [
-    "Transparence et régulation de la recharge électrique : ÖAMTC et ADAC réclament un cadre européen harmonisé sur le roaming et l'affichage des tarifs, pendant que l'ANWB adapte sa facturation à la nouvelle directive sur le crédit à la consommation.",
-    "Les clubs automobiles comme porte-parole budgétaires et fiscaux : TCS/Helvetia et RAC illustrent le rôle d'interface entre pouvoirs publics, assureurs et automobilistes sur des sujets de fiscalité et de protection juridique.",
-    "Valorisation des données internes d'assistance comme indicateur de mobilité : le RACE documente un report modal du rail vers la route après un accident ferroviaire, le RAC chiffre le retour sur investissement de sa télématique de flotte.",
-    "Communication créative pour vulgariser l'expertise technique : la campagne TCS avec le chanteur Baschi mise sur l'humour et la musique pour promouvoir le dépannage de véhicules électriques plutôt qu'un discours institutionnel classique.",
-    "Sécurité routière et limites des aides à la conduite : l'étude de l'AAA sur le freinage automatique d'urgence aux intersections et l'enquête de l'AA sur la remise à niveau invitent à nuancer la confiance accordée aux technologies embarquées."
+    "Digitalisation des démarches réglementaires liées au véhicule : permis de conduire dématérialisé en Allemagne (ADAC) et vignette autoroutière 100% numérique en Autriche dès 2027 (ÖAMTC) illustrent une bascule générale vers le tout-digital.",
+    "Les clubs comme points de vente privilégiés de produits publics : l'ÖAMTC capitalise sur son réseau d'agences pour vendre en avance la vignette 2027 sans délai de rétractation, un avantage commercial face à l'achat en ligne.",
+    "Les statistiques de sécurité routière comme outil de plaidoyer : l'ACI publie un bilan semestriel chiffré avec l'institut national de statistique, renforçant sa légitimité d'interlocuteur sur la sécurité routière.",
+    "Valorisation du patrimoine automobile comme levier d'engagement communautaire : l'ACI mobilise ses membres passionnés autour d'un rassemblement de modèles historiques lors d'un salon dédié."
   ],
   "signals": [
-    "Risque de contentieux réglementaire sur la facturation différée des cartes de recharge électrique (directive européenne sur le crédit à la consommation), susceptible de s'étendre à d'autres marchés et opérateurs européens.",
-    "Montée des tensions sur la micromobilité électrique légère (trottinettes, engins non homologués) en Belgique, un débat qui pourrait se poser dans des termes similaires au Luxembourg et en Grande Région.",
-    "Documentation publique croissante du retour sur investissement des offres B2B de télématique et vidéo embarquée pour flottes d'entreprises, un argumentaire commercial de plus en plus chiffré.",
-    "Indicateurs de satisfaction multimodale par ville ou commune (type ADAC Monitor), potentiellement reproductibles comme outil de plaidoyer sur la mobilité locale.",
-    "Lobbying coordonné entre clubs européens voisins (ÖAMTC et ADAC) sur la régulation de la recharge électrique, signe possible d'alliances transfrontalières à anticiper côté ACL."
+    "Risque de confusion pour les automobilistes autrichiens entre vignette papier encore en stock et vignette 2027 uniquement digitale, un point de friction potentiellement transposable si le Luxembourg évoluait vers un dispositif comparable.",
+    "Expansion progressive du permis numérique en Europe (Allemagne fin 2026, harmonisation UE pas avant 2030) : un calendrier à surveiller pour anticiper d'éventuelles obligations d'interopérabilité transfrontalière.",
+    "Paradoxe sécurité routière en Italie (accidents en hausse, mortalité en baisse) qui pourrait aussi se vérifier au Luxembourg et mériter un suivi statistique local.",
+    "Calme relatif de la communication des clubs anglo-saxons (RAC, AA, AAA) et de plusieurs clubs francophones (TCS, Touring, Roole) cette semaine, à surveiller pour une éventuelle actualité de rattrapage en décembre."
   ]
 }
