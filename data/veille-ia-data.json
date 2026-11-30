@@ -1,6 +1,129 @@
 {
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-11-30",
   "items": [
+    {
+      "date": "2026-11-10",
+      "theme": "Design & branding",
+      "titre": "Adobe MAX 2026 : Firefly Builder transforme un prompt en prototype de site",
+      "synthese": "Lors d'Adobe MAX, le 10 novembre 2026, Adobe a présenté Firefly comme un studio créatif IA élargi, avec un nouvel outil en bêta privée sur liste d'attente, Firefly Builder, qui transforme une instruction en langage naturel en prototype interactif de site web, présentation ou application, sans code pour un premier jet. Un design system intégré au canevas permet de modifier un élément précis tout en conservant la cohérence visuelle de l'ensemble du prototype généré. TechCrunch souligne qu'Adobe vient ainsi concurrencer directement Figma sur le terrain du prototypage. À cette occasion, les fonctions Edit Text, Retouch, Relight et Quick Actions passent en disponibilité générale, tandis que Firefly Design et Firefly Graph restent en bêta. Adobe n'a annoncé aucun changement de tarification ni de quota de crédits génératifs à cette occasion.",
+      "actionACL": "Suivre l'ouverture de la bêta de Firefly Builder et, une fois accessible, tester un prototype rapide de landing page ou de visuel de newsletter à partir d'un brief texte, pour évaluer le gain de temps face au processus actuel de maquettage. Ne pas anticiper de changement de coût Adobe avant une annonce officielle de disponibilité générale.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "NOTABLE",
+      "sources": [
+        {
+          "name": "Adobe (communiqué officiel)",
+          "url": "https://news.adobe.com/news/2026/11/adobe-firefly-expands"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/"
+        },
+        {
+          "name": "Small Business Trends",
+          "url": "https://smallbiztrends.com/adobe-expands-firefly-with-ai-agents-and-new-creative-tools/"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-17",
+      "theme": "CRM & member marketing",
+      "titre": "GrowthZone lance un scoring d'engagement IA pour petites équipes associatives",
+      "synthese": "Le 17 septembre 2026, l'éditeur américain de logiciels de gestion associative GrowthZone a annoncé la disponibilité, sans coût supplémentaire, de deux fonctionnalités IA dans sa plateforme AMS : un score d'engagement unique par membre, calculé à partir des signaux d'activité et classant chaque profil en champion, actif, passif ou à risque, et des campagnes d'engagement prêtes à l'envoi, déclenchées automatiquement à partir de ces segments. Ces fonctionnalités visent explicitement les équipes associatives réduites, en automatisant un travail de segmentation et de relance habituellement manuel. GrowthZone avait déjà lancé en amont, avec le partenaire rasa.io, une intégration de newsletters générées et personnalisées par IA pour les associations et chambres de commerce. D'après le centre d'aide de l'éditeur, ces fonctions restent toutefois réservées aux clients de la plateforme GrowthZone AMS, sans API ouverte ni usage en marque blanche.",
+      "actionACL": "Reprendre la grille de segmentation champion / actif / passif / à risque comme méthode de lecture des 191 000 membres ACL dans l'outil CRM actuel, même sans licence GrowthZone, pour prioriser les relances de réactivation sur les profils à risque plutôt que des campagnes uniformes. Vérifier auprès du prestataire CRM de l'ACL si un scoring équivalent existe déjà ou peut être développé à court terme.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "NOTABLE",
+      "sources": [
+        {
+          "name": "Newswire.com",
+          "url": "https://www.newswire.com/news/small-staff-big-mission-how-growthzones-ai-gives-lean-association-and-chambers"
+        },
+        {
+          "name": "ACCESS Newswire",
+          "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/small-staff-big-mission-how-growthzones-ai-gives-lean-association-1221780"
+        },
+        {
+          "name": "GrowthZone Help Center",
+          "url": "https://helpdesk.growthzone.com/hc/en-us/articles/52870023189147-AI-Powered-Engagement-Campaigns"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "theme": "IA générative en marketing",
+      "titre": "Adobe intègre son agent CX Enterprise Coworker à ChatGPT et Claude",
+      "synthese": "Le 4 novembre 2026, Adobe a annoncé que son agent IA CX Enterprise Coworker est désormais accessible directement depuis ChatGPT (sous forme de plugin), Claude, Gemini for Business et Microsoft Copilot, avec une arrivée prochaine sur Amazon Quick, IBM et Snowflake. Passé en disponibilité générale en juin 2026, cet agent automatise des tâches de marketing et d'expérience client (génération de contenus, analyse de campagnes, recommandations d'actions) directement depuis l'assistant IA déjà utilisé par les équipes, sans changer d'interface. Adobe fournit en parallèle des connecteurs MCP prêts à l'emploi pour relier l'agent à des outils tiers. Plusieurs analystes soulignent que la valeur de cet agent dépendra fortement de la qualité des données existantes de l'entreprise, et que le lancement cible en priorité les grandes entreprises et agences disposant de systèmes déjà structurés.",
+      "actionACL": "Suivre cette tendance de fond: les agents marketing deviennent accessibles directement depuis les IA conversationnelles déjà utilisées en interne (Claude, ChatGPT) plutôt que via des plateformes séparées, même sans licence Adobe Experience Cloud. Documenter dès maintenant les workflows marketing répétitifs de l'ACL dans Claude afin de pouvoir brancher ce type d'agent dès qu'une offre équivalente existera pour des structures de la taille de l'ACL.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "SURVEILLER",
+      "sources": [
+        {
+          "name": "Adobe (communiqué officiel)",
+          "url": "https://news.adobe.com/news/2026/11/adobe-integrates-agentic-cx-enterprise-coworker-into-ai-platforms"
+        },
+        {
+          "name": "Small Business Trends",
+          "url": "https://smallbiztrends.com/adobe-brings-cx-enterprise-coworker-to-chatgpt-gemini-and-copilot/"
+        },
+        {
+          "name": "CMSWire",
+          "url": "https://www.cmswire.com/customer-experience/adobe-embeds-agentic-ai-into-genstudio-with-cx-enterprise-coworker/"
+        },
+        {
+          "name": "Content Grip",
+          "url": "https://www.contentgrip.com/adobe-coworker-ai-integrations/"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "theme": "IA générative en marketing",
+      "titre": "Google Pics, éditeur d'images IA, généralisé dans Google Workspace",
+      "synthese": "Annoncé en test le 19 mai 2026 lors de Google I/O puis généralisé le 1er septembre 2026, Google Pics est un générateur et éditeur d'images IA intégré nativement à Google Workspace (Docs, Slides, Drive). Il permet de déplacer, redimensionner ou transformer un objet précis dans une image, de modifier ou traduire un texte incrusté, et de retoucher une zone sans régénérer l'ensemble du visuel, directement depuis un prompt ou une image importée. La disponibilité générale couvre les offres Business Standard, Business Plus, Enterprise Standard et Enterprise Plus, ainsi que les forfaits individuels Google AI Pro et Ultra, avec un usage soumis aux quotas de génération d'image existants de Workspace. Plusieurs médias positionnent cet outil comme une réponse directe à Canva sur l'édition de précision, plutôt que sur la génération d'images à partir de zéro.",
+      "actionACL": "Si l'ACL dispose déjà de licences Google Workspace Business, vérifier l'éligibilité à Google Pics et tester son usage pour retoucher rapidement des visuels de communication interne (Slides, Docs) sans dépendre d'un outil de design tiers. Comparer son usage à Canva Magic Studio avant toute décision d'outillage supplémentaire.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "INFO",
+      "sources": [
+        {
+          "name": "Google Workspace Updates (officiel)",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/google-pics-brings-pro-level-ai-image-creation-and-editing-to-Google-Workspace.html"
+        },
+        {
+          "name": "Google Workspace Blog (officiel)",
+          "url": "https://workspace.google.com/blog/product-announcements/google-pics-brings-pro-level-ai-image-creation-and-editing-to-google-workspace"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/google-pics-workspace-ai-image-generator-nano-banana-2"
+        },
+        {
+          "name": "PetaPixel",
+          "url": "https://petapixel.com/2026/05/19/google-pics-makes-ai-image-generation-way-less-annoying/"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "theme": "Social & Ads",
+      "titre": "Benchmarks Facebook Ads 2026 : des CPC/CTR qui divergent selon les sources",
+      "synthese": "Plusieurs rapports de référence publient des benchmarks Facebook Ads 2026 aux résultats contradictoires. DigitalApplied annonce un CPC moyen toutes industries de 1,72 dollar, en hausse de 11% sur un an, avec des écarts marqués par secteur (Arts et Divertissement à 0,82 dollar, Food & Beverage à 0,78 dollar). À l'inverse, le guide WordStream (LocaliQ), relayé par Search Engine Land, indique une baisse des coûts publicitaires sur la période, avec un CTR de 1,93% et un CPC de 0,60 dollar pour les campagnes de trafic, et un coût par lead de 27,39 dollars pour les campagnes de génération de leads. Emplifi, sur des données du deuxième trimestre 2026 portant sur des milliers de marques suivies, relève de son côté un CTR mondial de 1,10% et un CPC de 0,21 dollar, avec un CTR médian par marque de 1,50%. Ces écarts s'expliquent par des méthodologies, des périodes et des échantillons de marques différents, et aucun des trois rapports ne fournit de donnée spécifique au secteur assurance ou services automobile pour 2026.",
+      "actionACL": "Comparer les CPC et CTR propres aux campagnes Facebook/Instagram de l'ACL à ces fourchettes (0,21 à 1,72 dollar de CPC selon la source) pour objectiver leur performance réelle, sans se fier à un seul benchmark externe. Documenter la méthodologie retenue (objectif de campagne, période, échantillon) avant toute comparaison transmise en comité de pilotage marketing.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "INFO",
+      "sources": [
+        {
+          "name": "DigitalApplied",
+          "url": "https://digitalapplied.com/blog/facebook-ads-benchmarks-2026-cpc-cpm-ctr-industry"
+        },
+        {
+          "name": "Search Engine Land",
+          "url": "https://searchengineland.com/facebook-ad-costs-fall-as-traffic-and-lead-performance-improves-report-488433"
+        },
+        {
+          "name": "Emplifi",
+          "url": "https://emplifi.io/?p=29252"
+        }
+      ]
+    },
     {
       "date": "2026-11-10",
       "theme": "IA générative en marketing",
