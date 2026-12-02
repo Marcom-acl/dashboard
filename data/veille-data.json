@@ -1,11 +1,7 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "next_edition": "",
   "editions": [
-    {
-      "date": "2026-06-01",
-      "label": "Semaine du 1er juin 2026"
-    },
     {
       "date": "2026-06-15",
       "label": "Semaine du 2026-06-15"
@@ -493,9 +489,112 @@
     {
       "date": "2026-12-01",
       "label": "Semaine du 2026-12-01"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "Semaine du 2026-12-02"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-02-saaskia-web-NOcWPm",
+      "club": "lessentiel.lu DE",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Guide pratique sur la conduite à tenir en cas de collision avec du gibier au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796191994.1468.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191994.1468.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-nfxUIf",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Témoignages et prévention sur les collisions avec le gibier, risque souvent sous-estimé par les automobilistes.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796191986.0627.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191986.0627.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-bY6xOI",
+      "club": "L'Essentiel",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Réflexes à adopter face à la présence de gibier sur la route.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796192029.1174.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796192029.1174.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-wXtulx",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le prix du diesel baisse dès mercredi au Luxembourg, selon les nouveaux tarifs des carburants.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796191997.7626.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191997.7626.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-CYZtfI",
+      "club": "today.RTL.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le diesel et le fioul domestique vont baisser le mercredi, selon les prix annoncés pour les carburants.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796191989.7409.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191989.7409.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-01-saaskia-web-HF5Frd",
+      "club": "contacto.lu (Wort.lu/PT)",
+      "category": "Veille presse LU",
+      "badge": "NOTABLE",
+      "content": "MeteoLux et l'ACL alertent conjointement sur le risque de gel sur les routes luxembourgeoises.",
+      "relevance": "ACL explicitement cité : \"ACL\"",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796147374.9555.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796147374.9555.pdf",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "2026-12-01-saaskia-web-NrBne7",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "NOTABLE",
+      "content": "MeteoLux et l'ACL mettent en garde contre les risques de verglas liés au brouillard givrant.",
+      "relevance": "ACL explicitement cité : \"ACL\"",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796147378.1565.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796147378.1565.pdf",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "2026-12-01-saaskia-web-bvfUzO",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Présentation des changements de transports en commun au Luxembourg et dans la Grande Région pour le mois de décembre.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796147361.9004.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796147361.9004.pdf",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "2026-12-01-saaskia-web-2x4xtC",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "En France, les voitures électriques deviennent pour la première fois le premier segment des ventes de véhicules neufs.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796147382.955.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796147382.955.pdf",
+      "date": "2026-12-01"
+    },
     {
       "id": "2026-12-01-saaskia-web-C4TSbZ",
       "club": "lessentiel.lu DE",
@@ -530,6 +629,127 @@
       "date": "2026-12-01"
     },
     {
+      "id": "2026-11-30-saaskia-web-7ZrDCw",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
+      "badge": "NOTABLE",
+      "content": "Meteolux et l'ACL warnen vor überfrierender Nässe und Glätte auf den Straßen.",
+      "relevance": "ACL explicitement cité : \"ACL\"",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796060282.7281.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796060282.7281.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-b0CT1z",
+      "club": "chronicle.lu",
+      "category": "Veille presse LU",
+      "badge": "NOTABLE",
+      "content": "L'ACL annonce la deuxième édition de Race X, avec 24 pilotes engagés.",
+      "relevance": "ACL explicitement cité : \"ACL\"",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796060292.9079.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796060292.9079.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-QFNUgD",
+      "club": "today.RTL.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Conseils sur le choix entre pneus d'hiver et pneus toutes saisons pour les mois de gel à venir.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021492.9952.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021492.9952.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-SoDeUY",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Interrogation sur la perception et la popularité des transports publics au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021484.7797.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021484.7797.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-FfGfQg",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Débat sur l'aptitude des seniors à conduire et les questions de sécurité routière associées.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796060296.1606.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796060296.1606.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-ueCE6L",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Analyse de l'impact de l'arrivée du constructeur chinois BYD sur le marché et les politiques de mobilité.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796020005.4558.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796020005.4558.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-PxmSJF",
+      "club": "lequotidien.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Implantation d'une usine BYD en Moselle et conséquences pour la mobilité et les politiques régionales.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021480.6633.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021480.6633.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-I5m15M",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Les premiers véhicules autonomes de Bolt entrent en circulation au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021479.3409.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021479.3409.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-ycx8lx",
+      "club": "paperjam.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Cinq voitures autonomes Bolt circulent désormais au Luxembourg, dans le cadre des expérimentations de mobilité.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021470.3567.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021470.3567.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-ISbupZ",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Après cinq baisses successives, le prix du diesel repart à la hausse au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021464.1458.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021464.1458.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2026-11-30-saaskia-web-c5D0Ib",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Portrait de Bob Binsfeld, CEO de la Garage Binsfeld, dans la série Automoto Talks.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796021488.1626.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021488.1626.pdf",
+      "date": "2026-11-30"
+    },
+    {
       "id": "2026-11-30-saaskia-web-I8WHhi",
       "club": "lessentiel.lu FR",
       "category": "Veille presse LU",
@@ -538,28 +758,6 @@
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796060307.4717.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796060307.4717.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "2026-11-30-saaskia-web-b0CT1z",
-      "club": "chronicle.lu",
-      "category": "Veille presse LU",
-      "badge": "NOTABLE",
-      "content": "L'ACL annonce la deuxième édition de la Race X, avec 24 pilotes engagés.",
-      "relevance": "ACL explicitement cité : \"ACL\"",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796060292.9079.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796060292.9079.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "2026-11-30-saaskia-web-FfGfQg",
-      "club": "wort.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Article sur l'aptitude à la conduite des seniors et la question de savoir si l'âge doit limiter la conduite automobile.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796060296.1606.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796060296.1606.pdf",
       "date": "2026-11-30"
     },
     {
@@ -574,17 +772,6 @@
       "date": "2026-11-30"
     },
     {
-      "id": "2026-11-30-saaskia-web-7ZrDCw",
-      "club": "wort.lu",
-      "category": "Veille presse LU",
-      "badge": "NOTABLE",
-      "content": "Meteolux et l'ACL alertent sur le risque de verglas dû à la « surfusion » et aux conditions de gel sur la route.",
-      "relevance": "ACL explicitement cité : \"ACL\"",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796060282.7281.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796060282.7281.pdf",
-      "date": "2026-11-30"
-    },
-    {
       "id": "2026-11-30-saaskia-web-qHRc9f",
       "club": "paperjam.lu",
       "category": "Veille presse LU",
@@ -593,94 +780,6 @@
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796060274.9523.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796060274.9523.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "2026-11-30-saaskia-web-ueCE6L",
-      "club": "Le Quotidien",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Analyse des conséquences de l'arrivée du constructeur automobile chinois BYD sur le marché des véhicules électriques.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796020005.4558.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796020005.4558.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "2026-11-30-saaskia-web-QFNUgD",
-      "club": "today.RTL.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Conseils aux automobilistes sur le choix entre pneus d'hiver et pneus toutes saisons face aux mois de gel à venir.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796021492.9952.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021492.9952.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "2026-11-30-saaskia-web-SoDeUY",
-      "club": "lessentiel.lu FR",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Enquête sur la popularité des transports publics au Luxembourg et sur la perception de leur qualité par les usagers.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796021484.7797.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021484.7797.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "2026-11-30-saaskia-web-PxmSJF",
-      "club": "lequotidien.lu",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Implantation d'une usine du constructeur chinois BYD en Moselle et ses implications pour le marché automobile régional.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796021480.6633.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021480.6633.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "2026-11-30-saaskia-web-c5D0Ib",
-      "club": "wort.lu",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Entretien avec Bob Binsfeld, CEO de la Garage Binsfeld, dans le cadre de la série Automoto Talks.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796021488.1626.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021488.1626.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "2026-11-30-saaskia-web-I5m15M",
-      "club": "virgule.lu (Wort.lu/FR)",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Les premiers véhicules autonomes de Bolt commencent à circuler sur les routes luxembourgeoises.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796021479.3409.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021479.3409.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "2026-11-30-saaskia-web-ycx8lx",
-      "club": "paperjam.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Cinq voitures autonomes Bolt sont désormais en circulation au Luxembourg.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796021470.3567.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021470.3567.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "2026-11-30-saaskia-web-ISbupZ",
-      "club": "infos.rtl.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Après cinq baisses consécutives, le prix du diesel repart à la hausse au Luxembourg, avec un impact direct sur la mobilité.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796021464.1458.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796021464.1458.pdf",
       "date": "2026-11-30"
     },
     {
@@ -12100,176 +12199,6 @@
       "relevance": "Croissance continue d'un club en contexte économique difficile. Démontre que la valeur perçue du club résiste à la pression inflationniste.",
       "url": "https://www.oeamtc.at/news/mehr-als-2-6-millionen-menschen-vertrauen-auf-den-mobilitaetsclub-79855174",
       "date": "2026-06-03"
-    },
-    {
-      "id": "2026-06-15-aa-1",
-      "club": "AA",
-      "category": "EU",
-      "badge": "SURVEILLER",
-      "content": "EV Readiness Index Q1 2026 (score 53,8 vs 48,8 en Q4 2025) : les VE d'occasion sont désormais 10% moins chers que les équivalents thermiques, mais les signaux politiques mitigés risquent de fragiliser la transition.",
-      "relevance": "Indicateur de maturité du marché VE. La baisse des prix des VE d'occasion crée un nouveau public, potentiellement moins familier avec ces véhicules et plus susceptible de solliciter une assistance.",
-      "url": "https://www.bodyshopmag.com/2026/news/aa-ev-readiness-index-warns-of-fragile-transition/",
-      "date": "2026-06-01"
-    },
-    {
-      "id": "2026-06-15-naf-1",
-      "club": "NAF",
-      "category": "EU",
-      "badge": "NOTABLE",
-      "content": "Partenariat avec Vianor (65 centres auto) effectif au 1er juin 2026 : plus de 500 000 membres NAF accèdent à des offres préférentielles et à un accompagnement expert pour la transition vers l'électrique.",
-      "relevance": "Modèle de partenariat club/réseau de services automobiles centré sur la transition VE. Directement transposable à l'ACL dans sa stratégie partenariat mobilité électrique.",
-      "url": "https://kommunikasjon.ntb.no/pressemelding/18930623/vianor-og-naf-inngar-samarbeid-for-a-gjore-kjoringen-tryggere-og-enklere-for-over-en-halv-million-norske-sjaforer?publisherId=17849010&lang=no",
-      "date": "2026-06-01"
-    },
-    {
-      "id": "2026-06-15-aanz-1",
-      "club": "AA New Zealand",
-      "category": "Monde",
-      "badge": "NOTABLE",
-      "content": "Lancement de l'assurance panne mécanique (MBI) Advantage et Advantage Plus avec Autosure Insurance. Lancement simultané d'un Trip Tracker pour estimer le coût et l'impact CO2 par trajet.",
-      "relevance": "Double innovation produit : assurance panne mécanique comme nouvelle source de revenus membres + outil digital d'empreinte carbone. Deux pistes concrètes à évaluer pour l'ACL.",
-      "url": "https://www.aa.co.nz/about/newsroom/media-releases/",
-      "date": "2026-06-01"
-    },
-    {
-      "id": "2026-06-15-nrma-1",
-      "club": "NRMA",
-      "category": "Monde",
-      "badge": "SURVEILLER",
-      "content": "Les demandes de souscription d'assurance VE chez NRMA Insurance ont bondi de +81% en glissement annuel, avec +42% en mars 2026 seul, en réponse à la hausse du prix des carburants.",
-      "relevance": "Signal fort sur la demande d'assurance spécifique VE. Les clubs avec activités assurantielles ont intérêt à anticiper cette demande croissante.",
-      "url": "https://www.carexpert.com.au/car-news/electric-car-charging-discounts-halved-for-motoring-club-members",
-      "date": "2026-06-01"
-    },
-    {
-      "id": "2026-06-15-byd-1",
-      "club": "BYD",
-      "category": "Mobilité",
-      "badge": "NOTABLE",
-      "content": "Démarrage de la production en essai à l'usine de Szeged (Hongrie), premier site européen BYD. Premier modèle : Dolphin Surf. Ventes européennes +144% sur les 5 premiers mois 2026 (>100 000 unités).",
-      "relevance": "L'implantation industrielle de BYD en Hongrie marque un tournant. Sa croissance explosive et sa présence en Europe centrale renforcent son importance pour les clubs d'assistance, dont l'ACL.",
-      "url": "https://www.aol.com/articles/byd-begins-trial-production-hungarian-173020803.html",
-      "date": "2026-06-01"
-    },
-    {
-      "id": "2026-06-15-tesla-1",
-      "club": "Tesla Robotaxi",
-      "category": "Mobilité",
-      "badge": "INFO",
-      "content": "Déploiement des Cybercab (sans volant ni pédales) en service commercial sans conducteur à Dallas, Texas. Couverture étendue à l'ensemble de l'aire métropolitaine d'Austin.",
-      "relevance": "Production série confirmée, déploiement progressif. L'arrivée en Europe reste à moyen terme mais le rythme s'accélère.",
-      "url": "https://www.tesery.com/blogs/news/tesla-blanketed-all-of-austin-with-robotaxis-only-20-cars-are-running",
-      "date": "2026-06-01"
-    },
-    {
-      "id": "2026-06-01-adac-1",
-      "date": "2026-06-01",
-      "club": "ADAC",
-      "category": "EU",
-      "content": "AG du 23 mai 2026 à Spire : première hausse des cotisations approuvée depuis 2020. Effective au 1er janvier 2027. Basis : 54→64€/an, Plus : 94→114€/an, Premium : 139→174€/an.",
-      "relevance": "Repositionnement tarifaire du leader européen après 6 ans de gel. Les coûts d'assistance ont structurellement progressé (+31%). Signal fort pour la politique tarifaire ACL.",
-      "badge": "NOTABLE",
-      "url": "https://www.adac.de/der-adac/verein/corporate-news/adac-zukunftssicher/"
-    },
-    {
-      "id": "2026-06-01-aa-1",
-      "date": "2026-06-01",
-      "club": "AA",
-      "category": "EU",
-      "content": "CMA britannique : amende 4,2M£ à l'AA pour 'drip pricing' dans ses auto-écoles. Remboursement 760k£ à 80000+ conducteurs. Première sanction directe sous le DMCCA.",
-      "relevance": "La transparence tarifaire dans les services annexes est un sujet réglementaire croissant. Les clubs doivent anticiper un contrôle accru des frais non affichés en ligne.",
-      "badge": "SURVEILLER",
-      "url": "https://www.gov.uk/government/news/cma-orders-the-aa-and-bsm-driving-schools-to-refund-learner-drivers-over-drip-pricing"
-    },
-    {
-      "id": "2026-06-01-anwb-1",
-      "date": "2026-06-01",
-      "club": "ANWB",
-      "category": "EU",
-      "content": "L'ACM renforce sa surveillance sur ANWB Energie : défaillances IT répétées empêchant l'envoi dans les délais légaux des factures annuelles de régularisation.",
-      "relevance": "Illustration des risques réglementaires liés à la diversification dans des services énergie hors du coeur de métier automobile.",
-      "badge": "INFO",
-      "url": "https://www.acm.nl/nl/publicaties/anwb-energie-zegt-acm-toe-problemen-met-versturen-afrekeningen-voor-12-juni-op-te-lossen"
-    },
-    {
-      "id": "2026-06-01-naf-1",
-      "date": "2026-06-01",
-      "club": "NAF",
-      "category": "EU",
-      "content": "Le NAF (Norvège) rejoint le réseau Skift, regroupement d'entreprises engagées vers la neutralité carbone. Repositionnement vers les enjeux de durabilité.",
-      "relevance": "Tendance de fond dans les clubs nordiques : glissement vers un positionnement 'acteur de la mobilité durable' plutôt que 'défenseur de l'automobiliste'.",
-      "badge": "SURVEILLER",
-      "url": "https://www.skiftnorge.no/nyheter-og-aktuelt/nyheter/naf-norges-automobil-forbund-trer-inn-i-skift"
-    },
-    {
-      "id": "2026-06-01-nrma-1",
-      "date": "2026-06-01",
-      "club": "NRMA",
-      "category": "Monde",
-      "content": "NRMA (Australie) : 3 mois d'assistance gratuits pour nouveaux membres en paiement mensuel. 25-30% remise adhésion business. Programme My NRMA Rewards avec offre santé Australian Unity.",
-      "relevance": "Les offres d'essai et la combinaison adhésion-santé sont des leviers de recrutement membres à explorer pour l'ACL.",
-      "badge": "SURVEILLER",
-      "url": "https://www.mynrma.com.au/membership"
-    },
-    {
-      "id": "2026-06-01-waymo-1",
-      "date": "2026-06-01",
-      "club": "Waymo",
-      "category": "Mobilité",
-      "content": "Lancement du robotaxi Ojai (minivan Zeekr/Geely) avec système 6e génération (13 caméras, 4 lidars, 6 radars). Premiers passagers à Los Angeles, Phoenix, San Francisco. Objectif 1M courses/semaine fin 2026.",
-      "relevance": "L'expansion en Europe (Londres 2026) et l'assistance sur un véhicule sans conducteur sont des signaux stratégiques urgents pour les clubs.",
-      "badge": "NOTABLE",
-      "url": "https://techcrunch.com/2026/05/28/waymos-newest-robotaxi-is-chinese-made-built-to-make-money-and-now-accepting-riders/"
-    },
-    {
-      "id": "2026-06-01-tesla-1",
-      "date": "2026-06-01",
-      "club": "Tesla Robotaxi",
-      "category": "Mobilité",
-      "content": "Production Cybercab démarrée à Giga Texas. Réseau robotaxi étendu d'Austin à Dallas et Houston. Phoenix, Miami, Orlando, Tampa et Las Vegas avant mi-2026.",
-      "relevance": "Deux écosystèmes robotaxi en phase commerciale simultanée : l'assistance sur des véhicules autonomes devient concrète et urgente pour les clubs.",
-      "badge": "SURVEILLER",
-      "url": "https://www.bloomberg.com/news/articles/2026-04-24/musk-says-tesla-has-begun-production-of-its-cybercab-robotaxi"
-    },
-    {
-      "id": "2026-06-01-byd-1",
-      "date": "2026-06-01",
-      "club": "BYD",
-      "category": "Mobilité",
-      "content": "BYD vise 2000 points de vente en Europe fin 2026. Ventes européennes +84,6% sur les 2 premiers mois 2026. Dolphin G conçu pour l'Europe présenté à Goodwood en juillet.",
-      "relevance": "Un parc européen enrichi de véhicules BYD implique adaptation des compétences d'assistance. Anticiper la formation et le matériel pour ces nouvelles architectures.",
-      "badge": "SURVEILLER",
-      "url": "https://www.euronews.com/business/2026/05/15/byd-in-talks-to-buy-idle-european-car-plants-as-it-eyes-maserati"
-    },
-    {
-      "id": "2026-06-01-arc-1",
-      "date": "2026-06-01",
-      "club": "ARC Europe",
-      "category": "Mobilité",
-      "content": "ARC Europe lance SmartRSA : plateforme d'assistance numérique clé en main pour OEM (SmartCall + SmartView). Plus de 60% d'adoption digitale dans certains marchés. Restructuration France : jusqu'à 80 suppressions de postes.",
-      "relevance": "En tant que membre du réseau ARC Europe, l'ACL est directement concerné. SmartRSA pourrait améliorer l'expérience dépannage. La restructuration signale l'impact de l'IA sur ces métiers.",
-      "badge": "NOTABLE",
-      "url": "https://arceurope.com/blog/2026/05/07/digital-roadside-assistance-platform-oem/"
-    },
-    {
-      "id": "2026-06-01-eit-1",
-      "date": "2026-06-01",
-      "club": "EIT Urban Mobility",
-      "category": "Mobilité",
-      "content": "Appel à projets 2026 pour startups mobilité : financement jusqu'à 2,5M€ par entreprise pour solutions de rupture (MaaS, VE, micromobilité, IA logistique).",
-      "relevance": "Les startups financées seront les partenaires ou concurrents potentiels des clubs sur les services mobilité dans 3 à 5 ans.",
-      "badge": "INFO",
-      "url": "https://www.eiturbanmobility.eu/call-for-proposals/financial-support-to-startups-open-call-3/"
-    },
-    {
-      "id": "2026-06-01-tcs-1",
-      "date": "2026-06-01",
-      "club": "TCS",
-      "category": "EU",
-      "content": "TCS partenaire sécurité routière du Tour de Suisse 2026 (17-21 juin). Test annuel pneus été 2026 : les pneumatiques premium distancent nettement les modèles budget.",
-      "relevance": "La visibilité via les événements sportifs est une stratégie d'activation de marque efficace pour les clubs automobiles.",
-      "badge": "INFO",
-      "url": "https://www.tcs.ch/fr/news-events/evenements/tour-de-suisse.php"
     }
   ],
   "trends": [
