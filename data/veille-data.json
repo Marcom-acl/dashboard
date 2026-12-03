@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "next_edition": "",
   "editions": [
     {
@@ -493,15 +493,30 @@
     {
       "date": "2026-12-02",
       "label": "Semaine du 2026-12-02"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "Semaine du 2026-12-03"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-03-saaskia-web-6TSA7w",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Article expliquant à qui s'adresser en cas de panne ou d'accident dans la Grande Région, avec des conseils pratiques pour les automobilistes.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796277399.9768.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796277399.9768.pdf",
+      "date": "2026-12-03"
+    },
     {
       "id": "2026-12-02-saaskia-web-NOcWPm",
       "club": "lessentiel.lu DE",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Guide pratique sur la conduite à tenir en cas de collision avec du gibier au Luxembourg.",
+      "content": "Conseils sur le comportement à adopter en cas de collision avec un animal sauvage au Luxembourg.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796191994.1468.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191994.1468.pdf",
@@ -512,7 +527,7 @@
       "club": "lessentiel.lu FR",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Témoignages et prévention sur les collisions avec le gibier, risque souvent sous-estimé par les automobilistes.",
+      "content": "Témoignages et sensibilisation sur les collisions avec le gibier au Luxembourg, un risque que les automobilistes sous-estiment.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796191986.0627.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191986.0627.pdf",
@@ -523,18 +538,40 @@
       "club": "L'Essentiel",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Réflexes à adopter face à la présence de gibier sur la route.",
+      "content": "Recommandations sur les réflexes à adopter face à la présence de gibier sur la route, dans le cadre de la sécurité routière.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796192029.1174.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796192029.1174.pdf",
       "date": "2026-12-02"
     },
     {
+      "id": "2026-12-02-saaskia-web-ZCYdjL",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Présentation de ce que l'on sait du futur plafonnement des prix des carburants envisagé en Allemagne, pays voisin dont dépend en partie le marché luxembourgeois.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796237815.795.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796237815.795.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-xtIInz",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "L'Allemagne plafonnera les prix des carburants à partir de 2027, une mesure susceptible d'influencer le tourisme carburant au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796237812.5009.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796237812.5009.pdf",
+      "date": "2026-12-02"
+    },
+    {
       "id": "2026-12-02-saaskia-web-wXtulx",
       "club": "infos.rtl.lu",
       "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Le prix du diesel baisse dès mercredi au Luxembourg, selon les nouveaux tarifs des carburants.",
+      "badge": "SURVEILLER",
+      "content": "Le prix du diesel au Luxembourg repart à la baisse dès le mercredi, selon les relevés hebdomadaires sur les carburants.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796191997.7626.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191997.7626.pdf",
@@ -544,11 +581,33 @@
       "id": "2026-12-02-saaskia-web-CYZtfI",
       "club": "today.RTL.lu",
       "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Le diesel et le fioul domestique vont baisser le mercredi, selon les prix annoncés pour les carburants.",
+      "badge": "SURVEILLER",
+      "content": "Annonce de la baisse des prix du diesel et du fioul domestique à partir du mercredi au Luxembourg.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796191989.7409.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191989.7409.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-tfH9Hp",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Une même recharge de véhicule électrique peut coûter sensiblement plus cher selon l'application utilisée, ce qui pose la question de la transparence tarifaire.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796237819.2563.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796237819.2563.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-kpmxQd",
+      "club": "Télécran",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Essai de la VW ID.3 Neo, dont le lancement vise à corriger les points faibles de la première version de la voiture électrique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796237893.3211.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796237893.3211.pdf",
       "date": "2026-12-02"
     },
     {
@@ -556,7 +615,7 @@
       "club": "contacto.lu (Wort.lu/PT)",
       "category": "Veille presse LU",
       "badge": "NOTABLE",
-      "content": "MeteoLux et l'ACL alertent conjointement sur le risque de gel sur les routes luxembourgeoises.",
+      "content": "MeteoLux et l'ACL alertent conjointement sur le risque de gel sur les routes, en raison de la formation de givre et de verglas.",
       "relevance": "ACL explicitement cité : \"ACL\"",
       "url": "https://saaskia.keepcontact.lu/data/files/1796147374.9555.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796147374.9555.pdf",
@@ -567,7 +626,7 @@
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "NOTABLE",
-      "content": "MeteoLux et l'ACL mettent en garde contre les risques de verglas liés au brouillard givrant.",
+      "content": "MeteoLux et l'ACL mettent en garde contre les risques liés au brouillard givrant et au verglas sur les routes luxembourgeoises.",
       "relevance": "ACL explicitement cité : \"ACL\"",
       "url": "https://saaskia.keepcontact.lu/data/files/1796147378.1565.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796147378.1565.pdf",
@@ -578,7 +637,7 @@
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Présentation des changements de transports en commun au Luxembourg et dans la Grande Région pour le mois de décembre.",
+      "content": "Présentation des changements dans les transports en commun en décembre au Luxembourg et dans la Grande Région.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796147361.9004.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796147361.9004.pdf",
@@ -589,7 +648,7 @@
       "club": "infos.rtl.lu",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "En France, les voitures électriques deviennent pour la première fois le premier segment des ventes de véhicules neufs.",
+      "content": "En France, les voitures électriques dominent pour la première fois les ventes de véhicules neufs, signe de la progression du marché européen de l'électrique.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796147382.955.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796147382.955.pdf",
@@ -600,10 +659,21 @@
       "club": "lessentiel.lu DE",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Le circuit de Monnerich fait son retour en compétition automobile après plus de 20 ans d'interruption.",
+      "content": "Le circuit automobile de Mondercange retrouve la compétition après plus de vingt ans, un événement intéressant pour le sport automobile au Luxembourg.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796106846.7811.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796106846.7811.pdf",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "2026-12-01-saaskia-web-txQ45J",
+      "club": "L'Essentiel",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le circuit de Mondercange accueille à nouveau des compétitions de sport automobile.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796106883.2838.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796106883.2838.pdf",
       "date": "2026-12-01"
     },
     {
@@ -615,17 +685,6 @@
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796106842.0002.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796106842.0002.pdf",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "2026-12-01-saaskia-web-txQ45J",
-      "club": "L'Essentiel",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Le circuit de Mondercange va de nouveau accueillir des compétitions sportives.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796106883.2838.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796106883.2838.pdf",
       "date": "2026-12-01"
     },
     {
