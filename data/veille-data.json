@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "next_edition": "",
   "editions": [
     {
@@ -497,103 +497,140 @@
     {
       "date": "2026-12-03",
       "label": "Semaine du 2026-12-03"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Semaine du 2026-12-04"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-03-saaskia-web-CgNuwt",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "L'UE prévoit que la carte grise numérique sera bientôt valable dans toute l'Union, y compris au Luxembourg. Cette évolution concerne directement les démarches administratives des automobilistes.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796317570.0549.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317570.0549.pdf",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-saaskia-web-Ofqkd5",
+      "club": "Delano.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le leasing social de voitures électriques permettrait d'économiser jusqu'à 300 € par mois. Le dispositif intéresse directement les automobilistes et la mobilité électrique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796317561.2966.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317561.2966.pdf",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-saaskia-web-WnZugo",
+      "club": "100komma7.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Un article présente une aide d'environ 150 € par mois pour un véhicule électrique, sous conditions de revenus. Il illustre l'impact du leasing social sur l'achat d'une voiture électrique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796317555.3915.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317555.3915.pdf",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-saaskia-web-ckHhMx",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le Luxembourg lancera son leasing social automobile à partir du 1er janvier, avec une aide pouvant atteindre 10 800 € pour l'électrique. Le dispositif concerne directement la mobilité électrique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796317540.592.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317540.592.pdf",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-saaskia-web-pPoMdQ",
+      "club": "lesfrontaliers.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Comparatif des prix des carburants au Luxembourg, en France, en Belgique et en Allemagne au 3 décembre. Information utile pour les automobilistes frontaliers et le suivi du marché.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796317536.558.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317536.558.pdf",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-saaskia-web-RUX50x",
+      "club": "lesfrontaliers.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le prix du diesel doit baisser dans les stations-service luxembourgeoises. Information pratique pour les automobilistes sur l'évolution des carburants.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796317341.381.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317341.381.pdf",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-saaskia-web-OLP6xp",
+      "club": "paperjam.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le leasing social électrique permettrait jusqu'à 300 € d'économie mensuelle. L'article porte sur un dispositif de mobilité qui intéresse les membres automobilistes.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796317334.3402.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317334.3402.pdf",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-saaskia-web-x1lvkA",
+      "club": "rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le leasing social pour véhicules électriques a été voté et entrera en vigueur l'année prochaine. Il s'agit d'une mesure de politique de mobilité au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796317337.8715.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317337.8715.pdf",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-saaskia-web-2xAVSO",
+      "club": "today.RTL.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le Luxembourg lancera un programme de leasing social automobile en 2027, avec jusqu'à 10 800 € d'aide pour la mobilité électrique. Dispositif de politique de mobilité à suivre.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796317332.8331.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317332.8331.pdf",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-saaskia-web-m7Un9L",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Xavier Bettel plaide pour le dialogue plutôt que des décisions unilatérales concernant la vignette routière belge. Le sujet touche directement les automobilistes luxembourgeois circulant en Belgique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/clippingsTools?id_clipping=120228",
+      "pdf_url": "",
+      "date": "2026-12-03"
+    },
     {
       "id": "2026-12-03-saaskia-web-6TSA7w",
       "club": "Luxemburger Wort",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Article expliquant à qui s'adresser en cas de panne ou d'accident dans la Grande Région, avec des conseils pratiques pour les automobilistes.",
+      "content": "Article classé ACL par SAASKIA sur que faire en cas de panne ou d'accident dans la Grande Région. Il relève directement de l'assistance routière et de la sécurité des automobilistes.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796277399.9768.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796277399.9768.pdf",
       "date": "2026-12-03"
     },
     {
-      "id": "2026-12-02-saaskia-web-NOcWPm",
-      "club": "lessentiel.lu DE",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Conseils sur le comportement à adopter en cas de collision avec un animal sauvage au Luxembourg.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796191994.1468.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191994.1468.pdf",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "2026-12-02-saaskia-web-nfxUIf",
-      "club": "lessentiel.lu FR",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Témoignages et sensibilisation sur les collisions avec le gibier au Luxembourg, un risque que les automobilistes sous-estiment.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796191986.0627.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191986.0627.pdf",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "2026-12-02-saaskia-web-bY6xOI",
-      "club": "L'Essentiel",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Recommandations sur les réflexes à adopter face à la présence de gibier sur la route, dans le cadre de la sécurité routière.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796192029.1174.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796192029.1174.pdf",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "2026-12-02-saaskia-web-ZCYdjL",
-      "club": "infos.rtl.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Présentation de ce que l'on sait du futur plafonnement des prix des carburants envisagé en Allemagne, pays voisin dont dépend en partie le marché luxembourgeois.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796237815.795.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796237815.795.pdf",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "2026-12-02-saaskia-web-xtIInz",
-      "club": "lessentiel.lu FR",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "L'Allemagne plafonnera les prix des carburants à partir de 2027, une mesure susceptible d'influencer le tourisme carburant au Luxembourg.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796237812.5009.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796237812.5009.pdf",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "2026-12-02-saaskia-web-wXtulx",
-      "club": "infos.rtl.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Le prix du diesel au Luxembourg repart à la baisse dès le mercredi, selon les relevés hebdomadaires sur les carburants.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796191997.7626.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191997.7626.pdf",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "2026-12-02-saaskia-web-CYZtfI",
-      "club": "today.RTL.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Annonce de la baisse des prix du diesel et du fioul domestique à partir du mercredi au Luxembourg.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796191989.7409.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191989.7409.pdf",
-      "date": "2026-12-02"
-    },
-    {
       "id": "2026-12-02-saaskia-web-tfH9Hp",
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Une même recharge de véhicule électrique peut coûter sensiblement plus cher selon l'application utilisée, ce qui pose la question de la transparence tarifaire.",
+      "content": "Le coût d'une même recharge de voiture électrique peut varier fortement selon l'application utilisée. Sujet pertinent sur le marché de l'électrique et les usages des conducteurs.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796237819.2563.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796237819.2563.pdf",
@@ -604,10 +641,87 @@
       "club": "Télécran",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Essai de la VW ID.3 Neo, dont le lancement vise à corriger les points faibles de la première version de la voiture électrique.",
+      "content": "Test ou analyse de la VW ID.3 Neo, qui interroge la pertinence du modèle électrique face à la concurrence. Information marché auto pertinente pour le lectorat.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796237893.3211.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796237893.3211.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-ZCYdjL",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "L'Allemagne prévoit de plafonner les prix des carburants à partir de 2027, selon les éléments connus. Mesure susceptible d'influencer les prix frontaliers au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796237815.795.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796237815.795.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-xtIInz",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "À partir de 2027, l'Allemagne va plafonner les prix des carburants. Mesure à suivre pour les automobilistes frontaliers.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796237812.5009.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796237812.5009.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-wXtulx",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le prix du diesel baisse dès le mercredi au Luxembourg. Information pratique sur l'évolution des prix à la pompe.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796191997.7626.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191997.7626.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-CYZtfI",
+      "club": "today.RTL.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le diesel et le fioul de chauffage vont baisser le mercredi. Information sur l'évolution des prix des carburants.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796191989.7409.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191989.7409.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-NOcWPm",
+      "club": "lessentiel.lu DE",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Article classé ACL par SAASKIA sur le comportement à adopter en cas de collision avec un animal sauvage au Luxembourg. Il porte sur la sécurité routière et l'accompagnement des automobilistes.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796191994.1468.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191994.1468.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-nfxUIf",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Témoignage sur les collisions avec le gibier au Luxembourg, présenté comme un risque que l'on sous-estime. Article classé ACL, pertinent pour la sécurité routière.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796191986.0627.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796191986.0627.pdf",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-02-saaskia-web-bY6xOI",
+      "club": "L'Essentiel",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Conseils sur les bons réflexes à adopter face à du gibier sur la route. Article classé ACL, en lien avec la sécurité routière.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796192029.1174.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796192029.1174.pdf",
       "date": "2026-12-02"
     },
     {
@@ -12248,16 +12362,6 @@
       "relevance": "Transformation de l'assistance de réactive vers prédictive grâce aux données véhicule connecté. Chantier technologique qui concerne l'ACL en tant que membre du réseau ARC.",
       "url": "https://arceurope.com/blog/2026/06/04/how-connected-cars-are-transforming-roadside-assistance/",
       "date": "2026-06-04"
-    },
-    {
-      "id": "2026-06-15-oeamtc-1",
-      "club": "ÖAMTC",
-      "category": "EU",
-      "badge": "NOTABLE",
-      "content": "79e Assemblée générale du 2 juin 2026 : l'ÖAMTC dépasse les 2,6 millions de membres, bilan 2025 positif malgré l'inflation. Préparation renforcée de la saison estivale (115 bases, 8 centres de conduite, 24 hélicoptères SMUR).",
-      "relevance": "Croissance continue d'un club en contexte économique difficile. Démontre que la valeur perçue du club résiste à la pression inflationniste.",
-      "url": "https://www.oeamtc.at/news/mehr-als-2-6-millionen-menschen-vertrauen-auf-den-mobilitaetsclub-79855174",
-      "date": "2026-06-03"
     }
   ],
   "trends": [
