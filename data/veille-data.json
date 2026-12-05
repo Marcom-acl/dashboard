@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "next_edition": "",
   "editions": [
     {
@@ -501,15 +501,41 @@
     {
       "date": "2026-12-04",
       "label": "Semaine du 2026-12-04"
+    },
+    {
+      "date": "2026-12-05",
+      "label": "Semaine du 2026-12-05"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-04-saaskia-web-BHBvhM",
+      "club": "today.RTL.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Les prix des carburants vont augmenter au Luxembourg à partir de vendredi.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796365885.0579.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796365885.0579.pdf",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "2026-12-03-saaskia-web-LbYjWd",
+      "club": "chronicle.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le ministre Soler inaugure le parc éolien de Schieren, qui alimentera environ 8 300 personnes en électricité.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796317566.4781.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317566.4781.pdf",
+      "date": "2026-12-03"
+    },
     {
       "id": "2026-12-03-saaskia-web-CgNuwt",
       "club": "lessentiel.lu FR",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "L'UE prévoit que la carte grise numérique sera bientôt valable dans toute l'Union, y compris au Luxembourg. Cette évolution concerne directement les démarches administratives des automobilistes.",
+      "content": "La carte grise numérique sera bientôt reconnue dans toute l'UE, y compris au Luxembourg.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796317570.0549.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317570.0549.pdf",
@@ -520,7 +546,7 @@
       "club": "Delano.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Le leasing social de voitures électriques permettrait d'économiser jusqu'à 300 € par mois. Le dispositif intéresse directement les automobilistes et la mobilité électrique.",
+      "content": "Le leasing social pour voitures électriques permettrait d'économiser jusqu'à 300 € par mois.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796317561.2966.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317561.2966.pdf",
@@ -530,11 +556,22 @@
       "id": "2026-12-03-saaskia-web-WnZugo",
       "club": "100komma7.lu",
       "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Un article présente une aide d'environ 150 € par mois pour un véhicule électrique, sous conditions de revenus. Il illustre l'impact du leasing social sur l'achat d'une voiture électrique.",
+      "badge": "INFO",
+      "content": "Un leasing électrique à 150 € par mois serait possible pour un véhicule d'environ 44 000 €.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796317555.3915.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317555.3915.pdf",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-saaskia-web-Sx3Dno",
+      "club": "Agefi.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le Luxembourg participe à un programme de 2,1 milliards d'euros pour les carburants d'aviation durables.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796317558.7164.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317558.7164.pdf",
       "date": "2026-12-03"
     },
     {
@@ -542,7 +579,7 @@
       "club": "infos.rtl.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Le Luxembourg lancera son leasing social automobile à partir du 1er janvier, avec une aide pouvant atteindre 10 800 € pour l'électrique. Le dispositif concerne directement la mobilité électrique.",
+      "content": "Le Luxembourg lance son leasing social automobile à partir du 1er janvier, avec une aide allant jusqu'à 10 800 € pour un véhicule électrique.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796317540.592.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317540.592.pdf",
@@ -552,8 +589,8 @@
       "id": "2026-12-03-saaskia-web-pPoMdQ",
       "club": "lesfrontaliers.lu",
       "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Comparatif des prix des carburants au Luxembourg, en France, en Belgique et en Allemagne au 3 décembre. Information utile pour les automobilistes frontaliers et le suivi du marché.",
+      "badge": "SURVEILLER",
+      "content": "Comparatif des prix des carburants au Luxembourg, en France, en Belgique et en Allemagne au 3 décembre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796317536.558.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317536.558.pdf",
@@ -563,8 +600,8 @@
       "id": "2026-12-03-saaskia-web-RUX50x",
       "club": "lesfrontaliers.lu",
       "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Le prix du diesel doit baisser dans les stations-service luxembourgeoises. Information pratique pour les automobilistes sur l'évolution des carburants.",
+      "badge": "SURVEILLER",
+      "content": "Le prix du diesel va baisser dans les stations-service luxembourgeoises.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796317341.381.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317341.381.pdf",
@@ -575,7 +612,7 @@
       "club": "paperjam.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Le leasing social électrique permettrait jusqu'à 300 € d'économie mensuelle. L'article porte sur un dispositif de mobilité qui intéresse les membres automobilistes.",
+      "content": "Le leasing social électrique permettrait une économie mensuelle allant jusqu'à 300 €.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796317334.3402.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317334.3402.pdf",
@@ -586,7 +623,7 @@
       "club": "rtl.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Le leasing social pour véhicules électriques a été voté et entrera en vigueur l'année prochaine. Il s'agit d'une mesure de politique de mobilité au Luxembourg.",
+      "content": "Le leasing social pour véhicules électriques a été voté et entrera en vigueur l'année prochaine.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796317337.8715.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317337.8715.pdf",
@@ -597,7 +634,7 @@
       "club": "today.RTL.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Le Luxembourg lancera un programme de leasing social automobile en 2027, avec jusqu'à 10 800 € d'aide pour la mobilité électrique. Dispositif de politique de mobilité à suivre.",
+      "content": "Le Luxembourg lancera un leasing social automobile en 2027, avec jusqu'à 10 800 € d'aide pour la mobilité électrique.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796317332.8331.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796317332.8331.pdf",
@@ -608,7 +645,7 @@
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Xavier Bettel plaide pour le dialogue plutôt que des décisions unilatérales concernant la vignette routière belge. Le sujet touche directement les automobilistes luxembourgeois circulant en Belgique.",
+      "content": "Xavier Bettel privilégie le dialogue plutôt que des décisions unilatérales concernant la vignette routière belge.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/clippingsTools?id_clipping=120228",
       "pdf_url": "",
@@ -619,7 +656,7 @@
       "club": "Luxemburger Wort",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Article classé ACL par SAASKIA sur que faire en cas de panne ou d'accident dans la Grande Région. Il relève directement de l'assistance routière et de la sécurité des automobilistes.",
+      "content": "Article classé ACL sur l'assistance en cas de panne ou d'accident dans la Grande Région, avec la question de savoir qui aide l'automobiliste. Le titre ne cite pas explicitement l'ACL.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796277399.9768.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796277399.9768.pdf",
@@ -12342,26 +12379,6 @@
       "relevance": "Position de lobbying voyage aérien - pertinente pour les clubs proposant assistance voyage.",
       "url": "https://www.anwb.nl/nieuws",
       "date": "2026-06-05"
-    },
-    {
-      "id": "2026-06-15-fdm-1",
-      "club": "FDM",
-      "category": "EU",
-      "badge": "SURVEILLER",
-      "content": "Discours du Grundlovsdag (5 juin 2026) : le FDM, représentant plus de 284 000 foyers, appelle le nouveau gouvernement danois à une réforme fiscale automobile, au gel des hausses de taxes prévues et à une harmonisation nationale des règles de stationnement.",
-      "relevance": "Lobbying politique institutionnel fort d'un club de taille comparable. Illustre comment un club peut peser dans le débat fiscal automobile en s'appuyant sur sa base membre.",
-      "url": "https://fdm.dk/nyheder/fdm-mener/grundlovstale-2026",
-      "date": "2026-06-04"
-    },
-    {
-      "id": "2026-06-15-arc-2",
-      "club": "ARC Europe",
-      "category": "Mobilité",
-      "badge": "SURVEILLER",
-      "content": "Partenariat avec DRVN Solutions pour intégrer les données des voitures connectées dans l'assistance : diagnostic précoce, résolution à distance, dispatch optimisé. La voiture connectée devient le déclencheur d'une assistance prédictive.",
-      "relevance": "Transformation de l'assistance de réactive vers prédictive grâce aux données véhicule connecté. Chantier technologique qui concerne l'ACL en tant que membre du réseau ARC.",
-      "url": "https://arceurope.com/blog/2026/06/04/how-connected-cars-are-transforming-roadside-assistance/",
-      "date": "2026-06-04"
     }
   ],
   "trends": [
