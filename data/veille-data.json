@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-06",
   "next_edition": "",
   "editions": [
     {
@@ -505,18 +505,55 @@
     {
       "date": "2026-12-05",
       "label": "Semaine du 2026-12-05"
+    },
+    {
+      "date": "2026-12-06",
+      "label": "Semaine du 2026-12-06"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-04-saaskia-web-Yv70cR",
+      "club": "tageblatt.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Présentation de la soirée de remise du titre de Sportif de l'année 2026, retransmise en direct sur internet. Le sujet relève du sport et n'a pas de lien avec l'ACL ni avec la mobilité.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796365887.9064.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796365887.9064.pdf",
+      "date": "2026-12-04"
+    },
     {
       "id": "2026-12-04-saaskia-web-BHBvhM",
       "club": "today.RTL.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Les prix des carburants vont augmenter au Luxembourg à partir de vendredi.",
+      "content": "Annonce d'une hausse des prix des carburants au Luxembourg à partir du vendredi. Information directement liée au coût de la mobilité automobile et à la préoccupation des automobilistes.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796365885.0579.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796365885.0579.pdf",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-saaskia-web-lxV7KW",
+      "club": "tageblatt.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Patrizia Van der Weken et Ruben Querinjean sont désignés sportifs de l'année 2026 au Luxembourg. Article sportif sans lien avec l'ACL ni avec la mobilité.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796365882.6935.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796365882.6935.pdf",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-saaskia-web-LlUsqM",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Article sportif consacré à l'athlétisme, qui évoque la domination de certains athlètes dans cette discipline. Sujet sans lien avec l'ACL ni avec la mobilité.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796367253.9979.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796367253.9979.pdf",
       "date": "2026-12-04"
     },
     {
@@ -12369,16 +12406,6 @@
       "relevance": "La validation scientifique de la supériorité sécuritaire des robotaxis renforce les arguments réglementaires pour leur déploiement en Europe.",
       "url": "https://techcrunch.com/2026/06/10/waymo-says-it-built-a-better-benchmark-for-comparing-robotaxis-to-humans/",
       "date": "2026-06-10"
-    },
-    {
-      "id": "2026-06-15-anwb-1",
-      "club": "ANWB",
-      "category": "EU",
-      "badge": "INFO",
-      "content": "L'ANWB se déclare satisfaite des règles existantes de compensation pour retards de vols, malgré l'absence d'accord UE sur un nouveau règlement passagers aériens (5 juin 2026).",
-      "relevance": "Position de lobbying voyage aérien - pertinente pour les clubs proposant assistance voyage.",
-      "url": "https://www.anwb.nl/nieuws",
-      "date": "2026-06-05"
     }
   ],
   "trends": [
