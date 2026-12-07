@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06",
-  "next_edition": "",
+  "generated_at": "2026-12-07",
+  "next_edition": "2026-12-14",
   "editions": [
     {
       "date": "2026-06-15",
@@ -509,9 +509,93 @@
     {
       "date": "2026-12-06",
       "label": "Semaine du 2026-12-06"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Semaine du 2026-12-07"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-07-aci-1",
+      "date": "2026-07-23",
+      "club": "ACI",
+      "category": "EU",
+      "content": "L'ACI pilote pour le ministère italien de l'Industrie (MIMIT) un dispositif de location sociale longue durée jusqu'en 2030 (budget de 50 millions d'euros) : environ 3 250 véhicules neufs à faibles émissions loués 100 euros par mois pendant 36 mois (12 000 km/an) aux ménages dont le revenu ISEE est inférieur à 30 000 euros et qui mettent à la casse un véhicule Euro 4 ou antérieur.",
+      "relevance": "L'ACI devient opérateur d'un programme public de renouvellement automobile social, un positionnement institutionnel fort ; l'ACL pourrait explorer avec l'État luxembourgeois un dispositif comparable d'aide à la mobilité pour les ménages modestes et se positionner comme partenaire opérationnel.",
+      "badge": "NOTABLE",
+      "url": "https://aci.gov.it/comunicati-stampa/aci-e-mimit-presentano-noleggio-sociale-a-lungo-termine/"
+    },
+    {
+      "id": "2026-12-07-aci-2",
+      "date": "2026-11-05",
+      "club": "ACI",
+      "category": "Mobilité",
+      "content": "Via le projet RicaricACI mené avec Atlante Italia, l'Automobile Club Como a inauguré à Menaggio une nouvelle borne de recharge publique pour véhicules électriques, avec un second point prévu et des tarifs préférentiels pour les sociétaires ACI.",
+      "relevance": "Ce modèle de déploiement local de bornes avec tarif membre pourrait inspirer un partenariat comparable de l'ACL avec un opérateur de recharge au Luxembourg, renforçant son rôle de facilitateur local de la mobilité électrique.",
+      "badge": "INFO",
+      "url": "https://www.soldionline.it/notizie/economia-politica/menaggio-accelera-sullelettrico-nuova-ricarica-pubblica-e-tariffe-aci"
+    },
+    {
+      "id": "2026-12-07-adac-1",
+      "date": "2026-10-05",
+      "club": "ADAC",
+      "category": "EU",
+      "content": "L'ADAC reporte sa hausse de cotisation prévue au 1er janvier 2027 (de 10 à 35 euros par an selon les formules, jusqu'à 239 puis 294 euros pour la formule familiale premium), faute d'une autorisation ferme de l'administration fiscale fédérale allemande (Bundeszentralamt für Steuern) ; la nouvelle tarification, votée en assemblée générale le 23 mai 2026, devrait entrer en vigueur au premier semestre 2027 avec un préavis de trois mois.",
+      "relevance": "Ce blocage administratif sur une hausse déjà votée illustre la sensibilité réglementaire des augmentations de cotisation dans les grands clubs automobiles ; l'ACL pourrait documenter cette séquence comme référence si une révision de ses propres tarifs était envisagée.",
+      "badge": "SURVEILLER",
+      "url": "https://www.adac.de/der-adac/verein/corporate-news/adac-zukunftssicher/"
+    },
+    {
+      "id": "2026-12-07-adac-2",
+      "date": "2026-11-20",
+      "club": "ADAC",
+      "category": "EU",
+      "content": "Un sondage Civey réalisé du 10 au 18 novembre 2026 pour l'ADAC Südbayern auprès de 2000 personnes montre que plus d'un Bavarois sur deux se sent financièrement pénalisé par le coût de sa mobilité quotidienne.",
+      "relevance": "Ce type de sondage régional chiffre un ressenti que l'ACL pourrait également mesurer au Luxembourg pour étayer ses prises de position sur le coût de la mobilité auprès des autorités et des médias.",
+      "badge": "INFO",
+      "url": "https://www.adac.de/der-adac/regionalclubs/suedbayern/news/umfrage-steigende-mobilitaetskosten-belastung-bayern-2026/"
+    },
+    {
+      "id": "2026-12-07-oeamtc-1",
+      "date": "2026-12-04",
+      "club": "ÖAMTC",
+      "category": "Mobilité",
+      "content": "L'ÖAMTC publie un fact-check de plusieurs idées reçues sur les vacances d'hiver en voiture, dont l'autonomie des véhicules électriques par temps froid (baisse possible jusqu'à un tiers), jugée non rédhibitoire grâce à une planification des arrêts de recharge.",
+      "relevance": "Ce format éditorial de démontage de mythes est un outil de communication simple et réutilisable pour rassurer les membres de l'ACL sur la mobilité électrique en hiver et en voyage transfrontalier.",
+      "badge": "INFO",
+      "url": "https://www.oeamtc.at/presse/oeamtc-mythen-rund-um-den-winterurlaub-im-faktencheck-90944421"
+    },
+    {
+      "id": "2026-12-07-anwb-1",
+      "date": "2026-12-02",
+      "club": "ANWB",
+      "category": "EU",
+      "content": "La coalition néerlandaise pour la sécurité routière (dont l'ANWB) réagit au rapport 2026 sur l'état de la sécurité routière aux Pays-Bas, alertant sur un recul des progrès et demandant au gouvernement de replacer le sujet en tête de l'agenda avec un budget à la hauteur des enjeux, sous peine d'éloigner l'objectif zéro victime en 2050.",
+      "relevance": "L'ACL pourrait comparer les statistiques de sécurité routière luxembourgeoises à cette tendance néerlandaise et évaluer l'opportunité d'une prise de parole conjointe similaire auprès des autorités luxembourgeoises.",
+      "badge": "INFO",
+      "url": "https://www.anwb.nl/belangenbehartiging/nieuws/2026/december/reactie-verkeersveiligheidscoalitie-op-de-staat-van-de-verkeersveiligheid-2026"
+    },
+    {
+      "id": "2026-12-07-aaa-1",
+      "date": "2026-11-23",
+      "club": "AAA",
+      "category": "Mobilité",
+      "content": "Pour la deuxième année consécutive, AAA et l'association MADD (Mothers Against Drunk Driving) ont lancé une campagne pour Thanksgiving 2026 incitant les automobilistes à prévoir un retour sobre (conducteur désigné, VTC, transport public ou robotaxi Waymo), dans la continuité d'un partenariat noué fin 2025.",
+      "relevance": "L'intégration d'un service de véhicules autonomes dans une campagne de sécurité routière grand public est un signal à surveiller sur la manière dont les clubs automobiles anticipent l'arrivée des robotaxis ; l'ACL pourrait suivre ce partenariat pour évaluer sa transposabilité en Europe.",
+      "badge": "SURVEILLER",
+      "url": "https://mwg.aaa.com/news/press-release/november-23-2026"
+    },
+    {
+      "id": "2026-12-07-roole-1",
+      "date": "2026-12-01",
+      "club": "Roole",
+      "category": "EU",
+      "content": "Roole publie son point mensuel sur ce qui change pour les automobilistes en décembre 2026 : plafond d'exonération de la prime carburant relevé à 1000 euros pour les versements entre le 1er octobre et le 31 décembre 2026, baisse des prix à la pompe en novembre après plusieurs mois de prix élevés, et dates des vacances de Noël (19 décembre au 4 janvier).",
+      "relevance": "Ce format de synthèse réglementaire mensuelle fidélise par l'utilité pratique sans coût marketing élevé ; l'ACL pourrait envisager une newsletter mensuelle équivalente sur ce qui change pour les automobilistes au Luxembourg.",
+      "badge": "INFO",
+      "url": "https://media.roole.fr/quotidien/au-volant/ce-qui-change-pour-les-automobilistes-en-decembre-2026-carburants-aides-financieres-recharge-stationnement"
+    },
     {
       "id": "2026-12-04-saaskia-web-Yv70cR",
       "club": "tageblatt.lu",
@@ -12409,15 +12493,17 @@
     }
   ],
   "trends": [
-    "Digitalisation des démarches réglementaires liées au véhicule : permis de conduire dématérialisé en Allemagne (ADAC) et vignette autoroutière 100% numérique en Autriche dès 2027 (ÖAMTC) illustrent une bascule générale vers le tout-digital.",
-    "Les clubs comme points de vente privilégiés de produits publics : l'ÖAMTC capitalise sur son réseau d'agences pour vendre en avance la vignette 2027 sans délai de rétractation, un avantage commercial face à l'achat en ligne.",
-    "Les statistiques de sécurité routière comme outil de plaidoyer : l'ACI publie un bilan semestriel chiffré avec l'institut national de statistique, renforçant sa légitimité d'interlocuteur sur la sécurité routière.",
-    "Valorisation du patrimoine automobile comme levier d'engagement communautaire : l'ACI mobilise ses membres passionnés autour d'un rassemblement de modèles historiques lors d'un salon dédié."
+    "Tension entre hausses tarifaires votées et blocages réglementaires : l'ADAC montre qu'une augmentation de cotisation approuvée en assemblée générale peut être retardée par un simple défaut d'autorisation administrative, un risque à anticiper pour toute révision tarifaire.",
+    "Les clubs comme opérateurs de politiques publiques de mobilité sociale : l'ACI gère pour le compte de l'État italien un dispositif de location automobile à bas coût pour ménages modestes, un rôle d'intermédiaire entre citoyens et pouvoirs publics.",
+    "Démystification de la mobilité électrique en hiver : l'ÖAMTC multiplie les contenus pédagogiques rassurants sur l'autonomie des véhicules électriques par grand froid, un terrain de communication à occuper.",
+    "Convergence entre clubs automobiles et véhicules autonomes : le partenariat AAA-MADD-Waymo pour les fêtes de fin d'année illustre une intégration croissante des robotaxis dans les messages de sécurité routière outre-Atlantique.",
+    "Les sondages d'opinion régionaux comme outil de plaidoyer sur le coût de la mobilité : l'ADAC Südbayern chiffre le ressenti des automobilistes bavarois, une pratique transposable pour étayer un discours institutionnel."
   ],
   "signals": [
-    "Risque de confusion pour les automobilistes autrichiens entre vignette papier encore en stock et vignette 2027 uniquement digitale, un point de friction potentiellement transposable si le Luxembourg évoluait vers un dispositif comparable.",
-    "Expansion progressive du permis numérique en Europe (Allemagne fin 2026, harmonisation UE pas avant 2030) : un calendrier à surveiller pour anticiper d'éventuelles obligations d'interopérabilité transfrontalière.",
-    "Paradoxe sécurité routière en Italie (accidents en hausse, mortalité en baisse) qui pourrait aussi se vérifier au Luxembourg et mériter un suivi statistique local.",
-    "Calme relatif de la communication des clubs anglo-saxons (RAC, AA, AAA) et de plusieurs clubs francophones (TCS, Touring, Roole) cette semaine, à surveiller pour une éventuelle actualité de rattrapage en décembre."
+    "Le calendrier de la hausse de cotisation ADAC (décalée au premier semestre 2027) est à surveiller pour en tirer des enseignements sur la communication d'une révision tarifaire.",
+    "L'ouverture du dispositif de location sociale ACI-MIMIT (guichet encore non annoncé, click day attendu courant 2027) pourrait inspirer un projet pilote similaire au Luxembourg si la demande s'avère forte.",
+    "L'alerte de la coalition néerlandaise sur le recul des progrès de sécurité routière pourrait se retrouver dans les statistiques luxembourgeoises ; un point à vérifier avec les données nationales.",
+    "Calme relatif de plusieurs clubs cette semaine (TCS, RACE, Touring Belgique, RAC, AA) sans nouvelle publication confirmée, à surveiller pour une éventuelle actualité de rattrapage en fin d'année.",
+    "Le déploiement de bornes de recharge locales avec tarifs préférentiels pour les sociétaires (ACI Como) est un modèle à suivre pour évaluer sa réplicabilité au Luxembourg avec un opérateur de recharge."
   ]
 }
