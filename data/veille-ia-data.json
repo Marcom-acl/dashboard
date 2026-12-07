@@ -1,6 +1,90 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-07",
   "items": [
+    {
+      "date": "2026-11-18",
+      "theme": "Design & branding",
+      "titre": "OMR et zeroheight formalisent un workflow de gouvernance IA pour design systems",
+      "synthese": "OMR a publié le 18 novembre 2026 un article détaillant un workflow de gouvernance pour préserver la cohérence d'un design system face à la généralisation des outils de création IA. Le modèle proposé structure la production en cinq phases avec quatre points de contrôle, dont une vérification de conformité où le responsable du design system valide les tokens, composants, états et exceptions générés par l'IA avant diffusion. L'article s'appuie sur l'étude 2026 de zeroheight, qui indique que 82% des 123 praticiens interrogés utilisent déjà l'IA sous une forme ou une autre dans leur travail de design, mais que 59% constatent l'apparition d'interfaces qui contournent le design system en place. D'autres enquêtes citées par ailleurs donnent des taux d'adoption plus variables selon les échantillons interrogés, signe que la pratique de gouvernance reste encore peu standardisée dans le secteur.",
+      "actionACL": "Désigner un responsable de la cohérence visuelle côté ACL chargé de valider tout visuel ou maquette produit avec un outil IA générative avant publication, sur le modèle du point de contrôle de conformité décrit par OMR. Documenter les règles de marque (couleurs, typographies, ton) dans un format exploitable par les outils IA utilisés en interne, pour limiter les créations qui s'écartent de la charte ACL.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "NOTABLE",
+      "sources": [
+        {
+          "name": "OMR",
+          "url": "https://omr.com/en/reviews/contenthub/ai-design-system"
+        },
+        {
+          "name": "zeroheight",
+          "url": "https://zeroheight.com/resources/state-of-ai-in-design-systems/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "theme": "IA générative en marketing",
+      "titre": "OpenAI lance « Businesses in ChatGPT », profils d'entreprise en bêta",
+      "synthese": "Le 10 novembre 2026, OpenAI a lancé en bêta « Businesses in ChatGPT », qui permet aux entreprises éligibles de revendiquer et vérifier un profil officiel dans ChatGPT, utilisé chaque semaine par environ 1,2 milliard de personnes. Les entreprises peuvent suivre des indicateurs agrégés (mentions, clics vers leur site) une fois un seuil d'interactions atteint, et déployer des « Business Agents » pour répondre aux questions des clients directement dans le chat. Pour l'instant, les Business Agents sont réservés aux entreprises de l'e-commerce et des services en ligne basées aux États-Unis, et OpenAI teste un sponsoring payant de ces agents via ChatGPT Ads, avec un marquage distinct du contenu publicitaire. OpenAI précise que revendiquer un profil ne garantit ni un meilleur classement dans les réponses ni davantage de ventes, et que les entreprises n'ont pas accès aux conversations privées des utilisateurs. Le Business Hub et les Business Agents sont gratuits au lancement, avec une extension prévue à d'autres pays et catégories d'activité.",
+      "actionACL": "Suivre l'ouverture géographique de Businesses in ChatGPT et se positionner pour revendiquer un profil ACL dès que l'Europe ou le secteur des services aux membres devient éligible, afin de maîtriser les informations affichées sur l'association dans les réponses de ChatGPT. Ne pas investir dans un Business Agent avant l'élargissement hors e-commerce américain, mais documenter dès maintenant les contenus de référence (services, adhésion, contacts) qui pourraient l'alimenter.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "SURVEILLER",
+      "sources": [
+        {
+          "name": "OpenAI (officiel)",
+          "url": "https://openai.com/index/introducing-businesses-chatgpt/"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/tech/openai-launches-businesses-in-chatgpt-letting-companies-claim-profiles-deploy-ai-agents"
+        },
+        {
+          "name": "AIBusiness",
+          "url": "https://aibusiness.com/generative-ai/openai-s-businesses-in-chatgpt-targets-enterprise-trust"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "theme": "Social & Ads",
+      "titre": "Emplifi : l'engagement Instagram des marques bondit de 68% au T3 2026",
+      "synthese": "Emplifi a publié le 15 octobre 2026 son rapport Q3 2026 Social Media Benchmarks, basé sur l'analyse de comptes de marques dans le monde. Le taux d'engagement Instagram par impression atteint 1,52% au niveau mondial et 1,51% aux États-Unis, en hausse de respectivement 68% et 97% sur un an, les partages devenant la deuxième interaction la plus fréquente après les likes avec plus de 10% des interactions mondiales. Le taux de clic publicitaire mondial progresse de 25% sur un an pour atteindre 1,24% au T3, avec un pic à 1,28% en septembre ; aux États-Unis, le CTR grimpe de 30% à 2,05% au T3 et 2,09% en septembre, son plus haut niveau sur les quinze derniers mois analysés. Ces chiffres confirment une hausse simultanée de l'engagement organique et de la performance publicitaire sur Instagram, Emplifi s'appuyant sur ses propres comptes clients plutôt que sur un panel indépendant.",
+      "actionACL": "Utiliser ces repères (CTR mondial 1,24%, engagement Instagram +68%) comme base de comparaison lors du prochain bilan trimestriel des campagnes social ads de l'ACL, plutôt que comme objectif absolu. Tester sur Instagram un format misant sur le partage (sondage, astuce pratique, infographie), le canal où l'engagement organique progresse le plus fortement selon ce rapport.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "INFO",
+      "sources": [
+        {
+          "name": "Emplifi (communiqué officiel)",
+          "url": "https://emplifi.io/press/emplifi-q3-2026-social-media-benchmarks/"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/emplifi-finds-instagram-engagement-rates-for-brands-are-up-nearly-70-worldwide-302910005.html"
+        },
+        {
+          "name": "MarTech Series",
+          "url": "https://martechseries.com/technology/emplifi-finds-instagram-engagement-rates-for-brands-are-up-nearly-70-worldwide/"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-05",
+      "theme": "CRM & member marketing",
+      "titre": "Higher Logic publie son benchmark email adhérents associatifs 2025-2026",
+      "synthese": "Higher Logic a publié le 5 mars 2026 son rapport Association Email Benchmark 2025-2026, construit à partir des données de près de 1 500 associations et organisations à but non lucratif et de plus de 2 milliards d'e-mails envoyés. Le taux d'ouverture moyen atteint 33,54%, contre 32,84% un an plus tôt, et le taux de clic moyen progresse à 2,68% contre 2,5%, tandis que la délivrabilité moyenne se maintient autour de 99%. Le rapport souligne que le volume d'e-mails envoyés par les associations augmente plus vite que l'engagement, et que les objets de moins de 40 caractères obtiennent de meilleurs résultats. Les organisations qui segmentent, personnalisent et automatisent leurs envois affichent des performances nettement supérieures à celles qui diffusent des campagnes identiques à toute leur base.",
+      "actionACL": "Comparer les taux d'ouverture et de clic des newsletters et communications adhérents de l'ACL à ces repères (33,54% d'ouverture, 2,68% de clic) pour objectiver la performance actuelle. Prioriser à court terme le raccourcissement des objets d'e-mail et le déploiement de segments automatisés (nouveaux membres, renouvellements, inactifs) plutôt que des envois uniformes à toute la base.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "NOTABLE",
+      "sources": [
+        {
+          "name": "Higher Logic (blog)",
+          "url": "https://higherlogic.com/blog/association-email-benchmark-insights-for-2026"
+        },
+        {
+          "name": "Higher Logic (actualité)",
+          "url": "https://www.higherlogic.com/news/association-email-benchmark-report-highlights-marketing-trends-and-opportunities/"
+        }
+      ]
+    },
     {
       "date": "2026-11-10",
       "theme": "Design & branding",
