@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-07",
-  "next_edition": "2026-12-14",
+  "next_edition": "",
   "editions": [
     {
       "date": "2026-06-15",
@@ -517,44 +517,169 @@
   ],
   "items": [
     {
-      "id": "2026-12-07-aci-1",
-      "date": "2026-07-23",
-      "club": "ACI",
-      "category": "EU",
-      "content": "L'ACI pilote pour le ministère italien de l'Industrie (MIMIT) un dispositif de location sociale longue durée jusqu'en 2030 (budget de 50 millions d'euros) : environ 3 250 véhicules neufs à faibles émissions loués 100 euros par mois pendant 36 mois (12 000 km/an) aux ménages dont le revenu ISEE est inférieur à 30 000 euros et qui mettent à la casse un véhicule Euro 4 ou antérieur.",
-      "relevance": "L'ACI devient opérateur d'un programme public de renouvellement automobile social, un positionnement institutionnel fort ; l'ACL pourrait explorer avec l'État luxembourgeois un dispositif comparable d'aide à la mobilité pour les ménages modestes et se positionner comme partenaire opérationnel.",
-      "badge": "NOTABLE",
-      "url": "https://aci.gov.it/comunicati-stampa/aci-e-mimit-presentano-noleggio-sociale-a-lungo-termine/"
-    },
-    {
-      "id": "2026-12-07-aci-2",
-      "date": "2026-11-05",
-      "club": "ACI",
-      "category": "Mobilité",
-      "content": "Via le projet RicaricACI mené avec Atlante Italia, l'Automobile Club Como a inauguré à Menaggio une nouvelle borne de recharge publique pour véhicules électriques, avec un second point prévu et des tarifs préférentiels pour les sociétaires ACI.",
-      "relevance": "Ce modèle de déploiement local de bornes avec tarif membre pourrait inspirer un partenariat comparable de l'ACL avec un opérateur de recharge au Luxembourg, renforçant son rôle de facilitateur local de la mobilité électrique.",
+      "id": "2026-12-07-saaskia-web-41POz8",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
       "badge": "INFO",
-      "url": "https://www.soldionline.it/notizie/economia-politica/menaggio-accelera-sullelettrico-nuova-ricarica-pubblica-e-tariffe-aci"
+      "content": "Article sur la dépréciation des voitures d'occasion et la valeur de revente future des véhicules actuels. Sujet pertinent pour le marché automobile au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796630549.539.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796630549.539.pdf",
+      "date": "2026-12-07"
     },
     {
-      "id": "2026-12-07-adac-1",
-      "date": "2026-10-05",
-      "club": "ADAC",
-      "category": "EU",
-      "content": "L'ADAC reporte sa hausse de cotisation prévue au 1er janvier 2027 (de 10 à 35 euros par an selon les formules, jusqu'à 239 puis 294 euros pour la formule familiale premium), faute d'une autorisation ferme de l'administration fiscale fédérale allemande (Bundeszentralamt für Steuern) ; la nouvelle tarification, votée en assemblée générale le 23 mai 2026, devrait entrer en vigueur au premier semestre 2027 avec un préavis de trois mois.",
-      "relevance": "Ce blocage administratif sur une hausse déjà votée illustre la sensibilité réglementaire des augmentations de cotisation dans les grands clubs automobiles ; l'ACL pourrait documenter cette séquence comme référence si une révision de ses propres tarifs était envisagée.",
+      "id": "2026-12-07-saaskia-web-hzAyaM",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "url": "https://www.adac.de/der-adac/verein/corporate-news/adac-zukunftssicher/"
+      "content": "Article classé mobilité dont le titre très court ne permet pas de préciser le sujet. Une lecture du contenu est nécessaire pour évaluer la pertinence.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796624980.4755.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796624980.4755.pdf",
+      "date": "2026-12-07"
     },
     {
-      "id": "2026-12-07-adac-2",
-      "date": "2026-11-20",
-      "club": "ADAC",
-      "category": "EU",
-      "content": "Un sondage Civey réalisé du 10 au 18 novembre 2026 pour l'ADAC Südbayern auprès de 2000 personnes montre que plus d'un Bavarois sur deux se sent financièrement pénalisé par le coût de sa mobilité quotidienne.",
-      "relevance": "Ce type de sondage régional chiffre un ressenti que l'ACL pourrait également mesurer au Luxembourg pour étayer ses prises de position sur le coût de la mobilité auprès des autorités et des médias.",
+      "id": "2026-12-07-saaskia-web-72DzWN",
+      "club": "today.RTL.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Report une nouvelle fois de l'accord sur la décarbonation du secteur maritime, au niveau européen. Thème de transport à suivre, sans lien direct avec le Luxembourg routier.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625046.611.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625046.611.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-8b9QaM",
+      "club": "Delano.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Feu vert pour 60 millions d'euros d'aides publiques luxembourgeoises en faveur du carburant d'aviation synthétique. Sujet de mobilité et de politique énergétique au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625070.1334.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625070.1334.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-TPBdi8",
+      "club": "Agefi.lu",
+      "category": "Veille presse LU",
       "badge": "INFO",
-      "url": "https://www.adac.de/der-adac/regionalclubs/suedbayern/news/umfrage-steigende-mobilitaetskosten-belastung-bayern-2026/"
+      "content": "Nomination de Tristan Hartman à la tête d'Autoglas Luxembourg, acteur du secteur automobile (vitrage) au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625095.4102.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625095.4102.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-oFYAwZ",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Débat sur l'opportunité d'un projet de tramway dans le nord du pays. Sujet de mobilité collective au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625244.476.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625244.476.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-glctKI",
+      "club": "rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Article de la rubrique automobile de RTL, dont le titre ne donne pas de détail. Sujet automobile à consulter pour le suivi du marché.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625302.7028.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625302.7028.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-gqQOfW",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Présentation du plan milliardaire de la SERM Lorraine-Luxembourg pour organiser et renforcer la mobilité transfrontalière jusqu'en 2050.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625347.9449.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625347.9449.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-HaYzop",
+      "club": "luxtimes.lu (Wort.lu/en)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Présentation des futures écoles, liaisons ferroviaires et connexions routières prévues par le Luxembourg. Projets d'infrastructures de mobilité à suivre.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625379.0237.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625379.0237.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-iOVNpb",
+      "club": "contacto.lu (Wort.lu/PT)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Au Luxembourg, les conducteurs pourront recevoir 300 euros par mois pour louer une voiture électrique. Mesure de politique de mobilité électrique à suivre.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625467.3995.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625467.3995.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-UO1xMc",
+      "club": "contacto.lu (Wort.lu/PT)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Annonce de l'arrivée de la neige au Luxembourg mercredi, avec un impact possible sur les conditions de circulation et la sécurité routière. La catégorie ACL n'est pas reprise dans le titre.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625494.991.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625494.991.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-WwSRWT",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Titre très court (« Dès 2027 en France ») classé mobilité et politique. Mesure probablement liée au transport ou à l'automobile en France, à vérifier dans le contenu.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625520.331.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625520.331.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-8hxq0Z",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Analyse de l'évolution des prix des carburants, avec une possible détente pour les automobilistes liée à la guerre et au surplus de pétrole. Sujet clé pour les automobilistes.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625616.5096.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625616.5096.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-dRxxOt",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "La Chambre des députés approuve dix grands projets d'infrastructure. Décision parlementaire importante pour la mobilité au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625657.1178.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625657.1178.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-N5Jr3h",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le projet de liaison Moselaufstieg progresse, mais son calendrier reste incertain. Dossier routier et de mobilité transfrontalière à suivre.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625744.2243.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625744.2243.pdf",
+      "date": "2026-12-07"
     },
     {
       "id": "2026-12-07-oeamtc-1",
@@ -565,36 +690,6 @@
       "relevance": "Ce format éditorial de démontage de mythes est un outil de communication simple et réutilisable pour rassurer les membres de l'ACL sur la mobilité électrique en hiver et en voyage transfrontalier.",
       "badge": "INFO",
       "url": "https://www.oeamtc.at/presse/oeamtc-mythen-rund-um-den-winterurlaub-im-faktencheck-90944421"
-    },
-    {
-      "id": "2026-12-07-anwb-1",
-      "date": "2026-12-02",
-      "club": "ANWB",
-      "category": "EU",
-      "content": "La coalition néerlandaise pour la sécurité routière (dont l'ANWB) réagit au rapport 2026 sur l'état de la sécurité routière aux Pays-Bas, alertant sur un recul des progrès et demandant au gouvernement de replacer le sujet en tête de l'agenda avec un budget à la hauteur des enjeux, sous peine d'éloigner l'objectif zéro victime en 2050.",
-      "relevance": "L'ACL pourrait comparer les statistiques de sécurité routière luxembourgeoises à cette tendance néerlandaise et évaluer l'opportunité d'une prise de parole conjointe similaire auprès des autorités luxembourgeoises.",
-      "badge": "INFO",
-      "url": "https://www.anwb.nl/belangenbehartiging/nieuws/2026/december/reactie-verkeersveiligheidscoalitie-op-de-staat-van-de-verkeersveiligheid-2026"
-    },
-    {
-      "id": "2026-12-07-aaa-1",
-      "date": "2026-11-23",
-      "club": "AAA",
-      "category": "Mobilité",
-      "content": "Pour la deuxième année consécutive, AAA et l'association MADD (Mothers Against Drunk Driving) ont lancé une campagne pour Thanksgiving 2026 incitant les automobilistes à prévoir un retour sobre (conducteur désigné, VTC, transport public ou robotaxi Waymo), dans la continuité d'un partenariat noué fin 2025.",
-      "relevance": "L'intégration d'un service de véhicules autonomes dans une campagne de sécurité routière grand public est un signal à surveiller sur la manière dont les clubs automobiles anticipent l'arrivée des robotaxis ; l'ACL pourrait suivre ce partenariat pour évaluer sa transposabilité en Europe.",
-      "badge": "SURVEILLER",
-      "url": "https://mwg.aaa.com/news/press-release/november-23-2026"
-    },
-    {
-      "id": "2026-12-07-roole-1",
-      "date": "2026-12-01",
-      "club": "Roole",
-      "category": "EU",
-      "content": "Roole publie son point mensuel sur ce qui change pour les automobilistes en décembre 2026 : plafond d'exonération de la prime carburant relevé à 1000 euros pour les versements entre le 1er octobre et le 31 décembre 2026, baisse des prix à la pompe en novembre après plusieurs mois de prix élevés, et dates des vacances de Noël (19 décembre au 4 janvier).",
-      "relevance": "Ce format de synthèse réglementaire mensuelle fidélise par l'utilité pratique sans coût marketing élevé ; l'ACL pourrait envisager une newsletter mensuelle équivalente sur ce qui change pour les automobilistes au Luxembourg.",
-      "badge": "INFO",
-      "url": "https://media.roole.fr/quotidien/au-volant/ce-qui-change-pour-les-automobilistes-en-decembre-2026-carburants-aides-financieres-recharge-stationnement"
     },
     {
       "id": "2026-12-04-saaskia-web-Yv70cR",
@@ -784,6 +879,16 @@
       "date": "2026-12-03"
     },
     {
+      "id": "2026-12-07-anwb-1",
+      "date": "2026-12-02",
+      "club": "ANWB",
+      "category": "EU",
+      "content": "La coalition néerlandaise pour la sécurité routière (dont l'ANWB) réagit au rapport 2026 sur l'état de la sécurité routière aux Pays-Bas, alertant sur un recul des progrès et demandant au gouvernement de replacer le sujet en tête de l'agenda avec un budget à la hauteur des enjeux, sous peine d'éloigner l'objectif zéro victime en 2050.",
+      "relevance": "L'ACL pourrait comparer les statistiques de sécurité routière luxembourgeoises à cette tendance néerlandaise et évaluer l'opportunité d'une prise de parole conjointe similaire auprès des autorités luxembourgeoises.",
+      "badge": "INFO",
+      "url": "https://www.anwb.nl/belangenbehartiging/nieuws/2026/december/reactie-verkeersveiligheidscoalitie-op-de-staat-van-de-verkeersveiligheid-2026"
+    },
+    {
       "id": "2026-12-02-saaskia-web-tfH9Hp",
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
@@ -881,6 +986,16 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1796192029.1174.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796192029.1174.pdf",
       "date": "2026-12-02"
+    },
+    {
+      "id": "2026-12-07-roole-1",
+      "date": "2026-12-01",
+      "club": "Roole",
+      "category": "EU",
+      "content": "Roole publie son point mensuel sur ce qui change pour les automobilistes en décembre 2026 : plafond d'exonération de la prime carburant relevé à 1000 euros pour les versements entre le 1er octobre et le 31 décembre 2026, baisse des prix à la pompe en novembre après plusieurs mois de prix élevés, et dates des vacances de Noël (19 décembre au 4 janvier).",
+      "relevance": "Ce format de synthèse réglementaire mensuelle fidélise par l'utilité pratique sans coût marketing élevé ; l'ACL pourrait envisager une newsletter mensuelle équivalente sur ce qui change pour les automobilistes au Luxembourg.",
+      "badge": "INFO",
+      "url": "https://media.roole.fr/quotidien/au-volant/ce-qui-change-pour-les-automobilistes-en-decembre-2026-carburants-aides-financieres-recharge-stationnement"
     },
     {
       "id": "2026-12-01-saaskia-web-HF5Frd",
@@ -1741,6 +1856,16 @@
       "date": "2026-11-24"
     },
     {
+      "id": "2026-12-07-aaa-1",
+      "date": "2026-11-23",
+      "club": "AAA",
+      "category": "Mobilité",
+      "content": "Pour la deuxième année consécutive, AAA et l'association MADD (Mothers Against Drunk Driving) ont lancé une campagne pour Thanksgiving 2026 incitant les automobilistes à prévoir un retour sobre (conducteur désigné, VTC, transport public ou robotaxi Waymo), dans la continuité d'un partenariat noué fin 2025.",
+      "relevance": "L'intégration d'un service de véhicules autonomes dans une campagne de sécurité routière grand public est un signal à surveiller sur la manière dont les clubs automobiles anticipent l'arrivée des robotaxis ; l'ACL pourrait suivre ce partenariat pour évaluer sa transposabilité en Europe.",
+      "badge": "SURVEILLER",
+      "url": "https://mwg.aaa.com/news/press-release/november-23-2026"
+    },
+    {
       "id": "2026-11-23-saaskia-web-4OvuyA",
       "club": "lessentiel.lu FR",
       "category": "Veille presse LU",
@@ -1870,6 +1995,16 @@
       "relevance": "Format d'événement patrimoine automobile fédérateur pour les membres passionnés, transposable à l'échelle de l'ACL pour renforcer l'engagement de sa communauté autour de véhicules historiques.",
       "badge": "INFO",
       "url": "https://www.lautomobile.aci.it/?p=51791"
+    },
+    {
+      "id": "2026-12-07-adac-2",
+      "date": "2026-11-20",
+      "club": "ADAC",
+      "category": "EU",
+      "content": "Un sondage Civey réalisé du 10 au 18 novembre 2026 pour l'ADAC Südbayern auprès de 2000 personnes montre que plus d'un Bavarois sur deux se sent financièrement pénalisé par le coût de sa mobilité quotidienne.",
+      "relevance": "Ce type de sondage régional chiffre un ressenti que l'ACL pourrait également mesurer au Luxembourg pour étayer ses prises de position sur le coût de la mobilité auprès des autorités et des médias.",
+      "badge": "INFO",
+      "url": "https://www.adac.de/der-adac/regionalclubs/suedbayern/news/umfrage-steigende-mobilitaetskosten-belastung-bayern-2026/"
     },
     {
       "id": "2026-11-20-saaskia-web-II3N5I",
@@ -3113,6 +3248,16 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1794206216.8749.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1794206216.8749.pdf",
       "date": "2026-11-09"
+    },
+    {
+      "id": "2026-12-07-aci-2",
+      "date": "2026-11-05",
+      "club": "ACI",
+      "category": "Mobilité",
+      "content": "Via le projet RicaricACI mené avec Atlante Italia, l'Automobile Club Como a inauguré à Menaggio une nouvelle borne de recharge publique pour véhicules électriques, avec un second point prévu et des tarifs préférentiels pour les sociétaires ACI.",
+      "relevance": "Ce modèle de déploiement local de bornes avec tarif membre pourrait inspirer un partenariat comparable de l'ACL avec un opérateur de recharge au Luxembourg, renforçant son rôle de facilitateur local de la mobilité électrique.",
+      "badge": "INFO",
+      "url": "https://www.soldionline.it/notizie/economia-politica/menaggio-accelera-sullelettrico-nuova-ricarica-pubblica-e-tariffe-aci"
     },
     {
       "id": "2026-11-23-tcs-1",
@@ -4970,6 +5115,16 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1791263776.0414.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1791263776.0414.pdf",
       "date": "2026-10-06"
+    },
+    {
+      "id": "2026-12-07-adac-1",
+      "date": "2026-10-05",
+      "club": "ADAC",
+      "category": "EU",
+      "content": "L'ADAC reporte sa hausse de cotisation prévue au 1er janvier 2027 (de 10 à 35 euros par an selon les formules, jusqu'à 239 puis 294 euros pour la formule familiale premium), faute d'une autorisation ferme de l'administration fiscale fédérale allemande (Bundeszentralamt für Steuern) ; la nouvelle tarification, votée en assemblée générale le 23 mai 2026, devrait entrer en vigueur au premier semestre 2027 avec un préavis de trois mois.",
+      "relevance": "Ce blocage administratif sur une hausse déjà votée illustre la sensibilité réglementaire des augmentations de cotisation dans les grands clubs automobiles ; l'ACL pourrait documenter cette séquence comme référence si une révision de ses propres tarifs était envisagée.",
+      "badge": "SURVEILLER",
+      "url": "https://www.adac.de/der-adac/verein/corporate-news/adac-zukunftssicher/"
     },
     {
       "id": "2026-11-23-aa-1",
@@ -11372,6 +11527,16 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1784870758.4357.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1784870758.4357.pdf",
       "date": "2026-07-24"
+    },
+    {
+      "id": "2026-12-07-aci-1",
+      "date": "2026-07-23",
+      "club": "ACI",
+      "category": "EU",
+      "content": "L'ACI pilote pour le ministère italien de l'Industrie (MIMIT) un dispositif de location sociale longue durée jusqu'en 2030 (budget de 50 millions d'euros) : environ 3 250 véhicules neufs à faibles émissions loués 100 euros par mois pendant 36 mois (12 000 km/an) aux ménages dont le revenu ISEE est inférieur à 30 000 euros et qui mettent à la casse un véhicule Euro 4 ou antérieur.",
+      "relevance": "L'ACI devient opérateur d'un programme public de renouvellement automobile social, un positionnement institutionnel fort ; l'ACL pourrait explorer avec l'État luxembourgeois un dispositif comparable d'aide à la mobilité pour les ménages modestes et se positionner comme partenaire opérationnel.",
+      "badge": "NOTABLE",
+      "url": "https://aci.gov.it/comunicati-stampa/aci-e-mimit-presentano-noleggio-sociale-a-lungo-termine/"
     },
     {
       "id": "2026-07-23-saaskia-web-eiixex",
