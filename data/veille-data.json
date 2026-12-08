@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "next_edition": "",
   "editions": [
     {
@@ -513,18 +513,242 @@
     {
       "date": "2026-12-07",
       "label": "Semaine du 2026-12-07"
+    },
+    {
+      "date": "2026-12-08",
+      "label": "Semaine du 2026-12-08"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-08-saaskia-web-IwI12Z",
+      "club": "lesfrontaliers.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Yuriko Backes fait le point sur les agressions et arrêts de travail liés à la sécurité dans les transports publics. Le sujet touche directement la sécurité des usagers et du personnel au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710418.5733.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710418.5733.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-pH3Iyv",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Article sur la perte de valeur des voitures à la revente et les facteurs qui influencent la valeur résiduelle d'un véhicule.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710372.918.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710372.918.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-yzP0vk",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Étude d'une liaison de type « tram-train » entre Fontoy et Esch comme projet de transport potentiel pour le Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710345.3928.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710345.3928.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-y5FWYb",
+      "club": "tageblatt.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le Luxembourg introduit au 1er janvier un leasing social pour les voitures électriques. Catégorie ACL attribuée par SAASKIA, sans mention de l'ACL dans le titre.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710322.8337.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710322.8337.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-24QO7l",
+      "club": "lesfrontaliers.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "La suppression de places de stationnement au Luxembourg divise l'opinion et soulève des débats sur la politique de mobilité urbaine.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710302.5564.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710302.5564.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-F3BY3T",
+      "club": "100komma7.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "La Ville de Luxembourg prévoit un déficit de 146 millions d'euros dans son budget, avec des volets liés à la mobilité et à la politique municipale.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710173.1539.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710173.1539.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-xZ7ADh",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le leasing social permet une aide allant jusqu'à 10 800 euros par ménage pour l'acquisition d'un véhicule électrique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710116.9356.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710116.9356.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-zocDhu",
+      "club": "Tageblatt",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le leasing social pour véhicules électriques entrera en vigueur en janvier, avec les modalités d'aide annoncées.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710041.4004.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710041.4004.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-pPgzss",
+      "club": "Tageblatt",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Article sur les enjeux de sécurité dans le domaine de la mobilité, avec une dimension politique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796709889.2105.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796709889.2105.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-xJMEbi",
+      "club": "L'Essentiel",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Une aide allant jusqu'à 300 euros par mois est proposée pour inciter les conducteurs à rouler en voiture électrique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796709744.6301.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796709744.6301.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-cTH7VQ",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le conseil de surveillance d'Audi se prononce sur un projet d'usine aux États-Unis, avec des interrogations sur l'avenir du site de Neckarsulm.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710199.3409.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710199.3409.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-xQ3wqP",
+      "club": "today.RTL.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Les discussions de fusion entre SpaceX et Tesla sont abandonnées faute d'accord sur la valorisation.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710275.0579.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710275.0579.pdf",
+      "date": "2026-12-08"
+    },
     {
       "id": "2026-12-07-saaskia-web-41POz8",
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Article sur la dépréciation des voitures d'occasion et la valeur de revente future des véhicules actuels. Sujet pertinent pour le marché automobile au Luxembourg.",
+      "content": "Décote automobile : estimation de la valeur qu'aura un véhicule lors de sa revente.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796630549.539.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796630549.539.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-oFYAwZ",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Plaidoyer pour l'examen d'un projet de tram dans le nord du Luxembourg, dans le cadre de la réflexion sur les transports publics.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625244.476.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625244.476.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-gqQOfW",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Présentation d'un plan de plusieurs milliards pour organiser et renforcer la mobilité transfrontalière Lorraine-Luxembourg d'ici 2050.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625347.9449.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625347.9449.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-HaYzop",
+      "club": "luxtimes.lu (Wort.lu/en)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Présentation des projets de nouvelles écoles, liaisons ferroviaires et connexions routières prévues par le Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625379.0237.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625379.0237.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-iOVNpb",
+      "club": "contacto.lu (Wort.lu/PT)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Les conducteurs au Luxembourg pourront recevoir 300 euros mensuels pour louer une voiture électrique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625467.3995.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625467.3995.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-UO1xMc",
+      "club": "contacto.lu (Wort.lu/PT)",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Prévisions de neige au Luxembourg pour mercredi, à surveiller pour les conditions de circulation. Catégorie ACL attribuée par SAASKIA, sans mention de l'ACL dans le titre.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625494.991.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625494.991.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-8hxq0Z",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Analyse de la baisse possible des prix des carburants liée à la guerre et au surplus de pétrole, avec un impact pour les automobilistes.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625616.5096.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625616.5096.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-dRxxOt",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "La Chambre des députés approuve dix grands projets d'infrastructure, avec des implications pour la mobilité au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625657.1178.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625657.1178.pdf",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-saaskia-web-N5Jr3h",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le projet de montée de la Moselle (Moselaufstieg) continue de prendre du retard malgré des avancées, selon l'article.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796625744.2243.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625744.2243.pdf",
       "date": "2026-12-07"
     },
     {
@@ -572,17 +796,6 @@
       "date": "2026-12-07"
     },
     {
-      "id": "2026-12-07-saaskia-web-oFYAwZ",
-      "club": "Luxemburger Wort",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Débat sur l'opportunité d'un projet de tramway dans le nord du pays. Sujet de mobilité collective au Luxembourg.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796625244.476.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625244.476.pdf",
-      "date": "2026-12-07"
-    },
-    {
       "id": "2026-12-07-saaskia-web-glctKI",
       "club": "rtl.lu",
       "category": "Veille presse LU",
@@ -594,50 +807,6 @@
       "date": "2026-12-07"
     },
     {
-      "id": "2026-12-07-saaskia-web-gqQOfW",
-      "club": "virgule.lu (Wort.lu/FR)",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Présentation du plan milliardaire de la SERM Lorraine-Luxembourg pour organiser et renforcer la mobilité transfrontalière jusqu'en 2050.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796625347.9449.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625347.9449.pdf",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "2026-12-07-saaskia-web-HaYzop",
-      "club": "luxtimes.lu (Wort.lu/en)",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Présentation des futures écoles, liaisons ferroviaires et connexions routières prévues par le Luxembourg. Projets d'infrastructures de mobilité à suivre.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796625379.0237.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625379.0237.pdf",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "2026-12-07-saaskia-web-iOVNpb",
-      "club": "contacto.lu (Wort.lu/PT)",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Au Luxembourg, les conducteurs pourront recevoir 300 euros par mois pour louer une voiture électrique. Mesure de politique de mobilité électrique à suivre.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796625467.3995.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625467.3995.pdf",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "2026-12-07-saaskia-web-UO1xMc",
-      "club": "contacto.lu (Wort.lu/PT)",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Annonce de l'arrivée de la neige au Luxembourg mercredi, avec un impact possible sur les conditions de circulation et la sécurité routière. La catégorie ACL n'est pas reprise dans le titre.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796625494.991.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625494.991.pdf",
-      "date": "2026-12-07"
-    },
-    {
       "id": "2026-12-07-saaskia-web-WwSRWT",
       "club": "infos.rtl.lu",
       "category": "Veille presse LU",
@@ -646,39 +815,6 @@
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796625520.331.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625520.331.pdf",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "2026-12-07-saaskia-web-8hxq0Z",
-      "club": "infos.rtl.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Analyse de l'évolution des prix des carburants, avec une possible détente pour les automobilistes liée à la guerre et au surplus de pétrole. Sujet clé pour les automobilistes.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796625616.5096.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625616.5096.pdf",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "2026-12-07-saaskia-web-dRxxOt",
-      "club": "Le Quotidien",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "La Chambre des députés approuve dix grands projets d'infrastructure. Décision parlementaire importante pour la mobilité au Luxembourg.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796625657.1178.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625657.1178.pdf",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "2026-12-07-saaskia-web-N5Jr3h",
-      "club": "Luxemburger Wort",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Le projet de liaison Moselaufstieg progresse, mais son calendrier reste incertain. Dossier routier et de mobilité transfrontalière à suivre.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796625744.2243.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796625744.2243.pdf",
       "date": "2026-12-07"
     },
     {
