@@ -614,5 +614,16 @@
       "mobile": 74,
       "desktop": 87
     }
+  },
+  {
+    "date": "2026-12-10",
+    "acl": {
+      "mobile": 54,
+      "desktop": 32
+    },
+    "auto": {
+      "mobile": 56,
+      "desktop": 81
+    }
   }
 ]
