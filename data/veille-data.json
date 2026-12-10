@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-10",
   "next_edition": "",
   "editions": [
     {
@@ -521,15 +521,151 @@
     {
       "date": "2026-12-09",
       "label": "Semaine du 2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Semaine du 2026-12-10"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-10-saaskia-web-VG79R7",
+      "club": "chronicle.lu",
+      "category": "Veille presse LU",
+      "badge": "NOTABLE",
+      "content": "Article consacré aux « ACL Champions » de la 2e course Race X, qui cite directement l'ACL dans son titre. Il relève de la rubrique sport automobile.",
+      "relevance": "ACL explicitement cité : \"ACL\"",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796883800.9208.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883800.9208.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-lA1J8i",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Conseils pour que les automobilistes arrivent en sécurité à destination malgré la saison froide. Le sujet touche directement à la sécurité routière hivernale.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796889492.9448.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796889492.9448.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-aYq9Ux",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Même sujet que la fiche [2] (conseils de sécurité hivernale pour automobilistes), repris par le Luxemburger Wort. Pertinent pour la communication sur la sécurité routière.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796884105.7755.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884105.7755.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-L5Gaih",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Malgré le verglas, la situation météorologique reste calme pour l'instant au Luxembourg. Information utile pour le suivi des conditions de circulation.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796884058.2292.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884058.2292.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-zflmUx",
+      "club": "lessentiel.lu DE",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Les automobilistes s'en tirent relativement bien malgré le verglas au Luxembourg. Le sujet concerne la sécurité routière en période hivernale.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796884039.5086.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884039.5086.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-Akfx21",
+      "club": "tageblatt.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "La Ville et la Police sont sollicitées à cause de la situation de trafic autour des « Winterlights ». Le sujet relève de la gestion de la mobilité urbaine.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796889520.1498.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796889520.1498.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-m6bFAf",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "À Ettelbrück, des mesures physiques seront mises en place contre les conducteurs qui roulent trop vite. Le sujet porte sur la sécurité routière locale.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796884395.3401.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884395.3401.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-pvQFCx",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "La voiture de société reste un avantage particulièrement précieux au Luxembourg. Le sujet est central pour le marché automobile et la mobilité des salariés.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796883825.1719.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883825.1719.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-7ATy3Y",
+      "club": "Delano.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Les voitures de société retrouvent de la dynamique au Luxembourg. Tendance utile pour suivre le marché automobile local.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796883959.9919.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883959.9919.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-IlXbHN",
+      "club": "Agefi.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le marché automobile luxembourgeois progresse, mais des incertitudes persistent. Donnée de contexte pour le marché auto national.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796883939.9062.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883939.9062.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-8nx2UH",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Autoglas Luxembourg nomme Tristan Hartman Business Unit Manager. Mouvement de personnel dans le secteur automobile.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796889469.5618.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796889469.5618.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-0qXcQC",
+      "club": "adada.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Philip Van Woensel rejoint GRIDX comme responsable Marketing et Communication. Nomination dans le secteur automobile.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796884006.7674.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884006.7674.pdf",
+      "date": "2026-12-10"
+    },
     {
       "id": "2026-12-09-saaskia-web-nT1S31",
       "club": "wort.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Alerte au verglas : les automobilistes doivent s'attendre à des routes glissantes. Information de sécurité routière au Luxembourg.",
+      "content": "Alerte au verglas annoncée : les automobilistes doivent s'attendre à des routes glissantes. Information directement liée aux conditions de circulation.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796802743.9807.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796802743.9807.pdf",
@@ -540,7 +676,7 @@
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Le Luxembourg entier est placé en alerte jaune face au verglas pour mercredi matin. Impact direct attendu sur la circulation routière.",
+      "content": "Tout le Luxembourg est placé en alerte jaune en raison du verglas pour le mercredi matin. Impact direct sur la mobilité et la circulation routière.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796797132.9829.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796797132.9829.pdf",
@@ -551,21 +687,10 @@
       "club": "luxtimes.lu (Wort.lu/en)",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Avertissement météo national émis pour mercredi, pouvant affecter les conditions de circulation sur les routes du pays.",
+      "content": "Avertissement météorologique national émis pour le mercredi. Il concerne les conditions de circulation et la sécurité routière.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796797079.4426.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796797079.4426.pdf",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "2026-12-09-saaskia-web-KqH76P",
-      "club": "infogreen.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Présentation d'une nouvelle aide, le leasing social, destinée à faciliter l'accès des ménages à la mobilité électrique.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796802776.9342.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796802776.9342.pdf",
       "date": "2026-12-09"
     },
     {
@@ -573,10 +698,21 @@
       "club": "Agefi.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Le leasing social automobile sera lancé au Luxembourg en 2027. Dispositif d'aide à la mobilité qui concerne directement les automobilistes.",
+      "content": "Le Luxembourg lancera un leasing social automobile en 2027. Le dispositif concerne l'accès à la mobilité électrique pour les ménages.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796797036.1991.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796797036.1991.pdf",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "2026-12-09-saaskia-web-KqH76P",
+      "club": "infogreen.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Présentation d'une nouvelle aide de leasing social pour accéder à la mobilité électrique. Information liée au dispositif national EV.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796802776.9342.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796802776.9342.pdf",
       "date": "2026-12-09"
     },
     {
@@ -606,10 +742,32 @@
       "club": "tageblatt.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Le Luxembourg introduira au 1er janvier un leasing social pour véhicules électriques. Mesure directement liée à la mobilité électrique et aux ménages.",
+      "content": "Le Luxembourg introduit au 1er janvier un leasing social pour les voitures électriques. Mesure directement pertinente pour la mobilité électrique et les politiques d'aide.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796710322.8337.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710322.8337.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-IwI12Z",
+      "club": "lesfrontaliers.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "La ministre Yuriko Backes fait le point sur les agressions et les arrêts de travail liés à la sécurité dans les transports. Sujet sensible pour la mobilité publique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710418.5733.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710418.5733.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-saaskia-web-xQ3wqP",
+      "club": "today.RTL.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Les discussions de fusion entre SpaceX et Tesla de Musk ont pris fin faute d'accord sur la valorisation. Actualité générale du secteur automobile électrique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796710275.0579.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710275.0579.pdf",
       "date": "2026-12-08"
     },
     {
@@ -643,17 +801,6 @@
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796709744.6301.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796709744.6301.pdf",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "2026-12-08-saaskia-web-IwI12Z",
-      "club": "lesfrontaliers.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "La ministre Yuriko Backes fait le point sur les agressions et les arrêts de travail dans les transports. Enjeu de sécurité dans la mobilité publique.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796710418.5733.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710418.5733.pdf",
       "date": "2026-12-08"
     },
     {
@@ -720,17 +867,6 @@
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796710199.3409.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710199.3409.pdf",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "2026-12-08-saaskia-web-xQ3wqP",
-      "club": "today.RTL.lu",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Les discussions de fusion entre SpaceX et Tesla sont abandonnées faute d'accord sur la valorisation.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796710275.0579.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710275.0579.pdf",
       "date": "2026-12-08"
     },
     {
