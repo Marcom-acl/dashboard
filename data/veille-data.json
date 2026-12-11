@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "next_edition": "",
   "editions": [
     {
@@ -525,29 +525,99 @@
     {
       "date": "2026-12-10",
       "label": "Semaine du 2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Semaine du 2026-12-11"
     }
   ],
   "items": [
     {
-      "id": "2026-12-10-saaskia-web-VG79R7",
-      "club": "chronicle.lu",
+      "id": "2026-12-11-saaskia-web-SY7wzA",
+      "club": "L'Essentiel",
       "category": "Veille presse LU",
-      "badge": "NOTABLE",
-      "content": "Article consacré aux « ACL Champions » de la 2e course Race X, qui cite directement l'ACL dans son titre. Il relève de la rubrique sport automobile.",
-      "relevance": "ACL explicitement cité : \"ACL\"",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796883800.9208.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883800.9208.pdf",
-      "date": "2026-12-10"
+      "badge": "INFO",
+      "content": "Article sur la voiture de fonction présentée comme un avantage très précieux pour les entreprises au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796975666.1872.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796975666.1872.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-VVaxPo",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "À Ettelbruck, un dispositif va être installé pour dissuader les automobilistes qui roulent trop vite, selon le titre de l'article.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969830.3454.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969830.3454.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-IgWp7y",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Mise en place d'un dos d'âne inversé au Luxembourg pour lutter contre les excès de vitesse.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969734.8594.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969734.8594.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-emmw5s",
+      "club": "lequotidien.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Article s'interrogeant sur l'effet de la fiscalité sur la voiture de société au Luxembourg. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969713.5135.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969713.5135.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-i9Kz75",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Même article que [7] publié par une seconde source, consacré à la fiscalité de la voiture de société. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969644.8482.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969644.8482.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-1zXcH7",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "À Echternach, la vitesse sera limitée à 20 km/h dans le cadre d'une mesure de circulation.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796967813.7486.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796967813.7486.pdf",
+      "date": "2026-12-11"
     },
     {
       "id": "2026-12-10-saaskia-web-lA1J8i",
       "club": "wort.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Conseils pour que les automobilistes arrivent en sécurité à destination malgré la saison froide. Le sujet touche directement à la sécurité routière hivernale.",
+      "content": "Conseils pour que les automobilistes arrivent en toute sécurité à destination pendant la saison froide. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796889492.9448.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796889492.9448.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-m6bFAf",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "À Ettelbruck, un dispositif va être installé pour dissuader les conducteurs qui roulent trop vite.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796884395.3401.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884395.3401.pdf",
       "date": "2026-12-10"
     },
     {
@@ -555,7 +625,7 @@
       "club": "Luxemburger Wort",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Même sujet que la fiche [2] (conseils de sécurité hivernale pour automobilistes), repris par le Luxemburger Wort. Pertinent pour la communication sur la sécurité routière.",
+      "content": "Conseils pour la conduite hivernale, afin que les automobilistes arrivent en toute sécurité à destination. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796884105.7755.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884105.7755.pdf",
@@ -566,7 +636,7 @@
       "club": "lessentiel.lu FR",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Malgré le verglas, la situation météorologique reste calme pour l'instant au Luxembourg. Information utile pour le suivi des conditions de circulation.",
+      "content": "Point météo sur le verglas au Luxembourg, la situation restant calme pour l'instant. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796884058.2292.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884058.2292.pdf",
@@ -577,10 +647,54 @@
       "club": "lessentiel.lu DE",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Les automobilistes s'en tirent relativement bien malgré le verglas au Luxembourg. Le sujet concerne la sécurité routière en période hivernale.",
+      "content": "Malgré le verglas, les automobilistes au Luxembourg s'en sortent sans trop de dégâts. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796884039.5086.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884039.5086.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-7ATy3Y",
+      "club": "Delano.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le marché des voitures de société reprend de l'élan au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796883959.9919.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883959.9919.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-IlXbHN",
+      "club": "Agefi.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le marché automobile luxembourgeois progresse, mais des incertitudes économiques persistent.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796883939.9062.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883939.9062.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-pvQFCx",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "La voiture de société reste, au Luxembourg, un avantage plus précieux que jamais pour les salariés.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796883825.1719.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883825.1719.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-VG79R7",
+      "club": "chronicle.lu",
+      "category": "Veille presse LU",
+      "badge": "NOTABLE",
+      "content": "Compte rendu de la deuxième course X, où l'ACL est mise en avant comme champion dans le cadre d'une manifestation sportive automobile.",
+      "relevance": "ACL explicitement cité : \"ACL\"",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796883800.9208.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883800.9208.pdf",
       "date": "2026-12-10"
     },
     {
@@ -592,50 +706,6 @@
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796889520.1498.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796889520.1498.pdf",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "2026-12-10-saaskia-web-m6bFAf",
-      "club": "Luxemburger Wort",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "À Ettelbrück, des mesures physiques seront mises en place contre les conducteurs qui roulent trop vite. Le sujet porte sur la sécurité routière locale.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796884395.3401.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884395.3401.pdf",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "2026-12-10-saaskia-web-pvQFCx",
-      "club": "lessentiel.lu FR",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "La voiture de société reste un avantage particulièrement précieux au Luxembourg. Le sujet est central pour le marché automobile et la mobilité des salariés.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796883825.1719.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883825.1719.pdf",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "2026-12-10-saaskia-web-7ATy3Y",
-      "club": "Delano.lu",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Les voitures de société retrouvent de la dynamique au Luxembourg. Tendance utile pour suivre le marché automobile local.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796883959.9919.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883959.9919.pdf",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "2026-12-10-saaskia-web-IlXbHN",
-      "club": "Agefi.lu",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Le marché automobile luxembourgeois progresse, mais des incertitudes persistent. Donnée de contexte pour le marché auto national.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796883939.9062.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883939.9062.pdf",
       "date": "2026-12-10"
     },
     {
@@ -665,10 +735,21 @@
       "club": "wort.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Alerte au verglas annoncée : les automobilistes doivent s'attendre à des routes glissantes. Information directement liée aux conditions de circulation.",
+      "content": "Alerte aux routes glissantes : les automobilistes doivent s'attendre à des chaussées verglacées. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796802743.9807.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796802743.9807.pdf",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "2026-12-09-saaskia-web-KqH76P",
+      "club": "infogreen.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le leasing social, nouvelle aide destinée à faciliter l'accès à la mobilité électrique au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796802776.9342.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796802776.9342.pdf",
       "date": "2026-12-09"
     },
     {
@@ -676,7 +757,7 @@
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Tout le Luxembourg est placé en alerte jaune en raison du verglas pour le mercredi matin. Impact direct sur la mobilité et la circulation routière.",
+      "content": "Tout le Luxembourg est placé en alerte jaune face au verglas pour le mercredi matin. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796797132.9829.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796797132.9829.pdf",
@@ -687,7 +768,7 @@
       "club": "luxtimes.lu (Wort.lu/en)",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Avertissement météorologique national émis pour le mercredi. Il concerne les conditions de circulation et la sécurité routière.",
+      "content": "Avertissement météorologique national émis pour le mercredi. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796797079.4426.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796797079.4426.pdf",
@@ -698,21 +779,10 @@
       "club": "Agefi.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Le Luxembourg lancera un leasing social automobile en 2027. Le dispositif concerne l'accès à la mobilité électrique pour les ménages.",
+      "content": "Le Luxembourg lancera le leasing social automobile en 2027, dispositif destiné à élargir l'accès à la voiture.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796797036.1991.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796797036.1991.pdf",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "2026-12-09-saaskia-web-KqH76P",
-      "club": "infogreen.lu",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Présentation d'une nouvelle aide de leasing social pour accéder à la mobilité électrique. Information liée au dispositif national EV.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796802776.9342.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796802776.9342.pdf",
       "date": "2026-12-09"
     },
     {
@@ -12968,46 +13038,6 @@
       "relevance": "Le guide de référence automobile américain sacre l'électrique systématiquement pour la première fois. Signal fort sur l'évolution des critères d'évaluation.",
       "url": "https://newsroom.aaa.com/",
       "date": "2026-06-12"
-    },
-    {
-      "id": "2026-06-15-adac-1",
-      "club": "ADAC",
-      "category": "EU",
-      "badge": "SURVEILLER",
-      "content": "La filiale Aero-Dienst (100% ADAC SE) commande un second Bombardier Challenger 650 pour ses missions médicales (medevac), annoncé au salon ILA Berlin le 10 juin 2026. Capacité jusqu'à 4 brancards, fiabilité de dispatch >99,9%.",
-      "relevance": "L'assistance médicale aérienne est une prestation premium. L'ADAC renforce sa capacité de rapatriement sanitaire international, intégrée dans ses offres membres Premium.",
-      "url": "https://www.globenewswire.com/news-release/2026/06/10/3309528/0/en/Bombardier-Defense-Expands-Collaboration-with-Aero-Dienst-ADAC-with-a-Second-Challenger-650-Aircraft-for-Medevac.html",
-      "date": "2026-06-10"
-    },
-    {
-      "id": "2026-06-15-aci-1",
-      "club": "ACI",
-      "category": "EU",
-      "badge": "INFO",
-      "content": "Communiqué du 10 juin 2026 : l'ACI affirme que la décarbonisation nécessite une stratégie intégrée et la coexistence de différentes solutions énergétiques — positionnement nuancé face aux objectifs UE 2035.",
-      "relevance": "Positionnement pragmatique sur la transition énergétique, cohérent avec plusieurs clubs FIA.",
-      "url": "https://aci.gov.it/comunicati-stampa/",
-      "date": "2026-06-10"
-    },
-    {
-      "id": "2026-06-15-arc-1",
-      "club": "ARC Europe",
-      "category": "Mobilité",
-      "badge": "NOTABLE",
-      "content": "Partner Forum 2026 à Bruxelles (4 juin) : alignement du réseau (40 pays, 2,5M interventions/an) sur la croissance VE (+25-30%), l'offensive des constructeurs chinois (Xiaomi : un véhicule/76 secondes, BYD : recharge 20-80% en <5 min) et le déploiement de SPARX, backbone opérationnel harmonisé.",
-      "relevance": "Événement stratégique du réseau dont l'ACL est membre. Les priorités annoncées concernent directement les services d'assistance de l'ACL.",
-      "url": "https://arceurope.com/blog/2026/06/10/partner-forum-2026-one-network-one-direction/",
-      "date": "2026-06-10"
-    },
-    {
-      "id": "2026-06-15-waymo-2",
-      "club": "Waymo",
-      "category": "Mobilité",
-      "badge": "INFO",
-      "content": "Publication d'un benchmark Waymo vs conducteurs humains dans Nature Communications (co-auteurs TU Delft). Objectif : 1 million de courses/semaine fin 2026, expansion vers Londres et 12 nouvelles villes.",
-      "relevance": "La validation scientifique de la supériorité sécuritaire des robotaxis renforce les arguments réglementaires pour leur déploiement en Europe.",
-      "url": "https://techcrunch.com/2026/06/10/waymo-says-it-built-a-better-benchmark-for-comparing-robotaxis-to-humans/",
-      "date": "2026-06-10"
     }
   ],
   "trends": [
