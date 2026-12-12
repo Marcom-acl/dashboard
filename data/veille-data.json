@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "next_edition": "",
   "editions": [
     {
@@ -529,9 +529,90 @@
     {
       "date": "2026-12-11",
       "label": "Semaine du 2026-12-11"
+    },
+    {
+      "date": "2026-12-12",
+      "label": "Semaine du 2026-12-12"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-11-saaskia-web-emmw5s",
+      "club": "lequotidien.lu",
+      "category": "Veille presse LU",
+      "badge": "NOTABLE",
+      "content": "Article « La fiscalité freine-t-elle la voiture de société ? » classé dans la catégorie ACL par SAASKIA. La mention de l'ACL est à vérifier dans le corps de l'article.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969713.5135.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969713.5135.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-i9Kz75",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "NOTABLE",
+      "content": "Même sujet que la coupure [7] sur la fiscalité de la voiture de société, publié par Le Quotidien. Classé dans la catégorie ACL ; la mention de l'ACL est à vérifier dans le corps de l'article.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969644.8482.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969644.8482.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-3esXKQ",
+      "club": "lequotidien.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Présentation d'une application destinée à faciliter les trajets des travailleurs frontaliers.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796975714.9928.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796975714.9928.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-VVaxPo",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "À Ettelbruck, un dispositif de ralentissement (sol qui se dérobe) est mis en place pour dissuader les conducteurs qui roulent trop vite.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969830.3454.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969830.3454.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-V2veII",
+      "club": "lequotidien.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Une partie de la route CR106 rouvre à la circulation, information utile pour les usagers et les déplacements locaux.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969805.274.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969805.274.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-IgWp7y",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Au Luxembourg, un dos d'âne inversé est testé pour lutter contre la vitesse excessive, dans une logique de sécurité routière.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969734.8594.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969734.8594.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-1zXcH7",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Mesure de limitation à 20 km/h dans le centre d'Echternach, qui touche à la sécurité routière et à la circulation locale.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796967813.7486.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796967813.7486.pdf",
+      "date": "2026-12-11"
+    },
     {
       "id": "2026-12-11-saaskia-web-SY7wzA",
       "club": "L'Essentiel",
@@ -544,88 +625,33 @@
       "date": "2026-12-11"
     },
     {
-      "id": "2026-12-11-saaskia-web-VVaxPo",
-      "club": "virgule.lu (Wort.lu/FR)",
+      "id": "2026-12-10-saaskia-web-VG79R7",
+      "club": "chronicle.lu",
       "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "À Ettelbruck, un dispositif va être installé pour dissuader les automobilistes qui roulent trop vite, selon le titre de l'article.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796969830.3454.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969830.3454.pdf",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "2026-12-11-saaskia-web-IgWp7y",
-      "club": "lessentiel.lu FR",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Mise en place d'un dos d'âne inversé au Luxembourg pour lutter contre les excès de vitesse.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796969734.8594.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969734.8594.pdf",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "2026-12-11-saaskia-web-emmw5s",
-      "club": "lequotidien.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Article s'interrogeant sur l'effet de la fiscalité sur la voiture de société au Luxembourg. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796969713.5135.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969713.5135.pdf",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "2026-12-11-saaskia-web-i9Kz75",
-      "club": "Le Quotidien",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Même article que [7] publié par une seconde source, consacré à la fiscalité de la voiture de société. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796969644.8482.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969644.8482.pdf",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "2026-12-11-saaskia-web-1zXcH7",
-      "club": "Luxemburger Wort",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "À Echternach, la vitesse sera limitée à 20 km/h dans le cadre d'une mesure de circulation.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796967813.7486.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796967813.7486.pdf",
-      "date": "2026-12-11"
+      "badge": "NOTABLE",
+      "content": "Article sur la « 2nd Race X - ACL Champions », événement sportif auquel l'ACL est associée. Le titre cite directement l'ACL.",
+      "relevance": "ACL explicitement cité : \"ACL\"",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796883800.9208.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883800.9208.pdf",
+      "date": "2026-12-10"
     },
     {
       "id": "2026-12-10-saaskia-web-lA1J8i",
       "club": "wort.lu",
       "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Conseils pour que les automobilistes arrivent en toute sécurité à destination pendant la saison froide. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
+      "badge": "NOTABLE",
+      "content": "Conseils pour que les automobilistes arrivent en sécurité pendant la saison froide. Classé dans la catégorie ACL ; la mention de l'ACL est à vérifier dans le corps de l'article.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796889492.9448.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796889492.9448.pdf",
       "date": "2026-12-10"
     },
     {
-      "id": "2026-12-10-saaskia-web-m6bFAf",
-      "club": "Luxemburger Wort",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "À Ettelbruck, un dispositif va être installé pour dissuader les conducteurs qui roulent trop vite.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796884395.3401.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884395.3401.pdf",
-      "date": "2026-12-10"
-    },
-    {
       "id": "2026-12-10-saaskia-web-aYq9Ux",
       "club": "Luxemburger Wort",
       "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Conseils pour la conduite hivernale, afin que les automobilistes arrivent en toute sécurité à destination. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
+      "badge": "NOTABLE",
+      "content": "Même sujet que la coupure [14] (conduite sûre en hiver), publié par le Luxemburger Wort. Classé dans la catégorie ACL ; la mention de l'ACL est à vérifier dans le corps de l'article.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796884105.7755.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884105.7755.pdf",
@@ -635,8 +661,8 @@
       "id": "2026-12-10-saaskia-web-L5Gaih",
       "club": "lessentiel.lu FR",
       "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Point météo sur le verglas au Luxembourg, la situation restant calme pour l'instant. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
+      "badge": "NOTABLE",
+      "content": "Point météo sur le verglas au Luxembourg, la situation restant calme pour l'instant. Classé dans la catégorie ACL ; la mention de l'ACL est à vérifier dans le corps de l'article.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796884058.2292.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884058.2292.pdf",
@@ -646,11 +672,66 @@
       "id": "2026-12-10-saaskia-web-zflmUx",
       "club": "lessentiel.lu DE",
       "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Malgré le verglas, les automobilistes au Luxembourg s'en sortent sans trop de dégâts. Classé dans la catégorie ACL sans mention directe de l'ACL dans le titre.",
+      "badge": "NOTABLE",
+      "content": "Malgré le verglas, les automobilistes au Luxembourg s'en sortent sans trop de dégâts. Classé dans la catégorie ACL ; la mention de l'ACL est à vérifier dans le corps de l'article.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796884039.5086.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884039.5086.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-Akfx21",
+      "club": "tageblatt.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "La Ville et la police sont sollicitées pour gérer la circulation autour des « Winterlights », avec des enjeux de trafic et de stationnement.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796889520.1498.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796889520.1498.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-m6bFAf",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "À Ettelbruck, un dispositif contre les chauffards (sol qui se dérobe) est annoncé pour les conducteurs qui roulent trop vite.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796884395.3401.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796884395.3401.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-uvMHwn",
+      "club": "L'Essentiel",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Bilan de neuf ans de tramway au Luxembourg, présenté comme une réussite qui se poursuit, avec des enjeux de mobilité urbaine.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796883540.7209.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883540.7209.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-p5eMqz",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le débat sur la remise fiscale sur les carburants (« Tankrabatt ») divise les électeurs, avec un impact sur les automobilistes.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796881267.2704.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796881267.2704.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-saaskia-web-9mMam2",
+      "club": "Neo Mag",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Présentation d'un parking modulaire, démontable et réutilisable, solution d'infrastructure de stationnement.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796883652.2968.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883652.2968.pdf",
       "date": "2026-12-10"
     },
     {
@@ -669,7 +750,7 @@
       "club": "Agefi.lu",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Le marché automobile luxembourgeois progresse, mais des incertitudes économiques persistent.",
+      "content": "Le marché automobile luxembourgeois progresse, mais des incertitudes persistent pour la suite.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796883939.9062.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883939.9062.pdf",
@@ -679,33 +760,11 @@
       "id": "2026-12-10-saaskia-web-pvQFCx",
       "club": "lessentiel.lu FR",
       "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "La voiture de société reste, au Luxembourg, un avantage plus précieux que jamais pour les salariés.",
+      "badge": "INFO",
+      "content": "Au Luxembourg, la voiture de société reste un avantage salarial plus attractif que jamais.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796883825.1719.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883825.1719.pdf",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "2026-12-10-saaskia-web-VG79R7",
-      "club": "chronicle.lu",
-      "category": "Veille presse LU",
-      "badge": "NOTABLE",
-      "content": "Compte rendu de la deuxième course X, où l'ACL est mise en avant comme champion dans le cadre d'une manifestation sportive automobile.",
-      "relevance": "ACL explicitement cité : \"ACL\"",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796883800.9208.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796883800.9208.pdf",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "2026-12-10-saaskia-web-Akfx21",
-      "club": "tageblatt.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "La Ville et la Police sont sollicitées à cause de la situation de trafic autour des « Winterlights ». Le sujet relève de la gestion de la mobilité urbaine.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796889520.1498.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796889520.1498.pdf",
       "date": "2026-12-10"
     },
     {
