@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "next_edition": "",
   "editions": [
     {
@@ -533,29 +533,22 @@
     {
       "date": "2026-12-12",
       "label": "Semaine du 2026-12-12"
+    },
+    {
+      "date": "2026-12-13",
+      "label": "Semaine du 2026-12-13"
     }
   ],
   "items": [
     {
-      "id": "2026-12-11-saaskia-web-emmw5s",
-      "club": "lequotidien.lu",
+      "id": "2026-12-11-saaskia-web-SY7wzA",
+      "club": "L'Essentiel",
       "category": "Veille presse LU",
-      "badge": "NOTABLE",
-      "content": "Article « La fiscalité freine-t-elle la voiture de société ? » classé dans la catégorie ACL par SAASKIA. La mention de l'ACL est à vérifier dans le corps de l'article.",
+      "badge": "INFO",
+      "content": "Article sur la voiture comme avantage salarial précieux pour les entreprises. Le titre n'indique pas de mention directe de l'ACL.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796969713.5135.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969713.5135.pdf",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "2026-12-11-saaskia-web-i9Kz75",
-      "club": "Le Quotidien",
-      "category": "Veille presse LU",
-      "badge": "NOTABLE",
-      "content": "Même sujet que la coupure [7] sur la fiscalité de la voiture de société, publié par Le Quotidien. Classé dans la catégorie ACL ; la mention de l'ACL est à vérifier dans le corps de l'article.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796969644.8482.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969644.8482.pdf",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796975666.1872.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796975666.1872.pdf",
       "date": "2026-12-11"
     },
     {
@@ -563,10 +556,21 @@
       "club": "lequotidien.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Présentation d'une application destinée à faciliter les trajets des travailleurs frontaliers.",
+      "content": "Présentation d'une application destinée à faciliter les trajets des travailleurs frontaliers, sujet de mobilité transfrontalière.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796975714.9928.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796975714.9928.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-0c5koe",
+      "club": "today.RTL.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Article de la rubrique automobile intitulé « Rapid growth », dont le titre seul ne permet pas de préciser le sujet (possiblement marché ou électrique, à vérifier dans le PDF).",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969864.213.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969864.213.pdf",
       "date": "2026-12-11"
     },
     {
@@ -574,7 +578,7 @@
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "À Ettelbruck, un dispositif de ralentissement (sol qui se dérobe) est mis en place pour dissuader les conducteurs qui roulent trop vite.",
+      "content": "Mesure d'aménagement routier à Ettelbruck visant à dissuader les conducteurs imprudents ou dangereux, en lien avec la sécurité routière.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796969830.3454.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969830.3454.pdf",
@@ -585,7 +589,7 @@
       "club": "lequotidien.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Une partie de la route CR106 rouvre à la circulation, information utile pour les usagers et les déplacements locaux.",
+      "content": "Réouverture partielle de la route CR106 après travaux ou fermeture, information intéressant la mobilité locale.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796969805.274.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969805.274.pdf",
@@ -596,10 +600,65 @@
       "club": "lessentiel.lu FR",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Au Luxembourg, un dos d'âne inversé est testé pour lutter contre la vitesse excessive, dans une logique de sécurité routière.",
+      "content": "Installation d'un dos d'âne inversé au Luxembourg pour lutter contre les excès de vitesse, mesure de sécurité routière.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796969734.8594.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969734.8594.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-emmw5s",
+      "club": "lequotidien.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Analyse de l'impact de la fiscalité sur l'attractivité de la voiture de société au Luxembourg. Classée dans la catégorie ACL, sans mention explicite dans le titre.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969713.5135.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969713.5135.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-i9Kz75",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Même sujet que la coupure [7] : la fiscalité pourrait freiner le recours à la voiture de société. Doublon publié par une autre édition ou un autre canal.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969644.8482.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969644.8482.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-YvLwOW",
+      "club": "Merkur",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Article sur le leasing automobile et sa longévité de trente ans, rubrique automobile.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969570.2896.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969570.2896.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-JcUuZK",
+      "club": "d'Lëtzebuerger Land",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Article de politique au titre évocateur « Se satisfaire de peu », sujet non précisé par le titre seul.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969487.8272.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969487.8272.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-saaskia-web-oNjFlt",
+      "club": "Woxx",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Point sur le blocage persistant des négociations concernant le télétravail des frontaliers, sujet lié aux déplacements transfrontaliers.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1796969387.023.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796969387.023.pdf",
       "date": "2026-12-11"
     },
     {
@@ -607,21 +666,10 @@
       "club": "Luxemburger Wort",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Mesure de limitation à 20 km/h dans le centre d'Echternach, qui touche à la sécurité routière et à la circulation locale.",
+      "content": "Article sur la limitation de vitesse à 20 km/h à Echternach, mesure de modération de la circulation et de sécurité routière.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1796967813.7486.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796967813.7486.pdf",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "2026-12-11-saaskia-web-SY7wzA",
-      "club": "L'Essentiel",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Article sur la voiture de fonction présentée comme un avantage très précieux pour les entreprises au Luxembourg.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1796975666.1872.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796975666.1872.pdf",
       "date": "2026-12-11"
     },
     {
@@ -13087,16 +13135,6 @@
       "relevance": "Premier modèle d'abonnement mensuel dans l'industrie robotaxi — concept de fidélisation qui rapproche les plateformes autonomes du modèle de membership des clubs automobiles.",
       "url": "https://www.techtimes.com/articles/318347/20260613/waymo-launches-2999-premier-robotaxi-subscription-monthly-driverless-membership-worth-it.htm",
       "date": "2026-06-13"
-    },
-    {
-      "id": "2026-06-15-aaa-1",
-      "club": "AAA",
-      "category": "Monde",
-      "badge": "SURVEILLER",
-      "content": "Palmarès du AAA Car Guide 2026 : la Lucid Gravity Touring remporte le titre général. Pour la première fois dans l'histoire du guide, tous les lauréats de catégories sont électriques ou hybrides.",
-      "relevance": "Le guide de référence automobile américain sacre l'électrique systématiquement pour la première fois. Signal fort sur l'évolution des critères d'évaluation.",
-      "url": "https://newsroom.aaa.com/",
-      "date": "2026-06-12"
     }
   ],
   "trends": [
