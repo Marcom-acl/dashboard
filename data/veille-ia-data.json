@@ -1,6 +1,186 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-14",
   "items": [
+    {
+      "date": "2026-11-10",
+      "theme": "IA générative en marketing",
+      "titre": "Adobe lance Firefly AI Assistant et un Creative Agent pour le marketing",
+      "synthese": "Adobe a présenté lors de son événement MAX, les 10 et 11 novembre 2026, l'extension de son \"Creative Agent\" à l'ensemble de Firefly et Creative Cloud, avec un Firefly AI Assistant en bêta capable de mener des tâches multi-étapes et de mémoriser les habitudes de travail d'un utilisateur (formats, styles récurrents), sans retenir les requêtes ponctuelles. Pour les équipes marketing, Adobe introduit un \"CX Enterprise Coworker\" dans GenStudio, pensé pour planifier des campagnes, générer des déclinaisons de contenu personnalisées et préserver la cohérence de marque à grande échelle, via un espace d'idéation (\"Ideation Space\") dans Workfront qui combine idées d'équipe et données de performance. La fonction Memory est activée par défaut mais désactivable dans les réglages. Plusieurs fonctionnalités restent en bêta privée ou en aperçu, et Adobe n'a communiqué ni tarification ni calendrier de disponibilité complet, ce qui soulève des questions de gouvernance pour les équipes marketing selon CMSWire.",
+      "actionACL": "Suivre le déploiement progressif du CX Enterprise Coworker avant d'envisager un abonnement GenStudio, et tester la mémorisation de préférences de Firefly AI Assistant pour accélérer la production de visuels récurrents (bannières, posts réseaux) tout en gardant un contrôle humain sur les sorties générées.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "NOTABLE",
+      "sources": [
+        {
+          "name": "Adobe Newsroom",
+          "url": "https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity"
+        },
+        {
+          "name": "CMSWire",
+          "url": "https://www.cmswire.com/digital-marketing/adobe-max-hands-creatives-agents-and-marketing-teams-a-governance-job/"
+        },
+        {
+          "name": "Adobe Help (Firefly AI Assistant Memory FAQ)",
+          "url": "https://helpx.adobe.com/firefly/web/firefly-ai-assistant/firefly-ai-assistant-memory-faq.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-28",
+      "theme": "IA générative en marketing",
+      "titre": "Jasper : seuls 41% des marketeurs prouvent le ROI de l'IA en 2026",
+      "synthese": "Dans son rapport annuel \"State of AI in Marketing\", publié le 28 janvier 2026 et mené avec Benchmarkit auprès de 1 400 marketeurs, Jasper constate que seuls 41% d'entre eux parviennent à prouver avec certitude le retour sur investissement de leurs outils IA, contre 49% un an plus tôt. Le rapport explique ce recul par une exigence croissante de preuves de résultats plutôt que par une baisse réelle de performance des outils. Le chiffre masque un écart entre organisations : 61% des équipes dotées d'une gouvernance IA structurée disent pouvoir démontrer ce retour, contre 41% sur l'ensemble des répondants. La gouvernance et la mise à l'échelle ressortent comme les deux principaux freins cités.",
+      "actionACL": "Avant d'étendre l'usage d'outils IA générative (rédaction, visuels) au-delà des tests actuels, définir 2 à 3 indicateurs simples de ROI (temps gagné, taux d'ouverture, coût par contenu) à suivre trimestriellement, pour ne pas se retrouver dans la majorité des équipes incapables de justifier l'investissement.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "SURVEILLER",
+      "sources": [
+        {
+          "name": "Jasper",
+          "url": "https://www.jasper.ai/state-of-ai-marketing-2026"
+        },
+        {
+          "name": "Chief Marketer",
+          "url": "https://www.chiefmarketer.com/jasper-state-of-ai-report-marketers-responsibilities-shift-roi-harder-to-prove"
+        },
+        {
+          "name": "Let's Data Science",
+          "url": "https://www.letsdatascience.com/news/marketers-increase-ai-use-but-struggle-roi-bbf0b9bb"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-15",
+      "theme": "CRM & member marketing",
+      "titre": "Associations : la rétention des membres progresse en 2026 (iMIS)",
+      "synthese": "Le 11e rapport annuel \"Membership Performance Benchmark\" d'iMIS, mené auprès de plus de 400 professionnels d'associations et publié mi-janvier 2026, montre que 45% des organisations déclarent une hausse de leur taux de rétention, contre 32% l'an dernier, et que 31% supplémentaires le maintiennent stable. 82% des répondants ont maintenu ou augmenté leurs effectifs de membres, un gain de 14 points par rapport à l'édition précédente. L'engagement progresse pour 38% des associations et reste stable pour 43% d'entre elles, seules 5% constatant un recul. Le rapport souligne toutefois que moins de la moitié des professionnels interrogés accèdent facilement aux données nécessaires pour piloter ces indicateurs.",
+      "actionACL": "Utiliser ces repères sectoriels pour fixer un objectif chiffré de rétention sur l'exercice 2027 et vérifier que le reporting CRM interne de l'ACL permet bien de suivre rétention, engagement et effectifs sans extraction manuelle répétée.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "INFO",
+      "sources": [
+        {
+          "name": "iMIS",
+          "url": "https://blog.imis.com/membership-report-2026-takeaways"
+        },
+        {
+          "name": "The NonProfit Times",
+          "url": "https://thenonprofittimes.com/npt_articles/associations-seeing-uptick-in-retention-confidence/"
+        },
+        {
+          "name": "NonProfit PRO",
+          "url": "https://www.nonprofitpro.com/article/engagement-remains-top-goal-for-nonprofits-and-associations-survey-reveals/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "theme": "CRM & member marketing",
+      "titre": "Klaviyo étend son IA Composer au SMS, au RCS et à WhatsApp",
+      "synthese": "Klaviyo a mis à jour le 10 novembre 2026 sa page \"What's New\" pour élargir son agent IA Composer, un générateur de campagnes complètes à partir d'un prompt, actuellement en bêta privée sur liste d'attente. La fonctionnalité de recommandation de produits \"Next Best Product\", pilotée par IA, s'étend désormais au SMS, au RCS (disponible en version générale) et à WhatsApp, en plus de l'email et des notifications push déjà couverts. Composer peut déjà générer et optimiser des campagnes sur l'ensemble de ces canaux selon la documentation produit de Klaviyo, même si la disponibilité précise varie encore selon les comptes et les fonctionnalités.",
+      "actionACL": "Dans le choix ou le renouvellement d'un outil d'email marketing automation pour l'ACL, intégrer la capacité multicanal (SMS/WhatsApp/RCS pilotée par IA) comme critère de comparaison, en particulier pour les communications ponctuelles aux membres (rappels d'échéance, alertes services) qui bénéficieraient d'un canal plus direct que l'email seul.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "INFO",
+      "sources": [
+        {
+          "name": "Salesdorado",
+          "url": "https://salesdorado.com/en/news/klaviyo-composer-ai-all-channels/"
+        },
+        {
+          "name": "Klaviyo",
+          "url": "https://www.klaviyo.com/composer"
+        },
+        {
+          "name": "Klaviyo Blog",
+          "url": "https://www.klaviyo.com/blog/klaviyo-ai-for-autonomous-marketing-and-customer-service"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "theme": "Social & Ads",
+      "titre": "Emplifi : le secteur automobile se distingue sur les réseaux sociaux",
+      "synthese": "Dans son rapport \"Social media ads benchmarks 2026\", publié le 1er septembre 2026 et basé sur plus de 7 700 comptes publicitaires, Emplifi relève que le secteur automobile se démarque des autres verticales sur Meta au deuxième trimestre 2026 par rapport au T2 2025 : les dépenses publicitaires progressent de 9%, le CTR bondit de 24% (la plus forte hausse d'engagement de toutes les verticales étudiées) et le CPC augmente légèrement de 3%, alors que le CPC moyen tous secteurs recule de 9%. Toutes plateformes confondues, le CTR automobile est le plus élevé sur le fil Facebook (1,58%), suivi des Reels Facebook (1,02%) puis des Stories et Reels Instagram (0,75% chacun). À l'échelle de tous les secteurs, le budget publicitaire social médian mensuel progresse de 16%, passant de 5 591 à 6 476 dollars.",
+      "actionACL": "Tester en priorité le format fil Facebook pour les prochaines campagnes auto/assistance de l'ACL, qui ressort comme le format le plus engageant du secteur automobile selon Emplifi, avant d'investir davantage sur les Reels ou Stories.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "INFO",
+      "sources": [
+        {
+          "name": "Emplifi",
+          "url": "https://emplifi.io/resources/blog-social-media-ads-benchmarks-2026-where-paid-social-investment-is-actually-paying-off/"
+        },
+        {
+          "name": "Emplifi",
+          "url": "https://emplifi.io/resources/blog/social-media-ads-benchmarks-2026/"
+        },
+        {
+          "name": "Vision Monday",
+          "url": "https://www.visionmonday.com/business/research-and-stats/article/social-ad-spending-surges-as-brands-see-stronger-returns-emplifi-survey-says/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "theme": "Social & Ads",
+      "titre": "Hootsuite lance Vigil, un contrôle IA de conformité avant publication",
+      "synthese": "Hootsuite a lancé le 12 novembre 2026 \"Vigil\", une couche de gouvernance qui vérifie chaque publication, réponse et partage de type \"advocacy\" par rapport aux règles de marque et de publication définies par l'équipe, avant la mise en ligne sur ses outils Perch, Nest et Parliament. Les équipes peuvent écrire leurs règles sous forme de mots-clés, d'expressions régulières, de mentions légales obligatoires ou en langage naturel, et Vigil signale alors tout contenu susceptible de les enfreindre sans bloquer le flux de publication, le contenu signalé pouvant être corrigé puis revalidé. L'outil conserve un historique consultable des signalements, revues et validations, exportable pour du reporting, et est disponible sur l'ensemble des formules Hootsuite. Hootsuite précise que Vigil ne garantit pas la conformité réglementaire et ne remplace pas un outil dédié de conformité, d'archivage ou d'eDiscovery.",
+      "actionACL": "Étudier Vigil comme solution de contrôle automatique avant publication des contenus sociaux ACL (mentions légales, ton de marque, cohérence multicanal), en particulier si plusieurs collaborateurs publient sans relecture centralisée systématique.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "SURVEILLER",
+      "sources": [
+        {
+          "name": "Hootsuite",
+          "url": "https://www.hootsuite.com/whats-new/reduce-risk-prevent-mistakes-and-protect-your-brand-with-vigil"
+        },
+        {
+          "name": "Hootsuite Blog",
+          "url": "https://blog.hootsuite.com/new-features-november-2026/"
+        },
+        {
+          "name": "Hootsuite",
+          "url": "https://www.hootsuite.com/vigil"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "theme": "Design & branding",
+      "titre": "Figma encadre les agents IA avec des règles de marque éditables",
+      "synthese": "Figma a annoncé le 14 octobre 2026, lors de son premier événement Config organisé en Inde, un nouvel éditeur de règles de design au format Markdown permettant de définir les règles de marque d'une organisation (couleurs, composants, bibliothèques de code) afin que les agents IA, qu'ils soient de Figma ou de tiers, les respectent lors de la génération de maquettes ou de code. La fonctionnalité \"code layers\" passe simultanément en bêta ouverte. Selon la directrice du design de Figma, Loredana Crisan, les organisations produisent aujourd'hui 17 fois plus de code qu'auparavant alors que le rythme des mises en production n'a progressé que de 1,3 fois, ce qui justifie ce besoin de garde-fous. L'annonce répond directement aux inquiétudes déjà remontées par une étude zeroheight selon laquelle 59% des praticiens du design constatent des interfaces qui contournent leur design system.",
+      "actionACL": "Documenter les règles de marque ACL (couleurs, typographies, composants UI) dans un format structuré et partageable, en vue d'alimenter un futur éditeur de règles type Figma, pour que tout contenu généré par IA (interne ou via un prestataire) respecte automatiquement la charte sans contrôle manuel systématique.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "NOTABLE",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/14/figma-announces-new-features-to-define-how-agents-work-on-its-platform/"
+        },
+        {
+          "name": "eGamers",
+          "url": "https://egamers.io/figma-unveils-specs-and-new-tools-to-keep-ai-agents-in-line-with-brand-design-rules/"
+        },
+        {
+          "name": "Remio",
+          "url": "https://www.remio.ai/post/figma-agent-features-put-design-rules-between-ai-and-the-canvas"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "theme": "Design & branding",
+      "titre": "Les designers placent les agents IA en tête des tendances UX 2027",
+      "synthese": "Lyssna a publié le 30 novembre 2026 une enquête menée auprès de 100 designers UX/UI/produit en exercice, qui pouvaient citer jusqu'à trois tendances attendues pour 2027. Les agents IA arrivent en tête avec 74% des citations, en forte hausse par rapport aux 60% de l'édition précédente, devançant pour la première fois \"l'IA comme collaborateur de conception\" (60%). La \"conception directement dans le code\" ressort comme tendance montante à 47%, suivie de l'interface générative à 36%, tandis que les outils IA d'accessibilité ne recueillent que 20% des citations. L'enquête signale un déplacement net de l'IA, perçue jusqu'ici comme simple assistant, vers un rôle d'acteur plus autonome du processus de conception.",
+      "actionACL": "Anticiper la généralisation d'agents IA dans les outils de design (Figma et équivalents) en formant dès 2026 un référent interne capable d'en encadrer l'usage, et surveiller en priorité la \"conception directement dans le code\", pertinente si l'ACL fait évoluer son site ou ses applications avec des prestataires externes.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "SURVEILLER",
+      "sources": [
+        {
+          "name": "Lyssna",
+          "url": "https://www.lyssna.com/blog/ux-design-trends/"
+        },
+        {
+          "name": "Qt Group",
+          "url": "https://www.qt.io/software-insights/ai-and-ux-design-for-embedded-devices-what-designers-expect-from-2027"
+        }
+      ]
+    },
     {
       "date": "2026-11-18",
       "theme": "Design & branding",
