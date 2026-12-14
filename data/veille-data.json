@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-14",
-  "next_edition": "2026-12-21",
+  "next_edition": "",
   "editions": [
     {
       "date": "2026-06-15",
@@ -545,144 +545,136 @@
   ],
   "items": [
     {
-      "id": "2026-12-14-adac-1",
-      "date": "2026-09-24",
-      "club": "ADAC",
-      "category": "EU",
-      "content": "ADAC Fahrzeugwelt, la place de marché automobile du club, a noué un partenariat avec le concessionnaire Emil Frey Schwabengarage permettant pour la première fois aux membres d'acheter une voiture neuve au comptant, et non plus seulement en leasing ou en financement, avec des remises pouvant atteindre 31% sur une sélection de modèles.",
-      "relevance": "L'ACL propose-t-il déjà un canal d'achat direct de véhicules neufs à prix négocié pour ses membres, ou seulement des partenariats de leasing et de financement ? Une analyse de faisabilité d'un accord similaire avec un réseau de concessionnaires luxembourgeois pourrait être lancée.",
-      "badge": "NOTABLE",
-      "url": "https://presse.adac.de/meldungen/adac-se/das-unternehmen/adac-fahrzeugwelt-kooperiert-mit-emil-frey-schwabengarage.html"
-    },
-    {
-      "id": "2026-12-14-tcs-1",
-      "date": "2026-12-08",
-      "club": "TCS",
-      "category": "EU",
-      "content": "Le TCS a publié le 8 décembre 2026 un rappel sur la conduite hivernale : tout conducteur causant ou aggravant un accident avec des pneus inadaptés aux conditions hivernales s'expose à une dénonciation et à une réduction des prestations de son assurance ; le communiqué couvre aussi la sécurité à vélo et à vélo électrique en hiver.",
-      "relevance": "L'ACL diffuse-t-il chaque hiver un rappel aussi visible sur les risques juridiques et assurantiels liés aux pneus inadaptés, étendu aux mobilités douces comme le fait le TCS ? Une campagne combinée auto et vélo pourrait être envisagée avant les prochaines chutes de neige.",
+      "id": "2026-12-14-saaskia-web-SFf1AW",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
       "badge": "INFO",
-      "url": "https://www.tcs.ch/fr/le-tcs/presse/communiques-de-presse-2026/conditions-hivernales.php"
+      "content": "Article consacré à un siècle de passion pour l'automobile. Le titre seul ne permet pas de préciser le sujet, à vérifier dans le PDF.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234119.0112.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234119.0112.pdf",
+      "date": "2026-12-14"
     },
     {
-      "id": "2026-12-14-touring-1",
-      "date": "2026-12-10",
-      "club": "Touring Belgique",
-      "category": "EU",
-      "content": "Touring publie des statistiques selon lesquelles 133 des 464 personnes tuées sur les routes belges en 2025, soit 29%, sont décédées après un choc contre un obstacle en bord de route (arbres 23%, poteaux 20%, glissières 12%, murs ou autres structures 8%), une part stable depuis plusieurs années malgré la baisse globale de la mortalité.",
-      "relevance": "Ces chiffres montrent le poids de l'infrastructure routière dans la mortalité et appuient un plaidoyer pour des routes dites pardonnantes. L'ACL dispose-t-elle de statistiques comparables sur les obstacles en bord de route au Luxembourg pour documenter une démarche similaire ?",
+      "id": "2026-12-14-saaskia-web-xgqDhr",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "url": "https://www.touring.be/fr/node/6263"
+      "content": "Le Luxembourg modernise sa plateforme numérique de mobilité, qui centralise l'information sur les déplacements.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234240.6122.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234240.6122.pdf",
+      "date": "2026-12-14"
     },
     {
-      "id": "2026-12-14-touring-2",
-      "date": "2026-12-01",
-      "club": "Touring Belgique",
-      "category": "EU",
-      "content": "Dans son bilan B2B 2025, Touring annonce le lancement du programme Drive Assist de modernisation de ses outils opérationnels, dont la première phase est prévue fin 2026 ou début 2027, ainsi que l'arrivée de nouveaux partenaires flottes comme Athlon aux côtés de Volvo et Toyota.",
-      "relevance": "La digitalisation des outils d'assistance aux entreprises et flottes est un levier d'efficacité et de fidélisation que l'ACL pourrait étudier pour ses propres services B2B. L'ACL a-t-elle un chantier de modernisation équivalent pour ses outils d'assistance aux partenaires ?",
-      "badge": "INFO",
-      "url": "https://www.touring.be/fr/node/5896"
-    },
-    {
-      "id": "2026-12-14-roole-1",
-      "date": "2026-11-28",
-      "club": "Roole",
-      "category": "Mobilité",
-      "content": "Roole a ajouté à son application gratuite Roole Map un planificateur d'itinéraire dédié aux véhicules électriques, développé avec IFP Énergies nouvelles et calculant le trajet à partir de plus de quinze paramètres ; la fonction, disponible depuis fin novembre 2026 sur Apple CarPlay, ne lit cependant pas directement le niveau de batterie du véhicule.",
-      "relevance": "Cette fonctionnalité renforce la position de Roole Map comme offre sectorielle face à Google Maps et Waze sur la mobilité électrique. L'ACL doit-elle évaluer un partenariat ou une fonctionnalité équivalente dans son outil numérique destiné aux membres ?",
+      "id": "2026-12-14-saaskia-web-fw2nUy",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "url": "https://journalauto.com/services/roole-map-se-renforce-dun-planificateur-de-trajet-en-voiture-electrique/"
+      "content": "Changements sur le réseau RGTR ce dimanche : nouveaux horaires, nouvelles dessertes et capacité des bus adaptée.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234394.0778.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234394.0778.pdf",
+      "date": "2026-12-14"
     },
     {
-      "id": "2026-12-14-oamtc-1",
-      "date": "2026-12-09",
-      "club": "ÖAMTC",
-      "category": "Mobilité",
-      "content": "Dans le dernier crash-test Euro NCAP relayé par l'ÖAMTC (embargo du 9 décembre 2026), 11 des 12 modèles testés obtiennent 5 étoiles ; le VW ID. Polo n'atteint ce score qu'avec un pack d'équipements optionnel et le Dacia Striker ferme la marche avec 3 étoiles. Depuis 2026, Euro NCAP teste aussi les assistants de vitesse sur environ 2000 km de conduite réelle.",
-      "relevance": "Ces résultats récents et chiffrés offrent à l'ACL un support de communication sur la sécurité automobile et l'aide au choix de véhicule. L'ACL doit-elle relayer ces résultats Euro NCAP auprès de ses membres via ses propres canaux ?",
+      "id": "2026-12-14-saaskia-web-dQ0cxY",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
       "badge": "INFO",
-      "url": "https://www.oeamtc.at/presse/oeamtc-elf-von-zwoelf-autos-erreichen-fuenf-sterne-im-aktuellen-crashtest-91025877"
+      "content": "Le garage Ford Wengler célèbre un siècle de passion pour l'automobile.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234423.033.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234423.033.pdf",
+      "date": "2026-12-14"
     },
     {
-      "id": "2026-12-14-oamtc-2",
-      "date": "2026-12-08",
-      "club": "ÖAMTC",
-      "category": "EU",
-      "content": "L'ÖAMTC publie des conseils pratiques pour aborder sereinement les derniers week-ends d'achats de Noël, misant sur la planification et la gestion du temps pour réduire le stress au volant pendant la période de forte affluence routière.",
-      "relevance": "Cette communication saisonnière simple et peu coûteuse entretient la présence de marque du club au moment des pics de trafic. L'ACL prévoit-elle une communication équivalente pour les fêtes de fin d'année au Luxembourg ?",
-      "badge": "INFO",
-      "url": "https://www.oeamtc.at/presse/oeamtc-entspannt-durch-die-vorweihnachtszeit-90868172"
-    },
-    {
-      "id": "2026-12-14-aa-1",
-      "date": "2026-11-12",
-      "club": "AA",
-      "category": "Mobilité",
-      "content": "Le 12 novembre 2026, l'AA (Royaume-Uni) a publié son indice de préparation aux véhicules électriques (EV Readiness Index), passé de 47,5 à 60 en un an, porté par la baisse de l'anxiété liée à l'autonomie et l'amélioration du réseau de recharge. Le gouvernement britannique prévoit par ailleurs 100 millions de livres sur deux ans dès le printemps 2027 pour réduire le coût de la recharge publique locale, une mesure estimée à 150 livres d'économie annuelle par conducteur.",
-      "relevance": "Cet indice chiffré offre un modèle de suivi longitudinal de la confiance des automobilistes envers l'électrique, potentiellement transposable au marché luxembourgeois. Faut-il envisager un indicateur similaire pour objectiver le discours de l'ACL sur la transition électrique auprès de ses 191 000 membres ?",
-      "badge": "NOTABLE",
-      "url": "https://www.theaa.com/about-us/newsroom/ev-transition-moves-up-a-gear-as-driver-confidence-grows"
-    },
-    {
-      "id": "2026-12-14-aa-2",
-      "date": "2026-09-30",
-      "club": "AA",
-      "category": "EU",
-      "content": "Le 30 septembre 2026, l'AA a annoncé l'arrivée en novembre de Laura Harvey, ex-directrice de la communication et des affaires publiques d'Autotrader, au poste de Corporate Affairs Director, tandis que le président Edmund King passe à temps partiel après plusieurs années à la tête de la communication du club.",
-      "relevance": "Cette transition de gouvernance illustre comment un grand club européen renouvelle son équipe de communication tout en conservant une figure historique en rôle d'ambassadeur. L'ACL pourrait-elle s'inspirer de ce modèle de transition progressive pour ses propres postes clés de représentation publique ?",
-      "badge": "INFO",
-      "url": "https://www.theaa.com/about-us/newsroom/Laura-Harvey-to-join-The-AA"
-    },
-    {
-      "id": "2026-12-14-aa-3",
-      "date": "2026-12-07",
-      "club": "AA",
-      "category": "EU",
-      "content": "Le 7 décembre 2026, l'AA a publié ses prévisions pour les déplacements de Noël au Royaume-Uni : près de 25 millions de voitures sur les routes le vendredi 18 décembre, journée la plus chargée, et plus de 23 millions par jour entre le 21 et le 23 décembre.",
-      "relevance": "Ce type de communication saisonnière, chiffrée et largement relayée dans les médias, renforce la visibilité du club au moment clé des déplacements de fin d'année. L'ACL diffuse-t-il un message équivalent avec des chiffres de trafic pour les fêtes au Luxembourg et dans les pays limitrophes ?",
-      "badge": "INFO",
-      "url": "https://www.theaa.com/about-us/newsroom/Christmas-getaway-2026"
-    },
-    {
-      "id": "2026-12-14-aaa-1",
-      "date": "2026-12-09",
-      "club": "AAA",
-      "category": "Monde",
-      "content": "AAA prévoit que 121,46 millions d'Américains voyageront à plus de 80 km de leur domicile entre le 23 décembre 2026 et le 3 janvier 2027, un chiffre quasi stable par rapport au record de 121,52 millions de l'an dernier, dont 108,4 millions en voiture et près de 8 millions en avion malgré des tarifs aériens en hausse de 14%.",
-      "relevance": "Cette prévision illustre la capacité d'AAA à produire des données de mobilité très suivies par les médias généralistes bien au-delà de ses membres, renforçant sa position institutionnelle. L'ACL gagnerait-il à publier une prévision chiffrée similaire pour les grands départs des fêtes au Luxembourg ?",
-      "badge": "INFO",
-      "url": "https://mwg.aaa.com/news/press-release/december-9-2026"
-    },
-    {
-      "id": "2026-12-14-aaa-2",
-      "date": "2026-12-01",
-      "club": "AAA",
-      "category": "Monde",
-      "content": "AAA rapporte qu'en novembre 2026 le prix moyen de l'essence aux Etats-Unis a atteint 3,82 dollars le gallon, un record pour un mois de novembre, avant de refluer à 3,46 dollars début décembre, soit environ 52 cents de plus qu'en décembre de l'année précédente.",
-      "relevance": "Ce suivi hebdomadaire très détaillé des prix des carburants, largement repris par la presse américaine, montre l'intérêt d'une communication régulière et chiffrée sur ce sujet sensible. L'ACL communique-t-il aussi fréquemment sur l'évolution des prix à la pompe au Luxembourg face à ses pays voisins ?",
+      "id": "2026-12-14-saaskia-web-rgmukK",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "url": "https://gasprices.aaa.com/pump-prices-continue-falling-but-remain-higher-than-last-year/"
+      "content": "Au Luxembourg, l'idée de journées sans voiture en centre-ville reçoit un large soutien auprès de la population.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234467.2047.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234467.2047.pdf",
+      "date": "2026-12-14"
     },
     {
-      "id": "2026-12-14-anwb-1",
-      "date": "2026-10-26",
-      "club": "ANWB",
-      "category": "Mobilité",
-      "content": "ANWB a finalisé le rachat de NextEnergy, approuvé par le régulateur néerlandais ACM le 26 octobre 2026, ce qui fait d'ANWB Energie le leader des contrats d'électricité dynamiques pour les particuliers aux Pays-Bas.",
-      "relevance": "Cette diversification vers la fourniture d'énergie et la recharge intelligente illustre une stratégie de club automobile élargie aux services énergétiques domestiques. L'ACL devrait-elle explorer un partenariat avec un fournisseur d'énergie luxembourgeois pour ses membres roulant en électrique ?",
-      "badge": "NOTABLE",
-      "url": "https://www.anwb.nl/energie/nieuws/2026/november/anwb-energie-neemt-nextenergy-over"
-    },
-    {
-      "id": "2026-12-14-anwb-2",
-      "date": "2026-11-01",
-      "club": "ANWB",
-      "category": "Mobilité",
-      "content": "Du 1er novembre 2026 au 28 février 2027, ANWB offre un abonnement Laadpas gratuit aux clients qui évitent de recharger leur véhicule électrique à domicile entre 16h et 21h en semaine, dans le cadre de l'initiative sectorielle Netbewust Laden portée par les gestionnaires de réseau néerlandais.",
-      "relevance": "Ce mécanisme incitatif réduit la pression sur le réseau électrique aux heures de pointe en échangeant un avantage tarifaire contre un changement de comportement de recharge. L'ACL pourrait-elle tester une offre comparable avec un fournisseur luxembourgeois pour ses membres équipés de bornes domestiques ?",
+      "id": "2026-12-14-saaskia-web-uKlgdP",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "url": "https://www.anwb.nl/auto/elektrisch-rijden/laadpas-abonnement/actie-gratis-abonnement"
+      "content": "En Belgique, un plaidoyer propose de confier les contrôles d'alcoolémie à des agents de sécurité privés. Sujet de sécurité routière.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234484.4469.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234484.4469.pdf",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "2026-12-14-saaskia-web-cPpxAc",
+      "club": "Agefi.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Serge Wilmes prend part au Conseil européen de l'Environnement, instance de décision sur les politiques environnementales de l'UE.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234513.1637.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234513.1637.pdf",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "2026-12-14-saaskia-web-YHjaxV",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le développement de l'autopartage reste lent et le chemin à parcourir est encore long.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234554.7744.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234554.7744.pdf",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "2026-12-14-saaskia-web-LT65QO",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le portail Mobiliteit.lu fait l'objet d'une refonte après vingt ans d'existence.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234711.4499.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234711.4499.pdf",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "2026-12-14-saaskia-web-Kj6sgs",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le régime de la vignette autoroutière belge reste flou, avec des incertitudes pour les automobilistes qui circulent en Belgique.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234943.7207.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234943.7207.pdf",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "2026-12-14-saaskia-web-ulPitW",
+      "club": "L'Essentiel",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Une alliance se constitue pour s'opposer à la vignette, dispositif de taxation routière.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234864.7736.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234864.7736.pdf",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "2026-12-14-saaskia-web-eUzU1F",
+      "club": "L'Essentiel",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Un incident de la route dégénère en bagarre après un appel de phares entre deux conducteurs.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797234783.652.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797234783.652.pdf",
+      "date": "2026-12-14"
     },
     {
       "id": "2026-12-14-aci-1",
@@ -693,46 +685,6 @@
       "relevance": "Ce guichet national, déjà fermé une fois par épuisement des crédits puis rouvert, montre une forte demande des particuliers italiens pour l'équipement de recharge à domicile. L'ACL dispose-t-elle d'un comparatif actualisé des aides luxembourgeoises à l'installation de bornes pour orienter ses membres ?",
       "badge": "INFO",
       "url": "https://www.lautomobile.aci.it/attualita/onus-colonnine-domestiche-2026-riapertura-domande/"
-    },
-    {
-      "id": "2026-12-14-aci-2",
-      "date": "2026-11-25",
-      "club": "ACI",
-      "category": "EU",
-      "content": "Le 25 novembre 2026, le conseil directeur national de l'ACI a ratifié l'accord opérationnel avec le ministère des Entreprises italien sur le noleggio sociale, plan de location longue durée à partir de 100 euros par mois incluant assurance et assistance, pour un total de 3 250 véhicules.",
-      "relevance": "Cette ratification formalise un partenariat public-privé déjà suivi par l'ACL la semaine dernière et confirme le passage du dispositif en phase opérationnelle. L'ACL pourrait-elle engager une prise de contact exploratoire avec les autorités luxembourgeoises sur un dispositif comparable ?",
-      "badge": "SURVEILLER",
-      "url": "https://www.lautomobile.aci.it/attualita/noleggio-sociale-auto-a-100-euro-al-mese-il-piano-aci-dalle-vetture-alle-assicurazioni/"
-    },
-    {
-      "id": "2026-12-14-aci-3",
-      "date": "2026-12-01",
-      "club": "ACI",
-      "category": "EU",
-      "content": "Le 1er décembre 2026, le centre ACI-Sara de Vallelunga a clôturé l'édition 2026 du programme Sara Safe Factor, qui a formé plus de 5 000 élèves à la sécurité routière sur ses différents sites italiens durant l'année.",
-      "relevance": "Ce programme d'éducation routière cofinancé par un assureur partenaire montre comment massifier la sensibilisation des jeunes avec un modèle de financement mixte. L'ACL mène-t-elle des actions comparables avec ses partenaires assurance pour les jeunes conducteurs luxembourgeois ?",
-      "badge": "INFO",
-      "url": "https://www.lautomobile.aci.it/attualita/sara-safe-factor-chiude-il-2026-a-vallelunga-con-oltre-5-000-studenti/"
-    },
-    {
-      "id": "2026-12-14-race-1",
-      "date": "2026-11-28",
-      "club": "RACE",
-      "category": "EU",
-      "content": "La Fondation RACE a lancé fin novembre 2026, avec l'assureur MMT Seguros, la 15e édition de son concours national de courts-métrages sur l'éducation routière, ouvert aux établissements scolaires espagnols de novembre 2026 à avril 2027.",
-      "relevance": "Ce concours scolaire récurrent, soutenu par des institutions publiques espagnoles, est un format d'éducation routière à faible coût et à forte visibilité médiatique. L'ACL pourrait-elle lancer un concours similaire dans les écoles luxembourgeoises en partenariat avec un assureur ?",
-      "badge": "INFO",
-      "url": "https://www.race.es/?p=346071"
-    },
-    {
-      "id": "2026-12-14-race-2",
-      "date": "2026-11-15",
-      "club": "RACE",
-      "category": "Mobilité",
-      "content": "Le RACE a enregistré une hausse de plus de 15% des demandes d'assistance routière sur le corridor sud vers l'Andalousie à la mi-novembre 2026, après l'accident ferroviaire d'Urda qui a reporté une partie du trafic vers la route, alors que la tendance nationale était en baisse de 5,4%.",
-      "relevance": "Cet exemple illustre la capacité d'un club à analyser en temps réel l'impact d'un incident de transport sur la demande d'assistance routière. L'ACL exploite-t-elle ses propres données d'intervention pour anticiper les pics de demande liés à des perturbations ferroviaires ou autoroutières au Luxembourg ?",
-      "badge": "SURVEILLER",
-      "url": "https://www.race.es/area-de-prensa/aumento-asistencias-race-corredor-sur-urda"
     },
     {
       "id": "2026-12-11-saaskia-web-SY7wzA",
@@ -865,6 +817,16 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1796967813.7486.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796967813.7486.pdf",
       "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-14-touring-1",
+      "date": "2026-12-10",
+      "club": "Touring Belgique",
+      "category": "EU",
+      "content": "Touring publie des statistiques selon lesquelles 133 des 464 personnes tuées sur les routes belges en 2025, soit 29%, sont décédées après un choc contre un obstacle en bord de route (arbres 23%, poteaux 20%, glissières 12%, murs ou autres structures 8%), une part stable depuis plusieurs années malgré la baisse globale de la mortalité.",
+      "relevance": "Ces chiffres montrent le poids de l'infrastructure routière dans la mortalité et appuient un plaidoyer pour des routes dites pardonnantes. L'ACL dispose-t-elle de statistiques comparables sur les obstacles en bord de route au Luxembourg pour documenter une démarche similaire ?",
+      "badge": "SURVEILLER",
+      "url": "https://www.touring.be/fr/node/6263"
     },
     {
       "id": "2026-12-10-saaskia-web-VG79R7",
@@ -1032,6 +994,26 @@
       "date": "2026-12-10"
     },
     {
+      "id": "2026-12-14-oamtc-1",
+      "date": "2026-12-09",
+      "club": "ÖAMTC",
+      "category": "Mobilité",
+      "content": "Dans le dernier crash-test Euro NCAP relayé par l'ÖAMTC (embargo du 9 décembre 2026), 11 des 12 modèles testés obtiennent 5 étoiles ; le VW ID. Polo n'atteint ce score qu'avec un pack d'équipements optionnel et le Dacia Striker ferme la marche avec 3 étoiles. Depuis 2026, Euro NCAP teste aussi les assistants de vitesse sur environ 2000 km de conduite réelle.",
+      "relevance": "Ces résultats récents et chiffrés offrent à l'ACL un support de communication sur la sécurité automobile et l'aide au choix de véhicule. L'ACL doit-elle relayer ces résultats Euro NCAP auprès de ses membres via ses propres canaux ?",
+      "badge": "INFO",
+      "url": "https://www.oeamtc.at/presse/oeamtc-elf-von-zwoelf-autos-erreichen-fuenf-sterne-im-aktuellen-crashtest-91025877"
+    },
+    {
+      "id": "2026-12-14-aaa-1",
+      "date": "2026-12-09",
+      "club": "AAA",
+      "category": "Monde",
+      "content": "AAA prévoit que 121,46 millions d'Américains voyageront à plus de 80 km de leur domicile entre le 23 décembre 2026 et le 3 janvier 2027, un chiffre quasi stable par rapport au record de 121,52 millions de l'an dernier, dont 108,4 millions en voiture et près de 8 millions en avion malgré des tarifs aériens en hausse de 14%.",
+      "relevance": "Cette prévision illustre la capacité d'AAA à produire des données de mobilité très suivies par les médias généralistes bien au-delà de ses membres, renforçant sa position institutionnelle. L'ACL gagnerait-il à publier une prévision chiffrée similaire pour les grands départs des fêtes au Luxembourg ?",
+      "badge": "INFO",
+      "url": "https://mwg.aaa.com/news/press-release/december-9-2026"
+    },
+    {
       "id": "2026-12-09-saaskia-web-nT1S31",
       "club": "wort.lu",
       "category": "Veille presse LU",
@@ -1107,6 +1089,26 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1796797062.1555.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796797062.1555.pdf",
       "date": "2026-12-09"
+    },
+    {
+      "id": "2026-12-14-tcs-1",
+      "date": "2026-12-08",
+      "club": "TCS",
+      "category": "EU",
+      "content": "Le TCS a publié le 8 décembre 2026 un rappel sur la conduite hivernale : tout conducteur causant ou aggravant un accident avec des pneus inadaptés aux conditions hivernales s'expose à une dénonciation et à une réduction des prestations de son assurance ; le communiqué couvre aussi la sécurité à vélo et à vélo électrique en hiver.",
+      "relevance": "L'ACL diffuse-t-il chaque hiver un rappel aussi visible sur les risques juridiques et assurantiels liés aux pneus inadaptés, étendu aux mobilités douces comme le fait le TCS ? Une campagne combinée auto et vélo pourrait être envisagée avant les prochaines chutes de neige.",
+      "badge": "INFO",
+      "url": "https://www.tcs.ch/fr/le-tcs/presse/communiques-de-presse-2026/conditions-hivernales.php"
+    },
+    {
+      "id": "2026-12-14-oamtc-2",
+      "date": "2026-12-08",
+      "club": "ÖAMTC",
+      "category": "EU",
+      "content": "L'ÖAMTC publie des conseils pratiques pour aborder sereinement les derniers week-ends d'achats de Noël, misant sur la planification et la gestion du temps pour réduire le stress au volant pendant la période de forte affluence routière.",
+      "relevance": "Cette communication saisonnière simple et peu coûteuse entretient la présence de marque du club au moment des pics de trafic. L'ACL prévoit-elle une communication équivalente pour les fêtes de fin d'année au Luxembourg ?",
+      "badge": "INFO",
+      "url": "https://www.oeamtc.at/presse/oeamtc-entspannt-durch-die-vorweihnachtszeit-90868172"
     },
     {
       "id": "2026-12-08-saaskia-web-y5FWYb",
@@ -1239,6 +1241,16 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1796710199.3409.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796710199.3409.pdf",
       "date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-14-aa-3",
+      "date": "2026-12-07",
+      "club": "AA",
+      "category": "EU",
+      "content": "Le 7 décembre 2026, l'AA a publié ses prévisions pour les déplacements de Noël au Royaume-Uni : près de 25 millions de voitures sur les routes le vendredi 18 décembre, journée la plus chargée, et plus de 23 millions par jour entre le 21 et le 23 décembre.",
+      "relevance": "Ce type de communication saisonnière, chiffrée et largement relayée dans les médias, renforce la visibilité du club au moment clé des déplacements de fin d'année. L'ACL diffuse-t-il un message équivalent avec des chiffres de trafic pour les fêtes au Luxembourg et dans les pays limitrophes ?",
+      "badge": "INFO",
+      "url": "https://www.theaa.com/about-us/newsroom/Christmas-getaway-2026"
     },
     {
       "id": "2026-12-07-saaskia-web-UO1xMc",
@@ -1712,6 +1724,36 @@
       "date": "2026-12-02"
     },
     {
+      "id": "2026-12-14-touring-2",
+      "date": "2026-12-01",
+      "club": "Touring Belgique",
+      "category": "EU",
+      "content": "Dans son bilan B2B 2025, Touring annonce le lancement du programme Drive Assist de modernisation de ses outils opérationnels, dont la première phase est prévue fin 2026 ou début 2027, ainsi que l'arrivée de nouveaux partenaires flottes comme Athlon aux côtés de Volvo et Toyota.",
+      "relevance": "La digitalisation des outils d'assistance aux entreprises et flottes est un levier d'efficacité et de fidélisation que l'ACL pourrait étudier pour ses propres services B2B. L'ACL a-t-elle un chantier de modernisation équivalent pour ses outils d'assistance aux partenaires ?",
+      "badge": "INFO",
+      "url": "https://www.touring.be/fr/node/5896"
+    },
+    {
+      "id": "2026-12-14-aaa-2",
+      "date": "2026-12-01",
+      "club": "AAA",
+      "category": "Monde",
+      "content": "AAA rapporte qu'en novembre 2026 le prix moyen de l'essence aux Etats-Unis a atteint 3,82 dollars le gallon, un record pour un mois de novembre, avant de refluer à 3,46 dollars début décembre, soit environ 52 cents de plus qu'en décembre de l'année précédente.",
+      "relevance": "Ce suivi hebdomadaire très détaillé des prix des carburants, largement repris par la presse américaine, montre l'intérêt d'une communication régulière et chiffrée sur ce sujet sensible. L'ACL communique-t-il aussi fréquemment sur l'évolution des prix à la pompe au Luxembourg face à ses pays voisins ?",
+      "badge": "SURVEILLER",
+      "url": "https://gasprices.aaa.com/pump-prices-continue-falling-but-remain-higher-than-last-year/"
+    },
+    {
+      "id": "2026-12-14-aci-3",
+      "date": "2026-12-01",
+      "club": "ACI",
+      "category": "EU",
+      "content": "Le 1er décembre 2026, le centre ACI-Sara de Vallelunga a clôturé l'édition 2026 du programme Sara Safe Factor, qui a formé plus de 5 000 élèves à la sécurité routière sur ses différents sites italiens durant l'année.",
+      "relevance": "Ce programme d'éducation routière cofinancé par un assureur partenaire montre comment massifier la sensibilisation des jeunes avec un modèle de financement mixte. L'ACL mène-t-elle des actions comparables avec ses partenaires assurance pour les jeunes conducteurs luxembourgeois ?",
+      "badge": "INFO",
+      "url": "https://www.lautomobile.aci.it/attualita/sara-safe-factor-chiude-il-2026-a-vallelunga-con-oltre-5-000-studenti/"
+    },
+    {
       "id": "2026-12-07-roole-1",
       "date": "2026-12-01",
       "club": "Roole",
@@ -1951,6 +1993,26 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1796060274.9523.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1796060274.9523.pdf",
       "date": "2026-11-30"
+    },
+    {
+      "id": "2026-12-14-roole-1",
+      "date": "2026-11-28",
+      "club": "Roole",
+      "category": "Mobilité",
+      "content": "Roole a ajouté à son application gratuite Roole Map un planificateur d'itinéraire dédié aux véhicules électriques, développé avec IFP Énergies nouvelles et calculant le trajet à partir de plus de quinze paramètres ; la fonction, disponible depuis fin novembre 2026 sur Apple CarPlay, ne lit cependant pas directement le niveau de batterie du véhicule.",
+      "relevance": "Cette fonctionnalité renforce la position de Roole Map comme offre sectorielle face à Google Maps et Waze sur la mobilité électrique. L'ACL doit-elle évaluer un partenariat ou une fonctionnalité équivalente dans son outil numérique destiné aux membres ?",
+      "badge": "SURVEILLER",
+      "url": "https://journalauto.com/services/roole-map-se-renforce-dun-planificateur-de-trajet-en-voiture-electrique/"
+    },
+    {
+      "id": "2026-12-14-race-1",
+      "date": "2026-11-28",
+      "club": "RACE",
+      "category": "EU",
+      "content": "La Fondation RACE a lancé fin novembre 2026, avec l'assureur MMT Seguros, la 15e édition de son concours national de courts-métrages sur l'éducation routière, ouvert aux établissements scolaires espagnols de novembre 2026 à avril 2027.",
+      "relevance": "Ce concours scolaire récurrent, soutenu par des institutions publiques espagnoles, est un format d'éducation routière à faible coût et à forte visibilité médiatique. L'ACL pourrait-elle lancer un concours similaire dans les écoles luxembourgeoises en partenariat avec un assureur ?",
+      "badge": "INFO",
+      "url": "https://www.race.es/?p=346071"
     },
     {
       "id": "2026-11-27-saaskia-web-gRkkXJ",
@@ -2347,6 +2409,16 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1795671128.8992.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1795671128.8992.pdf",
       "date": "2026-11-26"
+    },
+    {
+      "id": "2026-12-14-aci-2",
+      "date": "2026-11-25",
+      "club": "ACI",
+      "category": "EU",
+      "content": "Le 25 novembre 2026, le conseil directeur national de l'ACI a ratifié l'accord opérationnel avec le ministère des Entreprises italien sur le noleggio sociale, plan de location longue durée à partir de 100 euros par mois incluant assurance et assistance, pour un total de 3 250 véhicules.",
+      "relevance": "Cette ratification formalise un partenariat public-privé déjà suivi par l'ACL la semaine dernière et confirme le passage du dispositif en phase opérationnelle. L'ACL pourrait-elle engager une prise de contact exploratoire avec les autorités luxembourgeoises sur un dispositif comparable ?",
+      "badge": "SURVEILLER",
+      "url": "https://www.lautomobile.aci.it/attualita/noleggio-sociale-auto-a-100-euro-al-mese-il-piano-aci-dalle-vetture-alle-assicurazioni/"
     },
     {
       "id": "2026-11-25-saaskia-web-NJ5AFi",
@@ -3354,6 +3426,16 @@
       "date": "2026-11-16"
     },
     {
+      "id": "2026-12-14-race-2",
+      "date": "2026-11-15",
+      "club": "RACE",
+      "category": "Mobilité",
+      "content": "Le RACE a enregistré une hausse de plus de 15% des demandes d'assistance routière sur le corridor sud vers l'Andalousie à la mi-novembre 2026, après l'accident ferroviaire d'Urda qui a reporté une partie du trafic vers la route, alors que la tendance nationale était en baisse de 5,4%.",
+      "relevance": "Cet exemple illustre la capacité d'un club à analyser en temps réel l'impact d'un incident de transport sur la demande d'assistance routière. L'ACL exploite-t-elle ses propres données d'intervention pour anticiper les pics de demande liés à des perturbations ferroviaires ou autoroutières au Luxembourg ?",
+      "badge": "SURVEILLER",
+      "url": "https://www.race.es/area-de-prensa/aumento-asistencias-race-corredor-sur-urda"
+    },
+    {
       "id": "2026-11-23-anwb-1",
       "date": "2026-11-13",
       "club": "ANWB",
@@ -3505,6 +3587,16 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1794549041.9227.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1794549041.9227.pdf",
       "date": "2026-11-13"
+    },
+    {
+      "id": "2026-12-14-aa-1",
+      "date": "2026-11-12",
+      "club": "AA",
+      "category": "Mobilité",
+      "content": "Le 12 novembre 2026, l'AA (Royaume-Uni) a publié son indice de préparation aux véhicules électriques (EV Readiness Index), passé de 47,5 à 60 en un an, porté par la baisse de l'anxiété liée à l'autonomie et l'amélioration du réseau de recharge. Le gouvernement britannique prévoit par ailleurs 100 millions de livres sur deux ans dès le printemps 2027 pour réduire le coût de la recharge publique locale, une mesure estimée à 150 livres d'économie annuelle par conducteur.",
+      "relevance": "Cet indice chiffré offre un modèle de suivi longitudinal de la confiance des automobilistes envers l'électrique, potentiellement transposable au marché luxembourgeois. Faut-il envisager un indicateur similaire pour objectiver le discours de l'ACL sur la transition électrique auprès de ses 191 000 membres ?",
+      "badge": "NOTABLE",
+      "url": "https://www.theaa.com/about-us/newsroom/ev-transition-moves-up-a-gear-as-driver-confidence-grows"
     },
     {
       "id": "2026-11-23-race-1",
@@ -4044,6 +4136,16 @@
       "url": "https://lespresso.it/c/mobilita/2026/11/2/settimana-della-sicurezza-del-bambino-auto-guida/65652"
     },
     {
+      "id": "2026-12-14-anwb-2",
+      "date": "2026-11-01",
+      "club": "ANWB",
+      "category": "Mobilité",
+      "content": "Du 1er novembre 2026 au 28 février 2027, ANWB offre un abonnement Laadpas gratuit aux clients qui évitent de recharger leur véhicule électrique à domicile entre 16h et 21h en semaine, dans le cadre de l'initiative sectorielle Netbewust Laden portée par les gestionnaires de réseau néerlandais.",
+      "relevance": "Ce mécanisme incitatif réduit la pression sur le réseau électrique aux heures de pointe en échangeant un avantage tarifaire contre un changement de comportement de recharge. L'ACL pourrait-elle tester une offre comparable avec un fournisseur luxembourgeois pour ses membres équipés de bornes domestiques ?",
+      "badge": "SURVEILLER",
+      "url": "https://www.anwb.nl/auto/elektrisch-rijden/laadpas-abonnement/actie-gratis-abonnement"
+    },
+    {
       "id": "2026-11-23-roole-1",
       "date": "2026-11-01",
       "club": "Roole",
@@ -4082,6 +4184,16 @@
       "relevance": "Cette inégalité de TVA entre recharge à domicile et recharge publique est un argument transposable au débat fiscal luxembourgeois sur l'électromobilité ; l'ACL pourrait formuler une position similaire dans la perspective du prochain budget national.",
       "badge": "NOTABLE",
       "url": "https://www.theaa.com/about-us/newsroom/AA-Budget-response-2026"
+    },
+    {
+      "id": "2026-12-14-anwb-1",
+      "date": "2026-10-26",
+      "club": "ANWB",
+      "category": "Mobilité",
+      "content": "ANWB a finalisé le rachat de NextEnergy, approuvé par le régulateur néerlandais ACM le 26 octobre 2026, ce qui fait d'ANWB Energie le leader des contrats d'électricité dynamiques pour les particuliers aux Pays-Bas.",
+      "relevance": "Cette diversification vers la fourniture d'énergie et la recharge intelligente illustre une stratégie de club automobile élargie aux services énergétiques domestiques. L'ACL devrait-elle explorer un partenariat avec un fournisseur d'énergie luxembourgeois pour ses membres roulant en électrique ?",
+      "badge": "NOTABLE",
+      "url": "https://www.anwb.nl/energie/nieuws/2026/november/anwb-energie-neemt-nextenergy-over"
     },
     {
       "id": "2026-10-26-rac-3",
@@ -6283,6 +6395,16 @@
       "date": "2026-10-01"
     },
     {
+      "id": "2026-12-14-aa-2",
+      "date": "2026-09-30",
+      "club": "AA",
+      "category": "EU",
+      "content": "Le 30 septembre 2026, l'AA a annoncé l'arrivée en novembre de Laura Harvey, ex-directrice de la communication et des affaires publiques d'Autotrader, au poste de Corporate Affairs Director, tandis que le président Edmund King passe à temps partiel après plusieurs années à la tête de la communication du club.",
+      "relevance": "Cette transition de gouvernance illustre comment un grand club européen renouvelle son équipe de communication tout en conservant une figure historique en rôle d'ambassadeur. L'ACL pourrait-elle s'inspirer de ce modèle de transition progressive pour ses propres postes clés de représentation publique ?",
+      "badge": "INFO",
+      "url": "https://www.theaa.com/about-us/newsroom/Laura-Harvey-to-join-The-AA"
+    },
+    {
       "id": "2026-09-30-saaskia-web-yccmYC",
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
@@ -6796,6 +6918,16 @@
       "url": "https://saaskia.keepcontact.lu/data/files/1790310789.1181.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1790310789.1181.pdf",
       "date": "2026-09-25"
+    },
+    {
+      "id": "2026-12-14-adac-1",
+      "date": "2026-09-24",
+      "club": "ADAC",
+      "category": "EU",
+      "content": "ADAC Fahrzeugwelt, la place de marché automobile du club, a noué un partenariat avec le concessionnaire Emil Frey Schwabengarage permettant pour la première fois aux membres d'acheter une voiture neuve au comptant, et non plus seulement en leasing ou en financement, avec des remises pouvant atteindre 31% sur une sélection de modèles.",
+      "relevance": "L'ACL propose-t-il déjà un canal d'achat direct de véhicules neufs à prix négocié pour ses membres, ou seulement des partenariats de leasing et de financement ? Une analyse de faisabilité d'un accord similaire avec un réseau de concessionnaires luxembourgeois pourrait être lancée.",
+      "badge": "NOTABLE",
+      "url": "https://presse.adac.de/meldungen/adac-se/das-unternehmen/adac-fahrzeugwelt-kooperiert-mit-emil-frey-schwabengarage.html"
     },
     {
       "id": "2026-09-24-saaskia-web-ibYV3x",
@@ -13319,16 +13451,6 @@
       "relevance": "Cette stratégie de fidélisation par partenariat tiers à coût marginal, plutôt que par baisse tarifaire directe, pourrait inspirer l'ACL. Des partenariats comparables avec des opérateurs routiers ou de stationnement luxembourgeois enrichiraient l'offre membres.",
       "badge": "INFO",
       "url": "https://www.roole.fr/qui-sommes-nous/coulisses/actus-membre/avantage-ulys"
-    },
-    {
-      "id": "2026-06-15-waymo-1",
-      "club": "Waymo",
-      "category": "Mobilité",
-      "badge": "SURVEILLER",
-      "content": "Lancement de l'abonnement Premier à 29,99 $/mois (invitation uniquement, SF/LA/Phoenix) : accès prioritaire, 10% Waymo Cash, early access nouvelles villes, 5 annulations gratuites/mois. 500 000 courses payantes/semaine dans 10 villes.",
-      "relevance": "Premier modèle d'abonnement mensuel dans l'industrie robotaxi — concept de fidélisation qui rapproche les plateformes autonomes du modèle de membership des clubs automobiles.",
-      "url": "https://www.techtimes.com/articles/318347/20260613/waymo-launches-2999-premier-robotaxi-subscription-monthly-driverless-membership-worth-it.htm",
-      "date": "2026-06-13"
     }
   ],
   "trends": [
