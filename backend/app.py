@@ -1969,6 +1969,27 @@ def fb_ads():
     return jsonify(data)
 
 
+def _fb_count_posts(page_id, token, start, end):
+    """Nombre de publications de la page sur la période (API Graph), ou None en cas d'échec."""
+    url, params, n = f'{FB_GRAPH}/{page_id}/posts', {
+        'fields': 'id', 'since': start, 'until': end, 'limit': 100, 'access_token': token,
+    }, 0
+    for _ in range(20):  # 2 000 publications au plus
+        try:
+            r = _get(url, params=params)
+        except Exception:
+            return None
+        if not r.ok:
+            return None
+        body = r.json()
+        n += len(body.get('data', []))
+        url = (body.get('paging') or {}).get('next')
+        if not url:
+            return n
+        params = None  # l'URL « next » contient déjà tous les paramètres
+    return n
+
+
 @app.route('/fb/page')
 def fb_page():
     start, end = _date_range()
@@ -1984,13 +2005,18 @@ def fb_page():
     sm_errors    = []
     graph_errors = []
 
-    # Supermetrics posts_count — cache séparé 24 h pour rester sous la limite de 100 requêtes/jour
+    # Nombre de publications par page : compté par l'API Graph (gratuit). Supermetrics (quota de lignes
+    # partagé, une ligne par publication) ne sert plus qu'en secours, sans jeton Meta ou si Graph échoue.
     _SKIP = {'', 'Post ID', 'post_ID'}
     sm_key = f'fb-sm-posts:{start}:{end}'
     sm_posts_by_page = _cache_get(sm_key)
     if sm_posts_by_page is None:
         sm_posts_by_page = {}
         for pname, pid in FB_PAGES.items():
+            n_graph = _fb_count_posts(pid, token, start, end) if token else None
+            if n_graph is not None:
+                sm_posts_by_page[pid] = n_graph
+                continue
             rows_sm, schema_sm, err_sm = _supermetrics_query(
                 'FB', pid,
                 ['post_ID', 'post_reactions_total'],
@@ -2790,8 +2816,71 @@ SUPERMETRICS_LI_ACCOUNT = '10097790'  # ACL - Automobile Club du Luxembourg
 SUPERMETRICS_FA_ACCOUNT = 'act_1192620784140333'  # ACL — compte publicitaire Meta Ads
 
 
+# ── Quota Supermetrics : 50 000 lignes API par mois, partagées avec le portail partenaires ──
+# Chaque ligne renvoyée est décomptée. Toutes les requêtes passent donc par :
+#  - un cache mémoire + disque (SM_CACHE_DIR), qui survit aux déploiements si ce dossier est un volume ;
+#  - une seule requête à la fois pour une même question (les appels simultanés attendent le résultat) ;
+#  - un arrêt de 3 h dès que Supermetrics signale le quota dépassé (inutile d'insister).
+# SM_CACHE_DIR : à pointer sur un volume Railway pour garder le cache entre les déploiements
+_SM_CACHE_DIR      = os.environ.get('SM_CACHE_DIR') or os.path.join(DATA_DIR, 'sm-cache')
+_SM_TTL_RECENT     = 6 * 3600         # période qui touche les 3 derniers jours : chiffres encore mouvants
+_SM_TTL_PAST       = 7 * 24 * 3600    # période terminée : chiffres stables
+_SM_QUOTA_PAUSE    = 3 * 3600
+_SM_MEM            = {}               # clé -> {'ts', 'ttl', 'rows', 'schema'}
+_SM_LOCKS          = {}
+_SM_LOCKS_LOCK     = threading.Lock()
+_SM_STATE          = {'paused_until': 0.0, 'pause_reason': ''}
+_SM_STATS          = {'hits': 0, 'misses': 0, 'rows': 0, 'errors': 0}
+
+
+def _sm_ttl(end_date):
+    try:
+        end = datetime.date.fromisoformat(str(end_date)[:10])
+    except ValueError:
+        return _SM_TTL_RECENT
+    return _SM_TTL_PAST if end < datetime.date.today() - datetime.timedelta(days=3) else _SM_TTL_RECENT
+
+
+def _sm_cache_read(key):
+    e = _SM_MEM.get(key)
+    if e is None:
+        try:
+            with open(os.path.join(_SM_CACHE_DIR, key + '.json')) as f:
+                e = json.load(f)
+            _SM_MEM[key] = e
+        except (OSError, ValueError):
+            return None
+    if time.time() - e.get('ts', 0) < e.get('ttl', 0):
+        return e
+    return None
+
+
+def _sm_cache_write(key, rows, schema, ttl):
+    e = {'ts': time.time(), 'ttl': ttl, 'rows': rows, 'schema': schema}
+    _SM_MEM[key] = e
+    try:
+        os.makedirs(_SM_CACHE_DIR, exist_ok=True)
+        tmp = os.path.join(_SM_CACHE_DIR, key + '.tmp')
+        with open(tmp, 'w') as f:
+            json.dump(e, f)
+        os.replace(tmp, os.path.join(_SM_CACHE_DIR, key + '.json'))
+        # Ménage : fichiers expirés depuis plus d'un jour
+        limit = time.time() - _SM_TTL_PAST - 86400
+        for name in os.listdir(_SM_CACHE_DIR):
+            p = os.path.join(_SM_CACHE_DIR, name)
+            if os.path.getmtime(p) < limit:
+                os.remove(p)
+    except OSError:
+        pass
+
+
+def _sm_is_quota_error(msg):
+    m = (msg or '').lower()
+    return 'quota' in m or 'http 429' in m
+
+
 def _supermetrics_query(ds_id, ds_accounts, fields, start_date, end_date, max_rows=500, report_type=None, settings=None):
-    """GET a Supermetrics query (sync_timeout=60 s).
+    """Requête Supermetrics avec cache (voir plus haut).
 
     Returns (rows, schema, error_msg).  rows is a list of lists; schema a list of field IDs.
     On failure rows and schema are None and error_msg is set.
@@ -2801,7 +2890,6 @@ def _supermetrics_query(ds_id, ds_accounts, fields, start_date, end_date, max_ro
 
     accounts = [ds_accounts] if isinstance(ds_accounts, str) else list(ds_accounts)
     query = {
-        'api_key':         SUPERMETRICS_API_KEY,
         'ds_id':           ds_id,
         'ds_accounts':     accounts,
         'fields':          fields,
@@ -2816,8 +2904,48 @@ def _supermetrics_query(ds_id, ds_accounts, fields, start_date, end_date, max_ro
     if settings:
         query.update(settings)
 
+    key = hashlib.sha256(json.dumps(query, sort_keys=True).encode()).hexdigest()[:32]
+    hit = _sm_cache_read(key)
+    if hit:
+        _SM_STATS['hits'] += 1
+        return hit['rows'], hit['schema'], None
+
+    with _SM_LOCKS_LOCK:
+        lock = _SM_LOCKS.setdefault(key, threading.Lock())
+    with lock:
+        # Un autre appel identique a peut-être rempli le cache pendant l'attente
+        hit = _sm_cache_read(key)
+        if hit:
+            _SM_STATS['hits'] += 1
+            return hit['rows'], hit['schema'], None
+        if time.time() < _SM_STATE['paused_until']:
+            return None, None, f"Supermetrics en pause (quota) : {_SM_STATE['pause_reason']}"
+        _SM_STATS['misses'] += 1
+        rows, schema, err = _supermetrics_fetch(query, fields)
+        if err:
+            _SM_STATS['errors'] += 1
+            if _sm_is_quota_error(err):
+                _SM_STATE.update(paused_until=time.time() + _SM_QUOTA_PAUSE, pause_reason=err[:200])
+            return None, None, err
+        _SM_STATS['rows'] += len(rows or [])
+        _sm_cache_write(key, rows, schema, _sm_ttl(end_date))
+        return rows, schema, None
+
+
+@app.route('/supermetrics/usage')
+@require_internal_token
+def supermetrics_usage():
+    """Depuis le dernier démarrage : requêtes servies par le cache, envoyées, lignes reçues, pause quota."""
+    paused = _SM_STATE['paused_until'] > time.time()
+    return jsonify({**_SM_STATS, 'cacheDir': _SM_CACHE_DIR, 'paused': paused,
+                    'pauseReason': _SM_STATE['pause_reason'] if paused else None})
+
+
+def _supermetrics_fetch(query, fields):
+    # Clé en en-tête (et non dans l'URL, qui finit dans les journaux)
     try:
-        r = _get(SUPERMETRICS_QUERY_URL, params={'json': json.dumps(query)}, timeout=90)
+        r = _get(SUPERMETRICS_QUERY_URL, params={'json': json.dumps(query)},
+                 headers={'Authorization': f'Bearer {SUPERMETRICS_API_KEY}'}, timeout=90)
     except Exception as exc:
         return None, None, f'Supermetrics request error: {exc}'
 
@@ -4571,6 +4699,40 @@ def _club_ga4(start, end, partner=None):
     }
 
 
+# Champs Meta Ads (identifiants officiels Supermetrics FA) -> nom utilisé dans le code
+_CLUB_META_DAY = [('Date', 'date'), ('adcampaign_name', 'campaign_name'), ('adset_name', 'adset_name'),
+                  ('action_link_click', 'link_click')]
+_CLUB_META_TOT = [('adcampaign_name', 'campaign_name'), ('adset_name', 'adset_name'),
+                  ('action_link_click', 'link_click'), ('impressions', 'impressions'), ('reach', 'reach')]
+_CLUB_META_AD  = [('ad_id', 'ad_id'), ('ad_name', 'ad_name'), ('adset_name', 'adset_name'),
+                  ('adcampaign_name', 'campaign_name'), ('action_link_click', 'link_click'),
+                  ('impressions', 'impressions'), ('reach', 'reach'), ('link_CTR', 'ctr_link')]
+# Même règle que keep() ci-dessous ; « =@ » = contient, sans tenir compte des majuscules
+_CLUB_META_FILTER = 'adcampaign_name =@ offre OR adcampaign_name =@ avantage'
+
+
+def _sm_named(rows, columns):
+    """Lignes Supermetrics -> dicts nommés par position (les colonnes suivent l'ordre demandé).
+    La première ligne (titres des colonnes) et les lignes de longueur inattendue sont écartées."""
+    names = [n for _, n in columns]
+    out = []
+    for i, row in enumerate(rows or []):
+        if not isinstance(row, list) or len(row) != len(names):
+            continue
+        if i == 0 and all(isinstance(v, str) for v in row) and not any(_is_num(v) for v in row):
+            continue
+        out.append(dict(zip(names, row)))
+    return out
+
+
+def _is_num(v):
+    try:
+        float(v)
+        return True
+    except (TypeError, ValueError):
+        return False
+
+
 def _club_meta(start, end, gran, partner=None):
     """Meta Ads SOME×CLUB via Supermetrics FBA. Filtre adset partenaire optionnel.
     Images en best-effort via Graph API si FB_TOKEN est disponible."""
@@ -4595,13 +4757,18 @@ def _club_meta(start, end, gran, partner=None):
     sm_errors = []
     has_data = False  # au moins une row a matché le filtre partenaire
 
+    # Les 3 requêtes sont identiques pour la vue globale et pour chaque partenaire (le partenaire est filtré
+    # ici, en Python) : grâce au cache de _supermetrics_query, une période n'est lue qu'une fois.
+    # Filtre côté Supermetrics : seules les campagnes « offre » / « avantage » sont renvoyées (et décomptées).
+    sm_settings = {'filter': _CLUB_META_FILTER}
+
     # 1) Série journalière des clics
-    fields_day = ['date', 'campaign_name', 'adset_name', 'link_click']
-    rows_d, sc_d, err_d = _supermetrics_query('FA', sm_account, fields_day, start, end, max_rows=5000)
+    rows_d, sc_d, err_d = _supermetrics_query('FA', sm_account, [f for f, _ in _CLUB_META_DAY], start, end,
+                                              max_rows=5000, settings=sm_settings)
     if err_d:
         sm_errors.append(f'daily: {err_d}')
     else:
-        for row in _sm_rows_to_dicts(rows_d, sc_d or fields_day):
+        for row in _sm_named(rows_d, _CLUB_META_DAY):
             if not keep(row.get('campaign_name', '')):
                 continue
             if partner and not _match(partner['meta'], row.get('adset_name', '')):
@@ -4614,12 +4781,12 @@ def _club_meta(start, end, gran, partner=None):
             clicks_counts[b] = clicks_counts.get(b, 0) + lc_val(row)
 
     # 2) Totaux période (niveau adset, agrégé sur la plage)
-    fields_tot = ['campaign_name', 'adset_name', 'link_click', 'impressions', 'reach']
-    rows_t, sc_t, err_t = _supermetrics_query('FA', sm_account, fields_tot, start, end, max_rows=2000)
+    rows_t, sc_t, err_t = _supermetrics_query('FA', sm_account, [f for f, _ in _CLUB_META_TOT], start, end,
+                                              max_rows=2000, settings=sm_settings)
     if err_t:
         sm_errors.append(f'totals: {err_t}')
     else:
-        for row in _sm_rows_to_dicts(rows_t, sc_t or fields_tot):
+        for row in _sm_named(rows_t, _CLUB_META_TOT):
             if not keep(row.get('campaign_name', '')):
                 continue
             aset = row.get('adset_name', '')
@@ -4647,10 +4814,12 @@ def _club_meta(start, end, gran, partner=None):
         ctr = round(link_clicks / impressions * 100, 2) if impressions else 0
 
     # 3) Niveau ad — grille de publicités
-    fields_ad = ['ad_id', 'ad_name', 'adset_name', 'campaign_name', 'link_click', 'impressions', 'reach', 'ctr_link']
-    rows_a, sc_a, err_a = _supermetrics_query('FA', sm_account, fields_ad, start, end, max_rows=500)
-    if not err_a:
-        for row in _sm_rows_to_dicts(rows_a, sc_a or fields_ad):
+    rows_a, sc_a, err_a = _supermetrics_query('FA', sm_account, [f for f, _ in _CLUB_META_AD], start, end,
+                                              max_rows=500, settings=sm_settings)
+    if err_a:
+        sm_errors.append(f'ads: {err_a}')
+    else:
+        for row in _sm_named(rows_a, _CLUB_META_AD):
             if not keep(row.get('campaign_name', '')):
                 continue
             if partner and not (_match(partner['meta'], row.get('adset_name', '')) or _match(partner['meta'], row.get('campaign_name', ''))):
