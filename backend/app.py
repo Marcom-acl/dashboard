@@ -5112,6 +5112,39 @@ def club_partners_moved():
                     'portal': PARTNER_PORTAL_URL}), 410
 
 
+def _resolve_partner_from_leads(value):
+    for key in _CLUB_PARTNERS_RAW:
+        if _match(_partner_cfg(key)['leads'], value):
+            return key
+    return None
+
+
+def _club_payload(start, end, gran, partner=None):
+    """Assemble les 4 briques en parallèle, chaque échec isolé."""
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=4)
+    f_leads = ex.submit(_club_leads, start, end, gran, partner)
+    f_nl    = ex.submit(_club_newsletter, start, end, partner)
+    f_ga4   = ex.submit(_club_ga4, start, end, partner)
+    f_meta  = ex.submit(_club_meta, start, end, gran, partner)
+
+    def safe(f):
+        try:
+            return f.result(timeout=25)
+        except concurrent.futures.TimeoutError:
+            return {'error': 'timeout', 'total': 0, 'series': []}
+        except BaseException as e:
+            return {'error': str(e)[:200]}
+
+    result = {
+        'leads':      safe(f_leads),
+        'ga4':        safe(f_ga4),
+        'newsletter': safe(f_nl),
+        'meta':       safe(f_meta),
+    }
+    ex.shutdown(wait=False)  # ne pas bloquer sur les threads encore en cours
+    return result
+
+
 # Seuls ces totaux sortent de la vue globale (le serveur n'exige pas de connexion) : aucune
 # donnée par partenaire, même si un calcul en produit (byPartner, envois, publicités…).
 _CLUB_GLOBAL_KEYS = {
