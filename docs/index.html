@@ -1876,7 +1876,7 @@ async function loadAll() {
       api('/buffer'),
       api('/ga4/geographic'), api('/ga4/sections'), api('/gsc/compare'),
       api('/ga4/funnel'), api('/seo-positions'),
-      apiSlow('/club-partners/global'), apiSlow('/club-partners/list'),
+      apiSlow('/club-partners/global'), Promise.resolve(null),  // liste des partenaires retirée (17/12/2026)
       api('/wrike'), api('/car-registrations')
     ]);
 
@@ -6361,23 +6361,20 @@ async function fetchGreeting({dGA4, dGSC, dFB, dBrevo}) {
 let _ptnKey  = null;   // clé partenaire sélectionnée (null = global)
 let _ptnGran = 'day';  // granularité courante
 let _ptnGlobalData = null;
-let _ptnListData   = null;
 
 function renderPartners(gdata, listData) {
   const el = document.getElementById('panel-partners');
   if (!el) return;
-  const prevKey  = _ptnKey;  // conserver le partenaire sélectionné au changement de période
+  // Vue globale uniquement : le détail par partenaire est dans le portail partenaires (17/12/2026)
   _ptnGlobalData = gdata;
-  _ptnListData   = listData;
-  _ptnKey        = prevKey;
+  _ptnKey        = null;
   // Ne pas réinitialiser _ptnGran — on conserve la granularité choisie par l'utilisateur
 
-  const partners = listData?.partners || [];
   const granLabels = {day: 'Jour', week: 'Semaine', month: 'Mois'};
 
   el.innerHTML = `
     <div class="sec-title">
-      <h2>Avantages Club — Performances partenaires</h2>
+      <h2>Avantages Club — Vue d'ensemble</h2>
       <div class="line"></div>
       <span class="src-pill" style="--src:var(--c-brevo);--src-bg:var(--c-brevo-bg)">Brevo</span>
       <span class="src-pill" style="--src:var(--c-ga4);--src-bg:var(--c-ga4-bg)">GA4</span>
@@ -6385,26 +6382,20 @@ function renderPartners(gdata, listData) {
     </div>
 
     <div class="ptn-toolbar">
-      <select id="ptnSelect" class="ptn-select" onchange="_ptnOnSelectChange(this.value)">
-        <option value="">Vue globale (tous partenaires)</option>
-        ${partners.map(p => `<option value="${p.key}">${p.label}</option>`).join('')}
-      </select>
+      <div style="font-size:12px;color:var(--muted);align-self:center">Détail par partenaire :
+        <a href="https://partenaire.acl.lu" target="_blank" rel="noopener" style="color:var(--n);font-weight:600">portail partenaires →</a></div>
       <div class="ptn-gran-group" title="Granularité du graphique — la période est définie par le filtre global en haut">
         <span class="ptn-gran-label">Courbe&nbsp;:</span>
         <div class="ptn-gran-btns">
           ${['day','week','month'].map(g => `<button class="ptn-gran-btn${_ptnGran===g?' active':''}" onclick="_ptnSetGran('${g}',this)" title="${{day:'1 barre = 1 jour calendaire',week:'1 barre = 1 semaine (lun → dim)',month:'1 barre = 1 mois calendaire'}[g]}">${granLabels[g]}</button>`).join('')}
         </div>
       </div>
-      <button class="ptn-copy-btn" id="ptnCopyBtn" style="display:none" onclick="_ptnCopyLink()">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-        Copier lien partenaire
-      </button>
     </div>
 
     <div id="ptn-ai-block" style="margin-bottom:12px">
       <button id="ptnAiBtn" onclick="fetchPartnersInsight()" style="display:flex;align-items:center;gap:7px;background:none;border:1px solid var(--border);border-radius:8px;padding:7px 14px;font-family:inherit;font-size:12px;font-weight:700;color:var(--muted);cursor:pointer;transition:background .15s,color .15s">
         <span style="font-size:14px;color:var(--y)">✦</span>
-        Générer l'analyse IA des partenaires
+        Générer l'analyse IA du Club
       </button>
       <div id="ptn-ai-result"></div>
     </div>
@@ -6412,79 +6403,20 @@ function renderPartners(gdata, listData) {
     <div id="ptnContent"></div>
   `;
 
-  if (prevKey) {
-    // Restaurer le partenaire sélectionné après rebuild HTML du dropdown
-    const sel = document.getElementById('ptnSelect');
-    if (sel) sel.value = prevKey;
-    const copyBtn = document.getElementById('ptnCopyBtn');
-    if (copyBtn) copyBtn.style.display = '';
-    _ptnFetchPartner(prevKey);
-  } else {
-    _ptnRenderView(gdata, true);
-  }
-}
-
-function _ptnOnSelectChange(key) {
-  _ptnKey = key || null;
-  const copyBtn = document.getElementById('ptnCopyBtn');
-  if (copyBtn) copyBtn.style.display = key ? '' : 'none';
-  if (!key) {
-    _ptnRenderView(_ptnGlobalData, true);
-  } else {
-    _ptnFetchPartner(key);
-  }
-}
-
-const _ptnCache = new Map();
-
-async function _ptnFetchPartner(key) {
-  const el = document.getElementById('ptnContent');
-  if (!el) return;
-  const cacheKey = `${key}:${globalStart}:${globalEnd}:${_ptnGran}`;
-  const hit = _ptnCache.get(cacheKey);
-  if (hit && Date.now() - hit.ts < _SLOW_TTL) {
-    _ptnRenderView(hit.data, false);
-    return;
-  }
-  el.innerHTML = `<div style="padding:32px;text-align:center;color:var(--muted);font-size:12px">Chargement…</div>`;
-  try {
-    const qs = new URLSearchParams({p: key, granularity: _ptnGran});
-    if (globalStart) qs.set('start', globalStart);
-    if (globalEnd)   qs.set('end',   globalEnd);
-    const r = await fetch(`${API_BASE}/club-partners/partner?${qs}`, {signal: AbortSignal.timeout(45000)});
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    const data = await r.json();
-    _ptnCache.set(cacheKey, {data, ts: Date.now()});
-    _ptnRenderView(data, false);
-  } catch(e) {
-    if (el) el.innerHTML = `<div class="no-key">Erreur lors du chargement : ${e.message}</div>`;
-  }
+  _ptnRenderView(gdata, true);
 }
 
 function _ptnSetGran(gran, btn) {
   _ptnGran = gran;
   document.querySelectorAll('.ptn-gran-btn').forEach(b => b.classList.remove('active'));
   if (btn) btn.classList.add('active');
-  if (!_ptnKey) {
-    const qs = new URLSearchParams({granularity: gran});
-    if (globalStart) qs.set('start', globalStart);
-    if (globalEnd)   qs.set('end',   globalEnd);
-    fetch(`${API_BASE}/club-partners/global?${qs}`, {signal: AbortSignal.timeout(45000)})
-      .then(r => r.json())
-      .then(data => { _ptnGlobalData = data; _ptnRenderView(data, true); })
-      .catch(() => {});
-  } else {
-    _ptnFetchPartner(_ptnKey);
-  }
-}
-
-function _ptnCopyLink() {
-  if (!_ptnKey || !_ptnListData) return;
-  const partner = (_ptnListData.partners || []).find(p => p.key === _ptnKey);
-  if (!partner?.shareUrl) return;
-  navigator.clipboard.writeText(partner.shareUrl)
-    .then(() => showToast(`Lien copié pour ${partner.label}`, 'success'))
-    .catch(() => showToast('Impossible de copier dans le presse-papiers', 'error'));
+  const qs = new URLSearchParams({granularity: gran});
+  if (globalStart) qs.set('start', globalStart);
+  if (globalEnd)   qs.set('end',   globalEnd);
+  fetch(`${API_BASE}/club-partners/global?${qs}`, {signal: AbortSignal.timeout(45000)})
+    .then(r => r.json())
+    .then(data => { _ptnGlobalData = data; _ptnRenderView(data, true); })
+    .catch(() => {});
 }
 
 function _ptnRenderView(data, isGlobal) {
@@ -6599,59 +6531,10 @@ function _ptnRenderView(data, isGlobal) {
       </div>
     </div>` : '';
 
-  // Meta par partenaire (vue globale)
-  const metaByPartnerHtml = isGlobal && metaOk && (meta.byPartner||[]).length ? `
-    <div class="card" style="margin-bottom:16px">
-      <div class="card-head">
-        <div class="card-title">Meta Ads — Clics par partenaire</div>
-        <span class="src-pill" style="--src:var(--c-fb);--src-bg:var(--c-fb-bg)">SOME × CLUB</span>
-      </div>
-      <div class="card-body">${barListHtml(meta.byPartner,'var(--c-fb)',null,'label','linkClicks',fmtN)}</div>
-    </div>` : '';
-
-  // Tableau leads par partenaire (vue globale)
-  const leadsByPartnerHtml = isGlobal && (leads.byPartner||[]).length ? `
-    <div class="card" style="margin-bottom:16px">
-      <div class="card-head">
-        <div class="card-title">Leads par partenaire — période</div>
-        <span class="src-pill" style="--src:var(--y);--src-bg:var(--y-soft)">Brevo</span>
-      </div>
-      <div class="card-body flush"><div class="tbl-scroll"><table class="tbl">
-        <thead><tr>
-          <th>Partenaire</th>
-          <th class="r" title="Emails uniques ayant reçu un email Club pour cette offre sur la période">Leads (période)</th>
-        </tr></thead>
-        <tbody>${(leads.byPartner||[]).map(p=>`<tr style="cursor:pointer" onclick="_ptnOnSelectChange('${p.key}');document.getElementById('ptnSelect').value='${p.key}'">
-          <td style="font-weight:600">${p.label}</td>
-          <td class="r" style="font-weight:700;color:var(--y-dark,#b59a00)">${fmtN(p.leads)}</td>
-        </tr>`).join('')}</tbody>
-      </table></div></div>
-    </div>` : '';
-
   // Alerte Meta non connecté
   const metaErrHtml = meta.error ? `
     <div class="ptn-meta-err">Meta Ads — ${meta.error}
       <a href="${API_BASE}/fb/auth" target="_blank" style="margin-left:8px;color:var(--n);font-weight:600">→ Connecter Meta</a>
-    </div>` : '';
-
-  // Grille d'ads Meta avec images
-  const adsHtml = metaOk && (meta.ads||[]).length ? `
-    <div class="card">
-      <div class="card-head">
-        <div class="card-title">Publicités Meta</div>
-        <span class="src-pill" style="--src:var(--c-fb);--src-bg:var(--c-fb-bg)">${fmtN((meta.ads||[]).length)} ad${(meta.ads||[]).length>1?'s':''}</span>
-      </div>
-      <div class="card-body">
-        <div class="ptn-ads-grid">
-          ${(meta.ads||[]).slice(0,18).map(ad=>`<div class="ptn-ad-card">
-            ${ad.image ? `<img src="${ad.image}" alt="" loading="lazy" onerror="this.remove()">` : ''}
-            <div class="ptn-ad-meta">
-              <div style="font-weight:600;font-size:11px;line-height:1.3;margin-bottom:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">${ad.name||''}</div>
-              <div style="color:var(--muted);font-size:10px">${fmtN(ad.linkClicks||0)} clics &middot; ${fmtPct(ad.ctr||0)} CTR</div>
-            </div>
-          </div>`).join('')}
-        </div>
-      </div>
     </div>` : '';
 
   // Graphique de la période — barre leads + ligne meta clics (change avec la granularité)
@@ -6671,7 +6554,7 @@ function _ptnRenderView(data, isGlobal) {
       </div>
     </div>` : '';
 
-  el.innerHTML = partnerTitleHtml + kpiHtml + globalKpiHtml + periodChartHtml + monthlyHtml + donutsHtml + nlSendsHtml + metaByPartnerHtml + leadsByPartnerHtml + metaErrHtml + adsHtml;
+  el.innerHTML = partnerTitleHtml + kpiHtml + globalKpiHtml + periodChartHtml + monthlyHtml + donutsHtml + nlSendsHtml + metaErrHtml;
 
   requestAnimationFrame(() => {
     if (hasLeadsSeries || hasMetaSeries) _ptnDrawPeriod(leads.series||[], hasMetaSeries ? (meta.clicksSeries||[]) : []);
@@ -8601,7 +8484,7 @@ const TAB_ENDPOINTS = {
   seopos:       ['seo-positions'],
   buffer:       ['buffer'],
   wrike:        ['wrike'],
-  partners:     ['club-partners/global','club-partners/list'],
+  partners:     ['club-partners/global'],
   intelligence: ['ga4','gsc','fb','brevo','supermetrics/linkedin','youtube'],
   'veille-ia':  [],
   'car-market': ['car-registrations'],
@@ -8616,10 +8499,10 @@ const EP_TO_KEY = {
   'youtube':'dYT','supermetrics/linkedin':'dLI','veille':'dVeille',
   'buffer':'dBuffer','ga4/geographic':'dGA4Geo','ga4/sections':'dSections',
   'gsc/compare':'dGSCCompare','ga4/funnel':'dFunnel','seo-positions':'dSEO',
-  'club-partners/global':'dPartners','club-partners/list':'dPartnerList',
+  'club-partners/global':'dPartners',
   'pagespeed':'dPageSpeed','wrike':'dWrike','car-registrations':'dCarReg',
 };
-const EP_SLOW = new Set(['club-partners/global','club-partners/list']);
+const EP_SLOW = new Set(['club-partners/global']);
 
 const STATUS_MAP = {
   dGA4:'bs-ga4',dGSC:'bs-gsc',dFB:'bs-fbads',dBrevo:'bs-brevo',dClub:'bs-club',
@@ -8809,13 +8692,19 @@ const EXPORTERS = {
   },
 
   partners: (d) => {
-    const sheets = [];
-    const list = d.dPartnerList?.partners || [];
-    if (list.length) sheets.push({name: 'Partenaires', headers: ['Clé', 'Nom', 'Lien de partage'], rows: list.map(p => [p.key, p.label, p.shareUrl])});
-    const byPartner = d.dPartners?.leads?.byPartner || [];
-    if (byPartner.length) sheets.push({name: 'Leads par partenaire', headers: ['Clé', 'Partenaire', 'Leads (période)'], rows: byPartner.map(p => [p.key, p.label, p.leads])});
-    if (!sheets.length) return null;
-    return {filename: `ACL_partenaires_${new Date().toISOString().slice(0, 10)}.xlsx`, sheets};
+    const g = d.dPartners;
+    if (!g || g.error) return null;
+    const L = g.leads || {}, A = g.ga4 || {}, N = g.newsletter || {}, M = g.meta || {};
+    const rows = [
+      ['Leads (période)', L.total ?? ''], ['Membres uniques (période)', L.membersUnique ?? ''],
+      ['Membres uniques (année)', L.membersTotalYear ?? ''], ['Sessions GA4', A.sessions ?? ''],
+      ['Utilisateurs GA4', A.totalUsers ?? ''], ['Sessions engagées GA4', A.engagedSessions ?? ''],
+      ['Emails délivrés', N.delivered ?? ''], ["Taux d'ouverture NL", N.openRate ?? ''],
+      ['Clics NL', N.totalClicks ?? ''], ['Clics Meta', M.linkClicks ?? ''],
+      ['Impressions Meta', M.impressions ?? ''], ['Reach Meta', M.reach ?? ''],
+    ];
+    return {filename: `ACL_club_${new Date().toISOString().slice(0, 10)}.xlsx`,
+            sheets: [{name: 'Club — vue globale', headers: ['Indicateur', 'Valeur'], rows}]};
   },
 
   intelligence: (d) => {
