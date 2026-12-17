@@ -3949,43 +3949,43 @@ _CLUB_GA4_PREFIXES = ['/club/', '/club']
 # toutes les sources (leads, newsletter, ga4 pagePath, meta adset). Surcharger
 # 'leads'/'nl'/'ga4'/'meta' uniquement si le nom diffère selon la source.
 _CLUB_PARTNERS_RAW = {
-    'shell':        {'label': 'Shell',                      'token': 'shell-9728a13e'},
-    'autera':       {'label': 'Autera',                     'token': 'autera-49dca0f6'},
-    'bestwash':     {'label': 'Best Wash',                  'token': 'bestwash-738a59db'},
-    'wolt':         {'label': 'Wolt',                       'token': 'wolt-74de07ac'},
-    'auchan':       {'label': 'Auchan',                     'token': 'auchan-2942e3e8'},
-    'casino2000':   {'label': 'Casino 2000',               'token': 'casino2000-c097962d'},
-    'wort':         {'label': 'Luxemburger Wort',          'token': 'wort-ad6fcd0a', 'leads': 'wort'},
-    'autoglas':     {'label': 'Autoglas',                   'token': 'autoglas-5aad6b2c'},
-    'bestcharge':   {'label': 'Best Charge',               'token': 'bestcharge-167515c4'},
-    'autopolis':    {'label': 'Autopolis',                  'token': 'autopolis-1215b252',   'leads': ['autopolis', 'maserati'], 'nl_url_patterns': ['autopolis', 'maserati-autopolis']},
-    'baloise':      {'label': 'Baloise',                    'token': 'baloise-3162df68'},
-    'hellotaxi':    {'label': 'Hello Taxi',                'token': 'hellotaxi-ab12d267'},
-    'losch':        {'label': 'VW Losch',                  'token': 'losch-a2d628c3'},
-    'arval':        {'label': 'Arval',                      'token': 'arval-c3148b02'},
-    'orange':       {'label': 'Orange',                     'token': 'orange-243a5546'},
-    'kinepolis':    {'label': 'Kinepolis',                  'token': 'kinepolis-80ed8ff1'},
-    'luxtimes':     {'label': 'Luxembourg Times',          'token': 'luxtimes-2519ca47'},
-    'autosphere':   {'label': 'Autosphère',                'token': 'autosphere-f109e77e'},
-    'enersun':      {'label': 'Enersun',                    'token': 'enersun-d6682d2b'},
-    'polestar':     {'label': 'Polestar',                   'token': 'polestar-c390ff1c'},
-    'acl-location': {'label': 'ACL Location',              'token': 'acl-location-35444984', 'leads': 'acllocation', 'nl_url_patterns': ['acl-location', 'sunnycars']},
-    'bgl':          {'label': 'BGL BNP Paribas',           'token': 'bgl-bfe692df'},
-    'breuninger':   {'label': 'Breuninger',                'token': 'breuninger-c6ae1493'},
-    'brinks':       {'label': 'Brinks',                     'token': 'brinks-c60563b8'},
-    'cewe':         {'label': 'Cewe',                       'token': 'cewe-d39f9017'},
-    'coyote':       {'label': 'Coyote',                     'token': 'coyote-0ff31489'},
-    'emotion':      {'label': 'E-Motion',                  'token': 'emotion-20bf92d3'},
-    'euroasie':     {'label': 'Euro-Asie',                 'token': 'euroasie-f57bc953'},
-    'fischer':      {'label': 'Fischer',                    'token': 'fischer-750d5b8d'},
-    'francofolies': {'label': 'Francofolies',              'token': 'francofolies-99d511d5'},
-    'kravmaga':     {'label': 'Krav Maga',                 'token': 'kravmaga-532df50e'},
-    'luxauto':      {'label': 'Luxauto',                    'token': 'luxauto-d1a549c0'},
-    'rockhal':      {'label': 'Rockhal',                    'token': 'rockhal-b3fbbb25'},
-    'rodighiero':   {'label': 'Rodighiero',                'token': 'rodighiero-6c0ac7b8'},
-    'ult':          {'label': 'ULT',                        'token': 'ult-9f27b5f5'},
-    'vandivinit':   {'label': 'Vandivinit',                'token': 'vandivinit-c39c5718'},
-    'xcrossroads':  {'label': 'X Crossroads',              'token': 'xcrossroads-ffc6b416'},
+    'shell':        {'label': 'Shell'},
+    'autera':       {'label': 'Autera'},
+    'bestwash':     {'label': 'Best Wash'},
+    'wolt':         {'label': 'Wolt'},
+    'auchan':       {'label': 'Auchan'},
+    'casino2000':   {'label': 'Casino 2000'},
+    'wort':         {'label': 'Luxemburger Wort',  'leads': 'wort'},
+    'autoglas':     {'label': 'Autoglas'},
+    'bestcharge':   {'label': 'Best Charge'},
+    'autopolis':    {'label': 'Autopolis',    'leads': ['autopolis', 'maserati'], 'nl_url_patterns': ['autopolis', 'maserati-autopolis']},
+    'baloise':      {'label': 'Baloise'},
+    'hellotaxi':    {'label': 'Hello Taxi'},
+    'losch':        {'label': 'VW Losch'},
+    'arval':        {'label': 'Arval'},
+    'orange':       {'label': 'Orange'},
+    'kinepolis':    {'label': 'Kinepolis'},
+    'luxtimes':     {'label': 'Luxembourg Times'},
+    'autosphere':   {'label': 'Autosphère'},
+    'enersun':      {'label': 'Enersun'},
+    'polestar':     {'label': 'Polestar'},
+    'acl-location': {'label': 'ACL Location',  'leads': 'acllocation', 'nl_url_patterns': ['acl-location', 'sunnycars']},
+    'bgl':          {'label': 'BGL BNP Paribas'},
+    'breuninger':   {'label': 'Breuninger'},
+    'brinks':       {'label': 'Brinks'},
+    'cewe':         {'label': 'Cewe'},
+    'coyote':       {'label': 'Coyote'},
+    'emotion':      {'label': 'E-Motion'},
+    'euroasie':     {'label': 'Euro-Asie'},
+    'fischer':      {'label': 'Fischer'},
+    'francofolies': {'label': 'Francofolies'},
+    'kravmaga':     {'label': 'Krav Maga'},
+    'luxauto':      {'label': 'Luxauto'},
+    'rockhal':      {'label': 'Rockhal'},
+    'rodighiero':   {'label': 'Rodighiero'},
+    'ult':          {'label': 'ULT'},
+    'vandivinit':   {'label': 'Vandivinit'},
+    'xcrossroads':  {'label': 'X Crossroads'},
 }
 
 
@@ -4019,7 +4019,6 @@ def _partner_cfg(key):
     return {
         'key':             key,
         'label':           raw['label'],
-        'token':           raw['token'],
         'leads':           raw.get('leads', key),
         'nl':              raw.get('nl', key),
         'ga4':             raw.get('ga4', key),
@@ -4028,18 +4027,10 @@ def _partner_cfg(key):
     }
 
 
-def _partner_from_token(token):
-    """Retourne (key, cfg) pour un token de partage, ou (None, None)."""
-    if not token:
-        return None, None
-    for key, raw in _CLUB_PARTNERS_RAW.items():
-        if raw['token'] == token:
-            return key, _partner_cfg(key)
-    return None, None
-
-
-def _share_url(token):
-    return f'{FRONTEND_URL}/partner.html?t={token}'
+# Les résultats par partenaire sont dans le portail partenaires (décision du 17/12/2026) :
+# le dashboard Marcom ne garde que la vue globale du Club. Anciens liens partenaire.html?t=… :
+# la page renvoie vers le portail.
+PARTNER_PORTAL_URL = 'https://partenaire.acl.lu'
 
 
 # ── Helpers CSV / parsing FR ──────────────────────────────────────────────────
@@ -4704,9 +4695,6 @@ _CLUB_META_DAY = [('Date', 'date'), ('adcampaign_name', 'campaign_name'), ('adse
                   ('action_link_click', 'link_click')]
 _CLUB_META_TOT = [('adcampaign_name', 'campaign_name'), ('adset_name', 'adset_name'),
                   ('action_link_click', 'link_click'), ('impressions', 'impressions'), ('reach', 'reach')]
-_CLUB_META_AD  = [('ad_id', 'ad_id'), ('ad_name', 'ad_name'), ('adset_name', 'adset_name'),
-                  ('adcampaign_name', 'campaign_name'), ('action_link_click', 'link_click'),
-                  ('impressions', 'impressions'), ('reach', 'reach'), ('link_CTR', 'ctr_link')]
 # Même règle que keep() ci-dessous ; « =@ » = contient, sans tenir compte des majuscules
 _CLUB_META_FILTER = 'adcampaign_name =@ offre OR adcampaign_name =@ avantage'
 
@@ -4813,36 +4801,7 @@ def _club_meta(start, end, gran, partner=None):
                     agg['reach'] += rc
         ctr = round(link_clicks / impressions * 100, 2) if impressions else 0
 
-    # 3) Niveau ad — grille de publicités
-    rows_a, sc_a, err_a = _supermetrics_query('FA', sm_account, [f for f, _ in _CLUB_META_AD], start, end,
-                                              max_rows=500, settings=sm_settings)
-    if err_a:
-        sm_errors.append(f'ads: {err_a}')
-    else:
-        for row in _sm_named(rows_a, _CLUB_META_AD):
-            if not keep(row.get('campaign_name', '')):
-                continue
-            if partner and not (_match(partner['meta'], row.get('adset_name', '')) or _match(partner['meta'], row.get('campaign_name', ''))):
-                continue
-            has_data = True
-            ad_id = str(row.get('ad_id', '')).strip()
-            if not ad_id or ad_id in ('', 'ad_id', 'Ad ID'):
-                continue
-            ad_metrics[ad_id] = {
-                'name':        row.get('ad_name', ''),
-                'linkClicks':  lc_val(row),
-                'impressions': int(_n(row.get('impressions', 0))),
-                'reach':       int(_n(row.get('reach', 0))),
-                'ctr':         round(float(_n(row.get('ctr_link') or row.get('ctr', 0))), 2),
-                'image':       '',
-            }
-
-    # Images via Graph API (best effort — sans bloquer si token absent ou expiré)
-    token = _fb_token()
-    if token and ad_metrics and FB_ACCOUNTS:
-        imgs = _fb_ad_images(FB_ACCOUNTS[0], token, list(ad_metrics.keys()))
-        for ad_id, m in ad_metrics.items():
-            m['image'] = imgs.get(ad_id, '')
+    # Pas de requête au niveau annonce : la grille de publicités (détail par partenaire) a été retirée.
 
     ads = sorted(ad_metrics.values(), key=lambda a: a['linkClicks'], reverse=True)
 
@@ -5146,112 +5105,31 @@ def club_partners_debug_campaigns():
 
 
 @app.route('/club-partners/list')
-def club_partners_list():
-    """Liste des partenaires configurés + ceux découverts dans les sheets."""
-    configured = []
-    for key in _CLUB_PARTNERS_RAW:
-        cfg = _partner_cfg(key)
-        configured.append({
-            'key':       key,
-            'label':     cfg['label'],
-            'token':     cfg['token'],
-            'shareUrl':  _share_url(cfg['token']),
-            'configured': True,
-        })
-
-    # Découverte : valeurs distinctes non couvertes par la config
-    discovered = set()
-    try:
-        for row in _fetch_sheet_rows(LEADS_SHEET_ID, LEADS_GIDS['leads']):
-            v = (row.get('Partenaire') or '').strip()
-            if v and not _resolve_partner_from_leads(v):
-                discovered.add(v[:60])
-    except Exception:
-        pass
-
-    return jsonify({
-        'partners':   sorted(configured, key=lambda p: p['label']),
-        'discovered': sorted(discovered)[:50],
-    })
+@app.route('/club-partners/partner')
+def club_partners_moved():
+    """Fermé : les résultats par partenaire sont dans le portail partenaires."""
+    return jsonify({'error': 'Les résultats par partenaire sont désormais dans le portail partenaires.',
+                    'portal': PARTNER_PORTAL_URL}), 410
 
 
-def _resolve_partner_from_leads(value):
-    for key in _CLUB_PARTNERS_RAW:
-        if _match(_partner_cfg(key)['leads'], value):
-            return key
-    return None
+# Seuls ces totaux sortent de la vue globale (le serveur n'exige pas de connexion) : aucune
+# donnée par partenaire, même si un calcul en produit (byPartner, envois, publicités…).
+_CLUB_GLOBAL_KEYS = {
+    'leads':      ('total', 'series', 'monthly', 'target', 'membersUnique', 'leadsPerMember',
+                   'membersTotalYear', 'leadsPerMemberYear', 'error'),
+    'ga4':        ('views', 'totalUsers', 'engagedSessions', 'sessions',
+                   'languages', 'countries', 'channels', 'devices', 'error'),
+    'newsletter': ('delivered', 'openRate', 'totalClicks', 'avgCtr', 'error'),
+    'meta':       ('linkClicks', 'reach', 'impressions', 'ctr', 'clicksSeries', 'error', '_smErrors'),
+}
 
 
-def _club_payload(start, end, gran, partner=None):
-    """Assemble les 4 briques en parallèle, chaque échec isolé."""
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=4)
-    f_leads = ex.submit(_club_leads, start, end, gran, partner)
-    f_nl    = ex.submit(_club_newsletter, start, end, partner)
-    f_ga4   = ex.submit(_club_ga4, start, end, partner)
-    f_meta  = ex.submit(_club_meta, start, end, gran, partner)
-
-    def safe(f):
-        try:
-            return f.result(timeout=25)
-        except concurrent.futures.TimeoutError:
-            return {'error': 'timeout', 'total': 0, 'series': []}
-        except BaseException as e:
-            return {'error': str(e)[:200]}
-
-    result = {
-        'leads':      safe(f_leads),
-        'ga4':        safe(f_ga4),
-        'newsletter': safe(f_nl),
-        'meta':       safe(f_meta),
-    }
-    ex.shutdown(wait=False)  # ne pas bloquer sur les threads encore en cours
-    return result
-
-
-def _compute_partner_leads_from_cache(start, end):
-    """Agrège les leads par partenaire depuis le cache Brevo annuel uniquement.
-    Ne fait aucun appel réseau — retourne [] si le cache est froid."""
-    try:
-        s_date = datetime.date.fromisoformat(start)
-        e_date = datetime.date.fromisoformat(end)
-        year   = e_date.year
-        year_hit = _cache_get(f'brevo_ev_raw:{year}')
-        if year_hit is None:
-            return []  # cache froid — disponible au prochain appel
-        period_events = []
-        for ev in year_hit.get('events', []):
-            try:
-                d = datetime.date.fromisoformat((ev.get('date') or '')[:10])
-                if s_date <= d <= e_date:
-                    period_events.append(ev)
-            except (ValueError, TypeError):
-                pass
-        partner_cfgs = {k: _partner_cfg(k) for k in _CLUB_PARTNERS_RAW}
-        ptn_monthly  = {k: {} for k in _CLUB_PARTNERS_RAW}
-        for ev in period_events:
-            if ev.get('event') in ('loadedByProxy', 'proxy'):
-                continue
-            email = (ev.get('email') or '').lower().strip()
-            if not email or not _brevo_email_ok(email):
-                continue
-            subj    = (ev.get('subject') or '').strip()
-            tag_str = (ev.get('tag') or '').strip()
-            try:
-                d = datetime.date.fromisoformat((ev.get('date') or '')[:10])
-            except (ValueError, TypeError):
-                continue
-            mk = f'{d.year}-{d.month:02d}'
-            for k, cfg in partner_cfgs.items():
-                if _ev_matches_partner(cfg, subj, tag_str):
-                    ptn_monthly[k].setdefault(mk, set()).add(email)
-        return sorted(
-            [{'key': k, 'label': _CLUB_PARTNERS_RAW[k]['label'],
-              'leads': sum(len(s) for s in ptn_monthly[k].values())}
-             for k in _CLUB_PARTNERS_RAW if sum(len(s) for s in ptn_monthly[k].values()) > 0],
-            key=lambda x: x['leads'], reverse=True
-        )
-    except Exception:
-        return []
+def _club_global_only(data):
+    out = {}
+    for block, keys in _CLUB_GLOBAL_KEYS.items():
+        src = data.get(block)
+        out[block] = {k: src[k] for k in keys if k in src} if isinstance(src, dict) else {}
+    return out
 
 
 @app.route('/club-partners/global')
@@ -5271,50 +5149,11 @@ def club_partners_global():
             'newsletter': {'error': str(e)[:200], 'delivered': 0, 'openRate': 0, 'totalClicks': 0, 'avgCtr': 0},
             'meta':       {'error': str(e)[:200]},
         }
-    # Leads par partenaire — uniquement depuis le cache (ne rallonge pas le timeout)
-    bp = _compute_partner_leads_from_cache(start, end)
-    if bp and isinstance(data.get('leads'), dict):
-        data['leads']['byPartner'] = bp
+    data = _club_global_only(data)
 
     leads_total = (data.get('leads') or {}).get('total', 0)
     nl_error    = bool((data.get('newsletter') or {}).get('error'))
     _cache_set(key, data, 3600 if (leads_total > 0 and not nl_error) else 300)
-    return jsonify(data)
-
-
-@app.route('/club-partners/partner')
-def club_partners_partner():
-    token = request.args.get('t')
-    pkey = request.args.get('p')  # usage interne (dashboard Marcom)
-    if token:
-        key, cfg = _partner_from_token(token)
-    elif pkey:
-        cfg = _partner_cfg(pkey)
-        key = pkey if cfg else None
-    else:
-        return jsonify({'error': 'Token manquant'}), 400
-    if not cfg:
-        return jsonify({'error': 'Partenaire ou token inconnu'}), 404
-
-    start, end = _date_range()
-    gran = _granularity()
-    cache_key = f'club:{key}:{start}:{end}:{gran}'
-    cached = _cache_get(cache_key)
-    if cached:
-        return jsonify(cached)
-    try:
-        data = _club_payload(start, end, gran, partner=cfg)
-    except Exception as e:
-        data = {
-            'leads':      {'error': str(e)[:200], 'total': 0, 'series': []},
-            'ga4':        {'error': str(e)[:200]},
-            'newsletter': {'error': str(e)[:200], 'delivered': 0, 'openRate': 0, 'totalClicks': 0, 'avgCtr': 0},
-            'meta':       {'error': str(e)[:200]},
-        }
-    data['partner'] = {'key': key, 'label': cfg['label']}
-    leads_total = (data.get('leads') or {}).get('total', 0)
-    nl_error    = bool((data.get('newsletter') or {}).get('error'))
-    _cache_set(cache_key, data, 3600 if (leads_total > 0 and not nl_error) else 300)
     return jsonify(data)
 
 
@@ -5357,15 +5196,13 @@ def club_debug_nl_patterns():
     """Diagnostic : pour un partenaire et une période, retourne les campagnes NL matchées,
     les URLs testées et les patterns nl_url_patterns utilisés.
     Usage : /club-partners/debug/nl-patterns                           → tous les partenaires + patterns
-            /club-partners/debug/nl-patterns?p=autopolis&start=...&end=... → test détaillé
-            /club-partners/debug/nl-patterns?t=<token>&start=...&end=...  → via token partenaire"""
+            /club-partners/debug/nl-patterns?p=autopolis&start=...&end=... → test détaillé"""
     if not BREVO_API_KEY:
         return jsonify({'error': 'BREVO_API_KEY manquant'}), 500
 
-    token = request.args.get('t')
     pkey  = request.args.get('p')
 
-    if not token and not pkey:
+    if not pkey:
         summary = {}
         for k, raw in _CLUB_PARTNERS_RAW.items():
             cfg = _partner_cfg(k)
@@ -5377,14 +5214,11 @@ def club_debug_nl_patterns():
             }
         return jsonify({'partners_patterns': summary})
 
-    if token:
-        key, cfg = _partner_from_token(token)
-    else:
-        cfg = _partner_cfg(pkey)
-        key = pkey if cfg else None
+    cfg = _partner_cfg(pkey)
+    key = pkey if cfg else None
 
     if not cfg:
-        return jsonify({'error': 'Partenaire ou token inconnu'}), 404
+        return jsonify({'error': 'Partenaire inconnu'}), 404
 
     start, end = _date_range()
     s_date = datetime.date.fromisoformat(start)
