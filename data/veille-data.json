@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "next_edition": "",
   "editions": [
     {
@@ -545,15 +545,74 @@
     {
       "date": "2026-12-16",
       "label": "Semaine du 2026-12-16"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Semaine du 2026-12-17"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-17-saaskia-web-EvuYxB",
+      "club": "rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Article intitulé « Urbanloop », classé en mobilité. Seul le titre est disponible, le contenu exact reste à vérifier dans le PDF.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797493818.2249.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797493818.2249.pdf",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-saaskia-web-9xGXPl",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "NOTABLE",
+      "content": "Conseils de l'ACL avant les départs de Noël : dix vérifications à effectuer avant de prendre l'autoroute. La catégorie ACL est attribuée par SAASKIA, mais l'ACL n'apparaît pas dans le titre : mention à confirmer dans le PDF.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797489629.8164.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489629.8164.pdf",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-saaskia-web-3ixYC6",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
+      "badge": "NOTABLE",
+      "content": "Version allemande du même sujet : dix points à contrôler avant le départ pour les voyages de fêtes. Catégorie ACL attribuée par SAASKIA, mention de l'ACL à confirmer dans le corps de l'article.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797489607.8794.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489607.8794.pdf",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-saaskia-web-3ChDmf",
+      "club": "rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Campagne de sensibilisation (titre en luxembourgeois, contenu non précisé) classée en mobilité, probablement liée à la sécurité routière. Vérification du PDF nécessaire.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797489531.4208.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489531.4208.pdf",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-saaskia-web-Xxc5PL",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Une campagne de prévention contre l'alcool au volant utilise un format rétrospectif. Sujet de sécurité routière directement pertinent pour l'ACL.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797489387.4118.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489387.4118.pdf",
+      "date": "2026-12-17"
+    },
     {
       "id": "2026-12-16-saaskia-web-zCYL15",
       "club": "Paperjam",
       "category": "Veille presse LU",
       "badge": "NOTABLE",
-      "content": "Article « Flashback » classé ACL par le portail SAASKIA, sans mention explicite d'ACL dans le titre. Contenu à vérifier dans le PDF.",
+      "content": "Article intitulé « Flashback », classé ACL. Le titre ne permet pas de savoir si l'ACL est citée ; le contenu est à vérifier dans le PDF.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797404597.5927.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797404597.5927.pdf",
@@ -564,10 +623,65 @@
       "club": "chronicle.lu",
       "category": "Veille presse LU",
       "badge": "NOTABLE",
-      "content": "Gil Linster remporte la 2e édition de la Race X, organisée sous l'appellation « ACL Champions Edition ».",
+      "content": "Gil Linster remporte la 2e édition du Race X, « ACL Champions Edition ». L'ACL est citée directement dans le titre.",
       "relevance": "ACL explicitement cité : \"ACL\"",
       "url": "https://saaskia.keepcontact.lu/data/files/1797401781.6852.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797401781.6852.pdf",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "2026-12-16-saaskia-web-xrSngq",
+      "club": "paperjam.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le Parlement européen ouvre la voie à la poursuite des véhicules thermiques au-delà de 2035. Sujet réglementaire sur le marché automobile européen, à suivre pour le marché luxembourgeois.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797401727.4112.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797401727.4112.pdf",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "2026-12-16-saaskia-web-9Lr9nM",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Kia figure au 4e rang des ventes de voitures électriques au Luxembourg. Donnée de marché sur les véhicules électriques.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797401678.6773.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797401678.6773.pdf",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "2026-12-16-saaskia-web-6syFKr",
+      "club": "wort.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Le Parlement européen vote un assouplissement de l'interdiction des moteurs thermiques (« Verbrenner-Aus »). Même enjeu réglementaire que la fiche sur le thermique après 2035.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797401656.5174.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797401656.5174.pdf",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "2026-12-16-saaskia-web-svZsxZ",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Un différend porte sur les autoroutes françaises, sujet de mobilité transfrontalière susceptible d'intéresser les automobilistes luxembourgeois.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797401497.062.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797401497.062.pdf",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "2026-12-16-saaskia-web-fN5nWx",
+      "club": "Tageblatt",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "« Rückwärtsgang beim Verbrenner » : recul sur les moteurs thermiques, avec une dimension politique (Automobile, Policy). Sujet à suivre sur le marché automobile.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797401385.4452.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797401385.4452.pdf",
       "date": "2026-12-16"
     },
     {
@@ -582,28 +696,6 @@
       "date": "2026-12-16"
     },
     {
-      "id": "2026-12-16-saaskia-web-xrSngq",
-      "club": "paperjam.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Le Parlement européen ouvre la voie à la poursuite des motorisations thermiques après 2035, ce qui remet en cause l'interdiction de vente des voitures neuves à moteur thermique.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797401727.4112.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797401727.4112.pdf",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "2026-12-16-saaskia-web-6syFKr",
-      "club": "wort.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Le Parlement européen vote en faveur d'un assouplissement de l'interdiction des moteurs à combustion (« Verbrenner-Aus »).",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797401656.5174.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797401656.5174.pdf",
-      "date": "2026-12-16"
-    },
-    {
       "id": "2026-12-16-saaskia-web-bsaqz1",
       "club": "lessentiel.lu FR",
       "category": "Veille presse LU",
@@ -615,44 +707,11 @@
       "date": "2026-12-16"
     },
     {
-      "id": "2026-12-16-saaskia-web-9Lr9nM",
-      "club": "wort.lu",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Kia se classe 4e marque de véhicules électriques au Luxembourg.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797401678.6773.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797401678.6773.pdf",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "2026-12-16-saaskia-web-fN5nWx",
-      "club": "Tageblatt",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "« Marche arrière » pour le moteur thermique : article sur le recul de la politique anti-combustion.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797401385.4452.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797401385.4452.pdf",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "2026-12-15-saaskia-web-YTj32x",
-      "club": "Luxemburger Wort",
-      "category": "Veille presse LU",
-      "badge": "NOTABLE",
-      "content": "Article classé ACL par le portail SAASKIA, intitulé « Dickes Elektroauto, aber nichts dahinter », sans mention d'ACL dans le titre. Contenu à vérifier dans le PDF.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797315376.4127.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797315376.4127.pdf",
-      "date": "2026-12-15"
-    },
-    {
       "id": "2026-12-15-saaskia-web-fB0iv9",
       "club": "wort.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Ouverture d'un nouveau point de service pour poids lourds (camions) à Schifflange.",
+      "content": "Ouverture d'un nouveau point de service pour camions à Schifflange. Information sur l'infrastructure de services pour poids lourds au Luxembourg.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797315887.5161.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797315887.5161.pdf",
@@ -663,10 +722,32 @@
       "club": "Corporatenews.lu / Merkur.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Changements au sein du conseil d'administration de Luxtram S.A., opérateur du tramway luxembourgeois.",
+      "content": "Changements au conseil d'administration de Luxtram S.A., l'opérateur du tram de Luxembourg-Ville. Information de gouvernance dans le secteur des transports publics.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797315869.3755.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797315869.3755.pdf",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-saaskia-web-oumFdh",
+      "club": "Corporatenews.lu / Merkur.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Article « Le Luxembourg. En minutes. » classé en mobilité ; le contenu n'est pas détaillé dans le titre et reste à vérifier dans le PDF.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797315836.0194.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797315836.0194.pdf",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-saaskia-web-gCxMb1",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Gil Linster s'impose lors de la seconde édition de la Race X, compétition de sport automobile au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797315790.8523.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797315790.8523.pdf",
       "date": "2026-12-15"
     },
     {
@@ -674,7 +755,7 @@
       "club": "Le Quotidien",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Dossier « Mobilité » publié par Le Quotidien ; le titre ne précise pas le sujet traité.",
+      "content": "Dossier intitulé « MOBILITÉ » dans Le Quotidien. Le titre ne donne pas de détail ; le contenu est à vérifier dans le PDF.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797315696.383.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797315696.383.pdf",
@@ -685,10 +766,21 @@
       "club": "Luxemburger Wort",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Réactions des responsables locaux à l'idée de Nordtram, projet de liaison en tramway au nord du pays.",
+      "content": "Réactions d'élus locaux à l'idée d'un Nordtram, projet de transport en commun dans le nord du pays. Sujet de mobilité à suivre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797315593.2016.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797315593.2016.pdf",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-saaskia-web-YTj32x",
+      "club": "Luxemburger Wort",
+      "category": "Veille presse LU",
+      "badge": "NOTABLE",
+      "content": "« Dickes Elektroauto, aber nichts dahinter » : critique d'un grand véhicule électrique. Catégorie ACL attribuée par SAASKIA, mention de l'ACL (test ou avis ?) à confirmer dans le corps de l'article.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797315376.4127.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797315376.4127.pdf",
       "date": "2026-12-15"
     },
     {
@@ -700,17 +792,6 @@
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797315808.5731.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797315808.5731.pdf",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "2026-12-15-saaskia-web-gCxMb1",
-      "club": "lessentiel.lu FR",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Gil Linster remporte la seconde édition de la Race X, compétition de sport automobile.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797315790.8523.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797315790.8523.pdf",
       "date": "2026-12-15"
     },
     {
