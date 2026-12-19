@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "next_edition": "",
   "editions": [
     {
@@ -553,15 +553,41 @@
     {
       "date": "2026-12-18",
       "label": "Semaine du 2026-12-18"
+    },
+    {
+      "date": "2026-12-19",
+      "label": "Semaine du 2026-12-19"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-18-saaskia-web-mrpaeE",
+      "club": "paperjam.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Entretien avec Yuriko Backes qui plaide pour une moindre dépendance du Luxembourg vis-à-vis de ses voisins, dans un contexte de mobilité.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797579839.3291.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797579839.3291.pdf",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-saaskia-web-qxLdDI",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le dossier des plaques d'immatriculation personnalisées ne sera examiné qu'au début de 2027.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797575710.3782.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797575710.3782.pdf",
+      "date": "2026-12-18"
+    },
     {
       "id": "2026-12-18-saaskia-web-hSKzQ9",
       "club": "100komma7.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "L'État (260 M€) et la Ville de Luxembourg (20 M€) financent la construction d'une nouvelle gare à Hollerich. Projet d'infrastructure ferroviaire majeur pour la mobilité.",
+      "content": "L'État (260 M€) et la Ville de Luxembourg (20 M€) financent la construction d'une nouvelle gare à Hollerich.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797575683.2402.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797575683.2402.pdf",
@@ -572,18 +598,84 @@
       "club": "infos.rtl.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Article sur les transports publics (trains, tram, bus) et les orientations politiques associées au Luxembourg.",
+      "content": "Article consacré aux transports publics luxembourgeois (train, tram, bus) et aux choix politiques associés.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797575649.2305.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797575649.2305.pdf",
       "date": "2026-12-18"
     },
     {
+      "id": "2026-12-18-saaskia-web-FQgFM1",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "L'État investit 750 millions d'euros dans le TICE, selon l'annonce relayée par la presse.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797575398.1545.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797575398.1545.pdf",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-saaskia-web-j500cZ",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "La Chambre des députés valide la prolongation des aides énergétiques destinées à soulager les ménages et entreprises.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797575263.9656.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797575263.9656.pdf",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-saaskia-web-qk9uCQ",
+      "club": "Tageblatt",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Une enveloppe supplémentaire de 25 M€ est allouée à la sortie GridX, projet lié aux infrastructures et à la mobilité.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797575165.0015.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797575165.0015.pdf",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "2026-12-17-saaskia-web-EvuYxB",
+      "club": "rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Article sur le projet Urbanloop, système de transport urbain automatisé au Luxembourg.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797493818.2249.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797493818.2249.pdf",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-saaskia-web-xqa3zy",
+      "club": "paperjam.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Les aides sur l'électricité, le gaz et le mazout sont prolongées jusqu'à fin 2027.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797492882.3715.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797492882.3715.pdf",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-saaskia-web-Wed8o7",
+      "club": "tageblatt.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Gil Linster remporte la deuxième édition du Race X, compétition automobile marquée par des drifts et des duels serrés.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797489659.1235.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489659.1235.pdf",
+      "date": "2026-12-17"
+    },
+    {
       "id": "2026-12-17-saaskia-web-9xGXPl",
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "NOTABLE",
-      "content": "Conseils avant les départs de Noël : dix vérifications à effectuer avant de prendre l'autoroute. Classée dans la catégorie ACL, sans mention explicite de l'ACL dans le titre.",
+      "content": "Conseils de sécurité avant les départs de Noël : dix vérifications à effectuer avant de prendre l'autoroute, article classé dans la catégorie ACL.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797489629.8164.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489629.8164.pdf",
@@ -594,43 +686,10 @@
       "club": "wort.lu",
       "category": "Veille presse LU",
       "badge": "NOTABLE",
-      "content": "Version allemande du même sujet : dix points à contrôler avant de partir en vacances de fin d'année. Classée dans la catégorie ACL, sans mention explicite de l'ACL dans le titre.",
+      "content": "Dix points à contrôler avant le départ en vacances de fin d'année, conseils aux automobilistes classés dans la catégorie ACL.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797489607.8794.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489607.8794.pdf",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "2026-12-17-saaskia-web-EvuYxB",
-      "club": "rtl.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Sujet sur le projet de navette automatisée Urbanloop, lié à la mobilité urbaine.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797493818.2249.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797493818.2249.pdf",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "2026-12-17-saaskia-web-3ChDmf",
-      "club": "rtl.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Campagne de sensibilisation relevant de la catégorie mobilité (titre en luxembourgeois uniquement, thème probable de sécurité routière à vérifier).",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797489531.4208.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489531.4208.pdf",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "2026-12-17-saaskia-web-Xxc5PL",
-      "club": "Le Quotidien",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Une campagne de prévention rétro contre l'alcool au volant, pertinente pour la sécurité routière au Luxembourg.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797489387.4118.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489387.4118.pdf",
       "date": "2026-12-17"
     },
     {
@@ -638,43 +697,65 @@
       "club": "chronicle.lu",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Annonce de la 7e édition du Luxembourg Vintage Car Rally sous une nouvelle direction.",
+      "content": "Annonce de la 7e édition du Luxembourg Vintage Car Rally, placée sous une nouvelle direction.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797489561.6864.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489561.6864.pdf",
       "date": "2026-12-17"
     },
     {
+      "id": "2026-12-17-saaskia-web-3ChDmf",
+      "club": "rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Lancement d'une campagne de sensibilisation liée à la mobilité (contenu détaillé non disponible dans le titre).",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797489531.4208.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489531.4208.pdf",
+      "date": "2026-12-17"
+    },
+    {
       "id": "2026-12-17-saaskia-web-WxbxJx",
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Le Luxembourg a reconstitué ses réserves pétrolières d'urgence, mais 92 % sont stockées à l'étranger. Enjeu d'approvisionnement pour les carburants.",
+      "badge": "SURVEILLER",
+      "content": "Le Luxembourg a reconstitué ses réserves pétrolières d'urgence, mais 92 % de ces stocks sont situés à l'étranger.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797489482.2756.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489482.2756.pdf",
       "date": "2026-12-17"
     },
     {
-      "id": "2026-12-17-saaskia-web-Wed8o7",
-      "club": "tageblatt.lu",
+      "id": "2026-12-17-saaskia-web-xoznI2",
+      "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Gil Linster remporte la deuxième édition du Race X, événement de sport automobile (drifts et duels).",
+      "content": "Le Luxembourg sélectionne dix projets innovants en intelligence artificielle dans les domaines de la santé, de la cybersécurité et de la lutte contre la fraude.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797489659.1235.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489659.1235.pdf",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797489459.6176.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489459.6176.pdf",
       "date": "2026-12-17"
     },
     {
-      "id": "2026-12-17-saaskia-web-xqa3zy",
-      "club": "paperjam.lu",
+      "id": "2026-12-17-saaskia-web-kIjP1G",
+      "club": "lessentiel.lu FR",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Les aides à l'électricité, au gaz et au mazout sont prolongées jusqu'à fin 2027, avec un impact sur les coûts de l'énergie.",
+      "content": "Des aides sont prolongées pour atténuer la hausse des prix de l'énergie au Luxembourg.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797492882.3715.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797492882.3715.pdf",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797489438.9001.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489438.9001.pdf",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-17-saaskia-web-Xxc5PL",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Une campagne de sensibilisation utilisant un retour dans le passé est lancée contre la conduite sous l'emprise de l'alcool.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797489387.4118.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797489387.4118.pdf",
       "date": "2026-12-17"
     },
     {
