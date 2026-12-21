@@ -1,6 +1,98 @@
 {
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "items": [
+    {
+      "date": "2026-12-18",
+      "theme": "IA générative en marketing",
+      "titre": "OpenAI lance ChatGPT for Marketing pour les équipes marketing",
+      "synthese": "Le 18 décembre 2026, OpenAI a lancé ChatGPT for Marketing, un espace de travail dédié aux équipes marketing dans ChatGPT, accompagné d'un plugin reliant l'outil aux solutions déjà utilisées par les entreprises (Adobe, Canva, HubSpot, Salesforce). L'outil permet de mener des recherches, de rédiger des briefs de campagne et de produire des brouillons d'e-mails, de publicités et de vidéos. Le déploiement est mondial et couvre les offres Plus, Pro, Business, Enterprise et Edu ; les offres Go et gratuite n'y ont pas accès au lancement. Adobe est partenaire de lancement et a publié deux plugins dédiés le même jour. Ce lancement fait suite à celui de ChatGPT for Sales le mois précédent, confirmant la stratégie d'OpenAI de cibler directement les départements métiers plutôt que les seuls développeurs.",
+      "actionACL": "Tester ChatGPT for Marketing sur un cas d'usage limité (brief de campagne, déclinaison d'un e-mail membre) avec un compte Business avant d'envisager un usage plus large à l'équipe Marcom. Vérifier au préalable les conditions de confidentialité des données membres si l'outil est connecté à des systèmes internes.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "NOTABLE",
+      "sources": [
+        {
+          "name": "Adweek",
+          "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/"
+        },
+        {
+          "name": "CMSWire",
+          "url": "https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/"
+        },
+        {
+          "name": "VKTR",
+          "url": "https://www.vktr.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "CRM & member marketing",
+      "titre": "Salesforce lance trois agents IA pour les associations à but non lucratif",
+      "synthese": "Le 1er décembre 2026, Salesforce a rendu disponibles trois agents IA pour Nonprofit Cloud, en lien avec la période de fin d'année et Giving Tuesday : le Donor Engagement Agent prépare un brief avant chaque rendez-vous avec un donateur (propension à donner, historique, derniers contacts) ; le Donor Support Agent traite les demandes courantes comme la mise à jour d'un moyen de paiement récurrent ou le renvoi d'un reçu fiscal ; l'Applicant and Grantee Support Agent répond aux questions liées aux subventions. Salesforce justifie ce lancement par un chiffre clé : près de 81% des donateurs ponctuels ne redonnent jamais. Ces agents sont disponibles via l'édition Salesforce Max ou l'add-on Agentforce for Nonprofit, avec un portail Experience Cloud pour les donateurs. Des organisations comme World Food Program USA ou GlobalGiving les testent déjà pour fiabiliser le suivi relationnel.",
+      "actionACL": "S'inspirer du principe de brief pré-rendez-vous automatisé (historique, dernier contact, probabilité de renouvellement) pour esquisser un futur scoring de fidélisation des membres ACL, indépendamment de l'éditeur CRM retenu. Prioriser un cas d'usage simple de relance automatisée pour les membres proches de l'échéance de renouvellement à partir des données déjà disponibles dans le CRM actuel.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "NOTABLE",
+      "sources": [
+        {
+          "name": "Salesforce Newsroom",
+          "url": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/"
+        },
+        {
+          "name": "Small Business Trends",
+          "url": "https://smallbiztrends.com/salesforce-unveils-new-ai-agents-to-transform-nonprofit-fundraising-efforts/"
+        },
+        {
+          "name": "CX Today",
+          "url": "https://cxtoday.com/in-brief/salesforce-aims-three-new-agents-at-nonprofits-one-and-done-donor-problem"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "theme": "Social & Ads",
+      "titre": "Meta étend les Communautés Threads avec découverte par IA",
+      "synthese": "Depuis le 1er décembre 2026, Meta a étendu les fonctionnalités Communities de Threads : tout utilisateur peut proposer un nouveau sujet de communauté et voter sur les propositions d'autres membres, les communautés apparaissent désormais dans le fil principal et dans la recherche, et des \"community cards\" permettent d'afficher son appartenance à une communauté sur ses publications. Une fonction de découverte par IA suggère des communautés pertinentes dès l'inscription selon les centres d'intérêt déclarés, et des résumés générés par IA mettent en avant les discussions tendance. Selon des analystes tiers (Futurum Group), le nombre de communautés actives aurait été multiplié par plus de 5 depuis leur lancement, et les \"Community Champions\" (membres les plus engagés) seraient passés à plus de 600, soit une progression proche de 4x. Meta n'a pas communiqué de chiffres officiels ni de calendrier précis de déploiement pour ces fonctionnalités.",
+      "actionACL": "Suivre l'évolution des Communities Threads comme canal potentiel d'échange entre membres ACL (mobilité, sécurité routière, événements), sans investissement immédiat tant que les chiffres restent non confirmés par Meta. Réévaluer dans 3 à 6 mois si l'adoption de Threads devient significative au Luxembourg ou dans la Grande Région.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "SURVEILLER",
+      "sources": [
+        {
+          "name": "Futurum Group",
+          "url": "https://futurumgroup.com/insights/threads-builds-a-community-graph-with-ai-at-its-core/"
+        },
+        {
+          "name": "Social Media Today",
+          "url": "https://socialmediatoday.com/news/threads-expands-communities-features/876079"
+        },
+        {
+          "name": "Gadgetbond",
+          "url": "https://gadgetbond.com/threads-vote-new-communities-members-only-replies-features/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "theme": "Design & branding",
+      "titre": "Canva remplace son assistant IA par l'agent de design Cora",
+      "synthese": "Canva a présenté le 8 décembre 2026 Cora, un agent conversationnel qui remplace l'ancienne expérience \"Canva AI\" et se déploie progressivement sur les offres gratuites et payantes dans le monde entier. Cora regroupe une douzaine d'agents spécialisés précédents en un seul agent capable de rechercher, planifier, créer et modifier un projet de design complet à partir d'une conversation en langage naturel, en travaillant directement dans le format propriétaire de Canva, ce qui garde les sorties éditables. Ce lancement intervient après la suspension en cours d'année du déploiement de Canva AI 2.0, face à une demande plus forte que prévu et des coûts de service difficiles à maîtriser ; Canva annonce une réduction de coût de service pouvant atteindre 95% grâce à cette refonte. Les modalités d'accès précises (quotas, formules concernées) et les modèles sous-jacents n'ont pas été détaillés par Canva.",
+      "actionACL": "Suivre le déploiement de Cora sur le compte Canva de l'ACL et tester la génération d'un projet complet (ex. déclinaison d'une campagne visuelle multi-supports) une fois l'outil disponible sur l'abonnement de l'équipe. Maintenir une validation humaine systématique des sorties avant diffusion externe pour garantir la conformité à la charte graphique ACL.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "SURVEILLER",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
+        },
+        {
+          "name": "SmartCompany",
+          "url": "https://www.smartcompany.com.au/artificial-intelligence/canva-unveils-ai-design-agent-cora/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/ai-story/canva-launches-cora-an-ai-agent-that-can-design-almost-anything-"
+        }
+      ]
+    },
     {
       "date": "2026-11-10",
       "theme": "IA générative en marketing",
