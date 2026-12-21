@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20",
-  "next_edition": "",
+  "generated_at": "2026-12-21",
+  "next_edition": "2026-12-28",
   "editions": [
     {
       "date": "2026-07-16",
@@ -561,9 +561,203 @@
     {
       "date": "2026-12-20",
       "label": "Semaine du 2026-12-20"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "Semaine du 2026-12-21"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-21-adac-1",
+      "date": "2026-12-15",
+      "club": "ADAC",
+      "category": "EU",
+      "content": "L'ADAC indique ne voir aucun signe de hausse des prix du carburant liée aux quotas GES (THG) au changement d'année 2026/2027, malgré une hausse de la quote GES de 12 % à 17,5 %, les prix des certificats GES ayant nettement baissé récemment.",
+      "relevance": "Format de communication factuel et rassurant sur les prix à la pompe en fin d'année, transposable par l'ACL pour informer ses membres sur l'évolution des tarifs carburant au Luxembourg.",
+      "badge": "INFO",
+      "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/keine-anzeichen-fuer-thg-bedingte-spritpreisaufschlaege-an-den-tankstellen-zum-jahreswechsel.html"
+    },
+    {
+      "id": "2026-12-21-adac-2",
+      "date": "2026-12-14",
+      "club": "ADAC",
+      "category": "EU",
+      "content": "L'ADAC publie sa prévision de trafic pour les fêtes de fin d'année 2026 : risque élevé d'embouteillages les 18 et 19 décembre (début des vacances scolaires dans cinq Länder), pic de trafic le 23 décembre, avec une accalmie relative le 21 décembre.",
+      "relevance": "Service de prévision de trafic saisonnier très relayé par les médias, directement comparable aux communications routières de l'ACL lors des grands départs en vacances.",
+      "badge": "INFO",
+      "url": "https://www.adac.de/news/reise-weihnachtsfeiertage-stauprognose-2026/"
+    },
+    {
+      "id": "2026-12-21-adac-3",
+      "date": "2026-11-28",
+      "club": "ADAC",
+      "category": "EU",
+      "content": "L'ADAC informe ses membres qu'à partir du 1er décembre 2026, l'Autriche ne vend plus de vignette autoroutière papier : seule la vignette numérique reste disponible à l'achat, les vignettes autocollantes 2026 restant valables jusqu'au 31 janvier 2027.",
+      "relevance": "Changement de service utile pour les membres ACL voyageant vers l'Autriche ; illustre la généralisation des solutions 100 % digitales chez les clubs automobiles voisins.",
+      "badge": "NOTABLE",
+      "url": "https://www.adac.de/news/keine-klebevignette-mehr-in-oesterreich/"
+    },
+    {
+      "id": "2026-12-21-tcs-1",
+      "date": "2026-12-17",
+      "club": "TCS",
+      "category": "Mobilité",
+      "content": "Le TCS publie son bilan annuel de l'électromobilité en Suisse : environ 40 % des nouvelles immatriculations 2026 concernent des véhicules rechargeables (électriques ou hybrides rechargeables), confirmant une nette progression du marché.",
+      "relevance": "Donnée de marché utile pour comparer la pénétration de l'électrique au Luxembourg et calibrer les services ACL liés à la mobilité électrique (bornes, conseils, assurance).",
+      "badge": "SURVEILLER",
+      "url": "https://www.tcs.ch/assets/docs/presse/2026/20261217-communiqu-de-presse-l-analyse-de-l-lectromobilit.pdf"
+    },
+    {
+      "id": "2026-12-21-tcs-2",
+      "date": "2026-12-08",
+      "club": "TCS",
+      "category": "EU",
+      "content": "Le TCS publie ses conseils de conduite hivernale, rappelant que sur neige la distance de freinage avec des pneus d'été peut être deux fois plus longue qu'avec des pneus d'hiver, et propose des cours de conduite sur neige à Zernez et Bourg-Saint-Pierre.",
+      "relevance": "Type de campagne de prévention saisonnière et d'offre de formation que l'ACL pourrait dupliquer pour ses membres en période hivernale.",
+      "badge": "INFO",
+      "url": "https://www.tcs.ch/assets/docs/presse/2026/20261208-communiqu-de-presse-conditions-hivernales.pdf"
+    },
+    {
+      "id": "2026-12-21-oeamtc-1",
+      "date": "2026-12-15",
+      "club": "ÖAMTC",
+      "category": "EU",
+      "content": "L'ÖAMTC détaille ce qui change sur les routes autrichiennes en 2027 : la vignette annuelle passe de 106,80 à 108,90 euros (+2 %) au 1er janvier 2027, tarif encore en vigueur si achetée avant le 31 décembre 2026, avec disparition de la vignette autocollante au profit du tout-numérique.",
+      "relevance": "Information tarifaire directement utile pour les membres ACL voyageant en Autriche ; exemple de communication institutionnelle de fin d'année récapitulant les changements réglementaires à venir.",
+      "badge": "INFO",
+      "url": "https://www.oeamtc.at/presse/oeamtc-was-aendert-sich-2027-im-oesterreichischen-strassenverkehr-wo-wird-s-teurer-teil-1-verkehrswirtschaft-91148056"
+    },
+    {
+      "id": "2026-12-21-oeamtc-2",
+      "date": "2026-12-03",
+      "club": "ÖAMTC",
+      "category": "EU",
+      "content": "L'ÖAMTC met en garde contre un risque accru d'accidents et de dommages pendant la période des défilés de Krampus début décembre, et précise les règles de responsabilité juridique en cas de blessure lors de ces événements.",
+      "relevance": "Exemple de communication de prévention routière liée à un événement culturel local saisonnier, approche transposable aux événements luxembourgeois (marchés de Noël).",
+      "badge": "INFO",
+      "url": "https://www.oeamtc.at/presse/krampuszeit-oeamtc-warnt-vor-erhoehtem-unfall-und-schadensrisiko-90923823"
+    },
+    {
+      "id": "2026-12-21-oeamtc-3",
+      "date": "2026-12-01",
+      "club": "ÖAMTC",
+      "category": "EU",
+      "content": "Le numéro de décembre 2026 du magazine membres « auto touring » de l'ÖAMTC propose un fact-check sur 25 mythes liés aux voyages ainsi qu'un comparatif de voitures électriques.",
+      "relevance": "Illustre le format et le contenu éditorial d'un magazine membre mensuel, comparable à la publication de l'ACL, utile pour comparer les formats de contenu.",
+      "badge": "INFO",
+      "url": "https://www.oeamtc.at/autotouring/news/der-neue-auto-touring-dezember-2026-90779786"
+    },
+    {
+      "id": "2026-12-21-rac-1",
+      "date": "2026-12-16",
+      "club": "RAC",
+      "category": "EU",
+      "content": "Le RAC et INRIX prévoient 34,9 millions de trajets en voiture avant Noël 2026, deuxième total le plus élevé jamais enregistré après les 37,5 millions de 2025 ; le 23 décembre et la veille de Noël sont annoncés comme les jours les plus chargés, avec 4,2 millions de trajets chacun.",
+      "relevance": "Prévision de trafic de fin d'année directement comparable à ce que l'ACL pourrait communiquer pour les départs en vacances au Luxembourg et en Grande Région.",
+      "badge": "INFO",
+      "url": "https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/"
+    },
+    {
+      "id": "2026-12-21-rac-2",
+      "date": "2026-12-15",
+      "club": "RAC",
+      "category": "EU",
+      "content": "Le prix moyen de l'essence au Royaume-Uni repasse sous les 150 pence le litre (149,39p au 14 décembre 2026) pour la première fois depuis mars, le diesel s'établissant à 182,99p, après un pic record de 200,2p en octobre.",
+      "relevance": "Donnée de référence utile pour contextualiser l'évolution des prix carburant et alimenter une communication membres de l'ACL sur le pouvoir d'achat automobile en fin d'année.",
+      "badge": "INFO",
+      "url": "https://www.rac.co.uk/drive/news/fuel-news/petrol-drops-below-150p-litre/"
+    },
+    {
+      "id": "2026-12-21-rac-3",
+      "date": "2026-12-02",
+      "club": "RAC",
+      "category": "EU",
+      "content": "Le RAC rapporte une baisse record de 16 pence par litre du prix de l'essence en novembre 2026, selon les données gouvernementales Fuel Finder, apportant un soulagement aux automobilistes avant Noël.",
+      "relevance": "Illustre une pratique de communication récurrente et proactive sur les prix carburant que l'ACL pourrait benchmarker pour sa propre veille tarifaire.",
+      "badge": "INFO",
+      "url": "https://www.rac.co.uk/drive/news/fuel-news/petrol-drops-by-16p-litre-ahead-of-christmas/"
+    },
+    {
+      "id": "2026-12-21-aa-1",
+      "date": "2026-12-11",
+      "club": "AA",
+      "category": "EU",
+      "content": "L'AA dénonce une « loterie des prix selon le code postal » à la pompe au Royaume-Uni, avec une moyenne nationale de 151,4p/litre pour l'essence et 184,9p/litre pour le diesel au 10 décembre 2026, en baisse par rapport aux pics d'octobre.",
+      "relevance": "Met en lumière une problématique de transparence et d'équité tarifaire territoriale que l'ACL pourrait surveiller pour le marché luxembourgeois des carburants.",
+      "badge": "SURVEILLER",
+      "url": "https://www.theaa.com/about-us/newsroom/uk-fuel-prices-pump-price-postcode-lottery"
+    },
+    {
+      "id": "2026-12-21-anwb-1",
+      "date": "2026-12-15",
+      "club": "ANWB",
+      "category": "Mobilité",
+      "content": "L'ANWB prévoit une forte affluence sur les routes vers les stations de ski le week-end du 18-20 décembre 2026 ; l'article rappelle qu'en Autriche la vignette autoroutière physique n'est plus vendue depuis le 1er décembre 2026, remplacée par une vignette digitale.",
+      "relevance": "Information pratique transposable pour les membres de l'ACL voyageant vers les Alpes, et confirmation croisée d'une évolution réglementaire (digitalisation des vignettes) à surveiller pour la communication aux membres.",
+      "badge": "NOTABLE",
+      "url": "https://www.anwb.nl/verkeer/nieuws/verkeersprognose/kerstvakantie"
+    },
+    {
+      "id": "2026-12-21-anwb-2",
+      "date": "2026-12-16",
+      "club": "ANWB",
+      "category": "Mobilité",
+      "content": "Un dossier du magazine ANWB Kampioen explique pourquoi le service de dépannage Wegenwacht remplace de plus en plus souvent des batteries de véhicules, en lien avec l'électrification et la complexité électronique croissante des voitures récentes.",
+      "relevance": "Tendance technique pertinente pour le service de dépannage de l'ACL, confronté aux mêmes évolutions de pannes liées aux batteries et à l'électronique embarquée.",
+      "badge": "SURVEILLER",
+      "url": "https://www.anwb.nl/kampioen/themadossier/accuproblemen"
+    },
+    {
+      "id": "2026-12-21-aci-1",
+      "date": "2026-12-18",
+      "club": "ACI",
+      "category": "EU",
+      "content": "L'Automobile, média de l'ACI, détaille les pics de trafic attendus pour les fêtes de fin d'année 2026 (23 décembre, 27-28 décembre, 31 décembre) ainsi que les services d'infomobilité proposés par l'ACI aux automobilistes pendant cette période.",
+      "relevance": "Exemple de communication saisonnière combinant prévisions de trafic et services pratiques aux membres, format que l'ACL utilise aussi pour les grands départs en vacances.",
+      "badge": "INFO",
+      "url": "https://www.lautomobile.aci.it/attualita/traffico-di-natale-2026-le-giornate-critiche-e-i-servizi-aci-per-chi-viaggia/"
+    },
+    {
+      "id": "2026-12-21-aci-2",
+      "date": "2026-12-02",
+      "club": "ACI",
+      "category": "EU",
+      "content": "L'ACI expose cinq véhicules historiques Lancia, prêtés par le Museo Nicolis, dans la Galleria Caracciolo à son siège de Rome, du 2 au 12 décembre 2026, pour célébrer les 120 ans de la marque.",
+      "relevance": "Illustre la valorisation du patrimoine automobile par un club automobile, un axe que l'ACL développe également via ses propres activités liées aux véhicules anciens.",
+      "badge": "INFO",
+      "url": "https://www.lautomobile.aci.it/attualita/lancia-compie-120-anni-cinque-icone-in-mostra-allaci-a-roma/"
+    },
+    {
+      "id": "2026-12-21-race-1",
+      "date": "2026-11-01",
+      "club": "RACE",
+      "category": "EU",
+      "content": "RACE Asistencia annonce avoir réussi pour la 10e année consécutive son audit qualité externe AENOR (norme ISO 9001:2015), sans aucune non-conformité, pour son activité d'assistance (environ 1 000 collaborateurs, centres opérationnels de Tres Cantos et Cordoue).",
+      "relevance": "Référence de benchmarking qualité pour un service d'assistance/dépannage comparable à celui de l'ACL ; illustre l'intérêt de valoriser une certification qualité continue auprès des membres.",
+      "badge": "INFO",
+      "url": "https://www.race.es/area-de-prensa/race-asistencia-supera-diez-anos-consecutivos-de-auditorias-aenor-con-el-maximo-nivel-de-cumplimiento"
+    },
+    {
+      "id": "2026-12-21-roole-1",
+      "date": "2026-11-27",
+      "club": "Roole",
+      "category": "Mobilité",
+      "content": "Roole annonce l'arrivée sur son application de navigation gratuite Roole Map d'un planificateur d'itinéraire dédié aux véhicules électriques, développé avec IFP Énergies nouvelles (IFPEN) ; l'outil croise une quinzaine de paramètres pour proposer un trajet avec arrêts de recharge rapide uniquement quand nécessaire. Roole Map revendique environ 1,5 million de téléchargements et près de 500 000 utilisateurs actifs par mois.",
+      "relevance": "Montre comment un club automobile se différencie via une app de navigation gratuite intégrant un planificateur de recharge électrique conçu avec un organisme de recherche public ; axe de diversification numérique et mobilité électrique transposable à l'offre ACL.",
+      "badge": "NOTABLE",
+      "url": "https://www.journaldugeek.com/2026/11/27/cette-appli-francaise-gratuite-veut-faire-oublier-waze-et-abrp-aux-conducteurs-de-voitures-electriques/"
+    },
+    {
+      "id": "2026-12-21-touringbelgique-1",
+      "date": "2026-11-01",
+      "club": "Touring Belgique",
+      "category": "EU",
+      "content": "Touring signale une nouvelle hausse des contrôles positifs aux drogues au volant en Belgique : 13 755 constatations en 2025 contre 13 359 en 2024, près de 38 cas par jour ; les 20-24 ans sont surreprésentés (plus de 30 % des infractions) et les hommes très majoritaires (94 %).",
+      "relevance": "Fournit des données chiffrées comparables sur la conduite sous stupéfiants, utiles pour étayer une communication ou un plaidoyer sécurité routière similaire de l'ACL au Luxembourg.",
+      "badge": "SURVEILLER",
+      "url": "https://www.touring.be/fr/node/6244"
+    },
     {
       "id": "2026-12-18-saaskia-web-mrpaeE",
       "club": "paperjam.lu",
@@ -13892,17 +14086,17 @@
     }
   ],
   "trends": [
-    "Diversification des clubs vers l'énergie et la recharge électrique : ANWB rachète le fournisseur NextEnergy, l'ACI rouvre son bonus bornes domestiques et Roole enrichit son appli d'un planificateur d'itinéraire électrique, trois signes d'un club qui devient aussi un acteur énergétique.",
-    "Les indicateurs chiffrés et longitudinaux comme outil de plaidoyer sur la transition électrique : l'indice de préparation aux véhicules électriques de l'AA, suivi d'une année sur l'autre, objective la confiance des automobilistes et sert de levier de communication institutionnelle.",
-    "L'achat direct de véhicules neufs via le club, au-delà du leasing : le partenariat ADAC Fahrzeugwelt avec un concessionnaire ouvre un nouveau canal commercial pour les membres, avec des remises substantielles.",
-    "Les communications saisonnières chiffrées de fin d'année se multiplient (AA, AAA, ÖAMTC) pour occuper l'espace médiatique pendant les fêtes avec des prévisions de trafic ou des conseils pratiques.",
-    "Les clubs comme opérateurs de politiques publiques de mobilité sociale se confirment : le dispositif ACI-MIMIT de location sociale passe de l'annonce à la ratification officielle, un cas d'école sur la montée en puissance progressive de ce type de partenariat."
+    "Les communications saisonnières chiffrées de fin d'année se généralisent (ADAC, RAC, AA, ACI, ANWB) : prévisions de trafic de Noël et suivis de prix carburant occupent l'espace médiatique de la quasi-totalité des clubs européens surveillés cette semaine.",
+    "La digitalisation complète des vignettes autoroutières se confirme : l'Autriche a supprimé au 1er décembre 2026 la vignette autocollante physique au profit du tout-numérique, relayé indépendamment par l'ADAC et l'ANWB, signe d'un changement réglementaire désormais bien installé chez les clubs voisins.",
+    "L'électrification continue de transformer les services cœur de métier des clubs : le TCS publie un bilan chiffré de l'électromobilité suisse (40 % des nouvelles immatriculations), l'ANWB documente la hausse des pannes de batterie traitées par son service de dépannage Wegenwacht, et Roole intègre un planificateur d'itinéraire électrique coconçu avec un organisme de recherche public dans son application de navigation gratuite.",
+    "La transparence tarifaire des carburants devient un sujet de communication à part entière outre-Manche : l'AA dénonce une \"loterie des prix\" selon le code postal pendant que le RAC documente une baisse record en novembre, deux approches différentes du même sujet par deux clubs concurrents sur un même marché.",
+    "Les données chiffrées de sécurité routière restent un pilier de la communication institutionnelle des clubs (Touring Belgique sur la conduite sous stupéfiants, RACE sur la certification qualité de son service d'assistance), illustrant un usage constant du chiffre comme outil de crédibilité."
   ],
   "signals": [
-    "L'adoption du dispositif Laadpas de l'ANWB (incitation tarifaire à décaler la recharge hors des heures de pointe) est à suivre pour mesurer son effet réel sur le réseau électrique néerlandais.",
-    "L'impact de l'accident ferroviaire d'Urda sur la demande d'assistance routière du RACE pourrait révéler un rôle nouveau des clubs dans l'analyse de la résilience multimodale lors de perturbations ferroviaires.",
-    "L'intégration par Euro NCAP de tests d'assistants de vitesse sur route réelle, relayée par l'ÖAMTC, est à surveiller pour anticiper une évolution des critères de notation sécurité des véhicules.",
-    "La stabilité de la part des accidents mortels liés aux obstacles en bord de route en Belgique, malgré la baisse globale de la mortalité routière, mérite une vérification avec les statistiques luxembourgeoises.",
-    "Le renouvellement de la gouvernance communication à l'AA (arrivée de Laura Harvey, retrait progressif d'Edmund King) est à suivre pour anticiper un changement de ton institutionnel du club britannique."
+    "L'intégration par Roole d'un planificateur d'itinéraire électrique développé avec IFPEN dans une application de navigation gratuite (1,5 million de téléchargements revendiqués) est à surveiller pour évaluer la viabilité d'un service comparable pour les membres ACL roulant en électrique.",
+    "La généralisation de la vignette autoroutière 100 % numérique en Autriche, déjà actée depuis le 1er décembre 2026, pourrait inspirer une réflexion sur la dématérialisation complète d'autres dispositifs similaires utilisés par les membres ACL en déplacement transfrontalier.",
+    "La hausse documentée des pannes de batterie traitées par l'ANWB Wegenwacht est un indicateur avancé à suivre pour anticiper une évolution comparable des interventions de dépannage de l'ACL avec la progression du parc électrique luxembourgeois.",
+    "La controverse naissante de l'AA sur la \"loterie des prix\" du carburant selon le code postal au Royaume-Uni est à surveiller pour vérifier si une problématique de disparité territoriale similaire existe sur le marché luxembourgeois.",
+    "La stabilité persistante de la part des accidents mortels liés à un choc contre un obstacle en bord de route en Belgique (29 % en 2025) mérite une vérification croisée avec les statistiques luxembourgeoises pour objectiver un éventuel plaidoyer sur des routes plus pardonnantes."
   ]
 }
