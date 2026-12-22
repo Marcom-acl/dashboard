@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "next_edition": "",
   "editions": [
     {
@@ -565,26 +565,85 @@
     {
       "date": "2026-12-21",
       "label": "Semaine du 2026-12-21"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "Semaine du 2026-12-22"
     }
   ],
   "items": [
     {
-      "id": "2026-12-21-saaskia-web-DK95sB",
-      "club": "paperjam.lu",
+      "id": "2026-12-22-saaskia-web-SFsPRx",
+      "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Article sur la capacité des voitures électriques à alimenter déjà un domicile, présenté comme une option concrète pour les propriétaires de véhicules électriques.",
+      "badge": "NOTABLE",
+      "content": "Article pratique sur la durée de trajet nécessaire pour parcourir 1 000 km en voiture électrique pendant les fêtes de Noël. Classé « ACL » dans SAASKIA, sans mention explicite d'ACL dans le titre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797839351.8419.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797839351.8419.pdf",
-      "date": "2026-12-21"
+      "url": "https://saaskia.keepcontact.lu/data/files/1797919545.3599.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919545.3599.pdf",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-saaskia-web-OXUu4J",
+      "club": "infos.rtl.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Article consacré à la liaison Lauterborn-Echternach, sujet de mobilité à vérifier dans le corps de l'article.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797919607.4577.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919607.4577.pdf",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-saaskia-web-tLVJkI",
+      "club": "100komma7.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "L'autorité de la concurrence soupçonne des sociétés de bus d'adopter des comportements anticoncurrentiels.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797919634.4848.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919634.4848.pdf",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-saaskia-web-xFvnxT",
+      "club": "lequotidien.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Les opposants au contournement de Bascharage restent mobilisés malgré l'avancement du projet routier.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797919712.4992.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919712.4992.pdf",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-saaskia-web-pyNYxk",
+      "club": "Tageblatt",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Nouvel aménagement visuel d'un passage piéton, sujet relevant de la sécurité routière pour les piétons.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797919745.5615.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919745.5615.pdf",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-saaskia-web-yYjA0I",
+      "club": "L'Essentiel",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Les communes font du doublement de l'avenue de l'Europe une priorité d'aménagement routier.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797919810.449.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919810.449.pdf",
+      "date": "2026-12-22"
     },
     {
       "id": "2026-12-21-saaskia-web-xICbYg",
       "club": "paperjam.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Article consacré à une société présentée comme étant au service des automobilistes luxembourgeois, dans la catégorie mobilité. Le titre ne mentionne pas l'ACL ; une vérification du contenu complet est recommandée.",
+      "content": "Portrait d'une entreprise présentée comme au service des automobilistes luxembourgeois, à vérifier pour un lien éventuel avec l'ACL.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797839376.3542.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797839376.3542.pdf",
@@ -595,10 +654,43 @@
       "club": "infos.rtl.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Dossier sur le salaire, la fiscalité et les transports, abordant les enjeux de mobilité et de politique au Luxembourg.",
+      "content": "Article abordant les salaires, les taxes et les transports, avec en toile de fond le coût de la mobilité pour les ménages.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797836021.965.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797836021.965.pdf",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-saaskia-web-05zxeh",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le début imminent des travaux du contournement de Bascharage est annoncé.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797832901.6281.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797832901.6281.pdf",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-saaskia-web-ZxpvX1",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Une campagne de prévention dotée de 21 000 euros vise à avertir les conducteurs, sujet de sécurité routière.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797832759.7872.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797832759.7872.pdf",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "2026-12-21-saaskia-web-DK95sB",
+      "club": "paperjam.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Article sur la capacité des voitures électriques à alimenter déjà un domicile, présenté comme une option concrète pour les propriétaires de véhicules électriques.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797839351.8419.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797839351.8419.pdf",
       "date": "2026-12-21"
     },
     {
@@ -613,26 +705,114 @@
       "date": "2026-12-21"
     },
     {
-      "id": "2026-12-21-saaskia-web-05zxeh",
-      "club": "Le Quotidien",
+      "id": "2026-12-20-saaskia-web-MXAkFB",
+      "club": "Letzebuerghoje.lu",
       "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Annonce du début imminent des travaux du contournement de Bascharage, un projet routier structurant pour la mobilité locale.",
+      "badge": "NOTABLE",
+      "content": "Article sur l'intérêt croissant de la Chine pour le Luxembourg. Classé « ACL » dans SAASKIA, sans mention explicite d'ACL dans le titre.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797832901.6281.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797832901.6281.pdf",
-      "date": "2026-12-21"
+      "url": "https://saaskia.keepcontact.lu/data/files/1797795905.3298.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795905.3298.pdf",
+      "date": "2026-12-20"
     },
     {
-      "id": "2026-12-21-saaskia-web-ZxpvX1",
+      "id": "2026-12-20-saaskia-web-24IW9u",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "L'échangeur de Pontpierre sur l'autoroute devrait être achevé d'ici fin 2028.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797796214.0313.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797796214.0313.pdf",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-saaskia-web-7A0LAe",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le projet de loi relatif au nouveau pôle d'échanges de Hollerich a été adopté à la Chambre des députés.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797796192.2536.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797796192.2536.pdf",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-saaskia-web-GJtmlx",
       "club": "Le Quotidien",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Campagne de prévention routière dotée de 21 000 euros destinée à avertir les conducteurs, en lien avec la sécurité routière au Luxembourg.",
+      "content": "La Chambre des députés valide plusieurs projets concernant la mobilité et la jeunesse.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797832759.7872.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797832759.7872.pdf",
-      "date": "2026-12-21"
+      "url": "https://saaskia.keepcontact.lu/data/files/1797796087.1381.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797796087.1381.pdf",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-saaskia-web-029tiC",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Les élus locaux réagissent, entre enthousiasme et scepticisme, à l'idée d'un tram dans le nord du pays.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797795869.37.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795869.37.pdf",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-saaskia-web-j44Px7",
+      "club": "lequotidien.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Le début imminent des travaux du contournement de Bascharage est annoncé (version web).",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797795852.3411.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795852.3411.pdf",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-saaskia-web-vZ6lRO",
+      "club": "lesfrontaliers.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "Une enveloppe de 21 000 euros est allouée à une campagne de prévention au Luxembourg, relevant de la sécurité routière.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797795833.6623.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795833.6623.pdf",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-saaskia-web-SvnSry",
+      "club": "diegrenzgaenger.lu",
+      "category": "Veille presse LU",
+      "badge": "SURVEILLER",
+      "content": "La Chambre des députés donne son feu vert à trois grands projets : l'A4, le financement de TICE et la gare de Hollerich.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797795795.686.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795795.686.pdf",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-saaskia-web-Xx11Oi",
+      "club": "Le Quotidien",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Les États-Unis bloquent l'arrivée des voitures chinoises sur leur marché, un enjeu pour l'industrie automobile mondiale.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797796144.8072.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797796144.8072.pdf",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-saaskia-web-w9Rlof",
+      "club": "virgule.lu (Wort.lu/FR)",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "La marque de véhicules électriques premium Zeekr arrive au Luxembourg via le concessionnaire Louyet.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797795923.9581.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795923.9581.pdf",
+      "date": "2026-12-20"
     },
     {
       "id": "2026-12-20-saaskia-web-sCTETd",
@@ -646,50 +826,6 @@
       "date": "2026-12-20"
     },
     {
-      "id": "2026-12-20-saaskia-web-24IW9u",
-      "club": "lessentiel.lu FR",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Information sur l'échangeur de Pontpierre sur l'autoroute, dont l'achèvement est prévu d'ici fin 2028.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797796214.0313.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797796214.0313.pdf",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "2026-12-20-saaskia-web-7A0LAe",
-      "club": "virgule.lu (Wort.lu/FR)",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Adoption à la Chambre des députés du projet de loi relatif au nouveau pôle d'échanges de Hollerich, infrastructure de transport multimodal.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797796192.2536.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797796192.2536.pdf",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "2026-12-20-saaskia-web-Xx11Oi",
-      "club": "Le Quotidien",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Les États-Unis annoncent des restrictions contre les voitures chinoises, un sujet qui touche au marché automobile international et européen.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797796144.8072.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797796144.8072.pdf",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "2026-12-20-saaskia-web-GJtmlx",
-      "club": "Le Quotidien",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "La Chambre des députés valide plusieurs projets dans les domaines de la mobilité et de la jeunesse.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797796087.1381.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797796087.1381.pdf",
-      "date": "2026-12-20"
-    },
-    {
       "id": "2026-12-20-saaskia-web-luk1us",
       "club": "Zeitung zum Lëtzebuerger Vollek",
       "category": "Veille presse LU",
@@ -698,72 +834,6 @@
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797795962.2149.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795962.2149.pdf",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "2026-12-20-saaskia-web-w9Rlof",
-      "club": "virgule.lu (Wort.lu/FR)",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Arrivée de la marque chinoise de véhicules électriques premium Zeekr au Luxembourg via le concessionnaire Louyet.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797795923.9581.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795923.9581.pdf",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "2026-12-20-saaskia-web-MXAkFB",
-      "club": "Letzebuerghoje.lu",
-      "category": "Veille presse LU",
-      "badge": "INFO",
-      "content": "Article sur l'intérêt croissant de la Chine pour le Luxembourg. Classé dans la catégorie ACL dans SAASKIA, mais le titre ne cite pas l'ACL.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797795905.3298.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795905.3298.pdf",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "2026-12-20-saaskia-web-029tiC",
-      "club": "virgule.lu (Wort.lu/FR)",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Réactions des élus locaux à l'idée d'un tramway dans le nord du pays, projet de transport public structurant.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797795869.37.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795869.37.pdf",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "2026-12-20-saaskia-web-j44Px7",
-      "club": "lequotidien.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Annonce du début imminent des travaux du contournement de Bascharage (doublon de la coupure [5], autre source).",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797795852.3411.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795852.3411.pdf",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "2026-12-20-saaskia-web-vZ6lRO",
-      "club": "lesfrontaliers.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "Campagne de prévention de 21 000 euros au Luxembourg visant les battues, en lien avec la sécurité routière (sujet proche de la coupure [6]).",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797795833.6623.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795833.6623.pdf",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "2026-12-20-saaskia-web-SvnSry",
-      "club": "diegrenzgaenger.lu",
-      "category": "Veille presse LU",
-      "badge": "SURVEILLER",
-      "content": "La Chambre des députés donne son feu vert à trois grands projets : l'autoroute A4, le financement de TICE et la gare de Hollerich.",
-      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
-      "url": "https://saaskia.keepcontact.lu/data/files/1797795795.686.pdf",
-      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797795795.686.pdf",
       "date": "2026-12-20"
     },
     {
