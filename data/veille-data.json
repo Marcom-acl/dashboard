@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "next_edition": "",
   "editions": [
     {
@@ -573,6 +573,10 @@
     {
       "date": "2026-12-23",
       "label": "Semaine du 2026-12-23"
+    },
+    {
+      "date": "2026-12-24",
+      "label": "Semaine du 2026-12-24"
     }
   ],
   "items": [
@@ -581,7 +585,7 @@
       "club": "lesfrontaliers.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Cinq ans après les inondations, la route voisine de Schiessentümpel attend toujours des travaux. Le dossier touche à la mobilité locale et à la résilience des infrastructures.",
+      "content": "Cinq ans après les inondations de Schiessentümpel, la route voisine attend toujours des travaux. Le dossier touche à l'infrastructure routière et à la gestion des risques.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1798005945.3472.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1798005945.3472.pdf",
@@ -592,10 +596,21 @@
       "club": "today.RTL.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Article annonçant des contrôles routiers (« road checks ») pour 2027. Le sujet relève de la sécurité routière.",
+      "content": "Article intitulé « Road checks in 2027 », classé mobilité. Le titre ne précise pas le contenu, probablement des contrôles routiers prévus pour 2027.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1798005906.4052.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1798005906.4052.pdf",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-saaskia-web-BcL98k",
+      "club": "chronicle.lu",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "L'IDEA demande un meilleur ciblage des mesures de soutien du Resilienzpak. Le sujet relève de la politique énergétique et sociale plutôt que de la mobilité.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1798005882.7314.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1798005882.7314.pdf",
       "date": "2026-12-23"
     },
     {
@@ -603,7 +618,7 @@
       "club": "lequotidien.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Le développement des compagnies low cost à l'aéroport du Findel est en forte progression. Il s'agit d'un sujet de mobilité aérienne au Luxembourg.",
+      "content": "Le développement des compagnies low cost à l'aéroport du Findel prend de l'ampleur. Le sujet concerne le transport aérien au Luxembourg.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1798005865.6175.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1798005865.6175.pdf",
@@ -614,10 +629,21 @@
       "club": "Le Quotidien",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Les communes ne bénéficieront pas de réductions sur l'achat de voitures électriques. Le sujet concerne les politiques de soutien à l'électromobilité.",
+      "content": "Les réductions sur les voitures électriques ne seront pas accordées aux communes. Le sujet touche à la politique de soutien à la mobilité électrique.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1798005823.6078.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1798005823.6078.pdf",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-saaskia-web-61nwii",
+      "club": "Zeitung zum Lëtzebuerger Vollek",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Éditorial classé mobilité, dont le titre générique ne permet pas d'identifier le sujet précis.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1798005761.2601.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1798005761.2601.pdf",
       "date": "2026-12-23"
     },
     {
@@ -625,7 +651,7 @@
       "club": "Revue",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Le feu vert est donné à de nouveaux systèmes d'aide à la conduite (assistance au conducteur). Le sujet touche à l'innovation automobile.",
+      "content": "Feu vert pour les systèmes d'assistance à la conduite, sujet lié aux technologies automobiles et à la sécurité des véhicules.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1798005704.1022.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1798005704.1022.pdf",
@@ -636,7 +662,7 @@
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Le Resilienzpak est jugé insuffisamment adapté aux ménages les plus touchés par la hausse des prix de l'énergie. Le sujet relève de la politique énergétique et sociale.",
+      "content": "Le Resilienzpak ne répondrait pas suffisamment aux ménages les plus touchés par la hausse des prix de l'énergie. Le sujet relève de la politique énergétique.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797925782.2217.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797925782.2217.pdf",
@@ -647,7 +673,7 @@
       "club": "virgule.lu (Wort.lu/FR)",
       "category": "Veille presse LU",
       "badge": "NOTABLE",
-      "content": "Article pratique sur l'autonomie d'une voiture électrique pour un trajet de 1 000 km à Noël. La catégorie « ACL » indique une mention de l'ACL dans le contenu, à vérifier.",
+      "content": "Article classé dans la catégorie ACL sur la préparation d'un trajet de 1 000 km en voiture électrique pendant les fêtes de Noël et l'estimation de la durée à prévoir. Le titre ne mentionne pas explicitement ACL.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797919545.3599.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919545.3599.pdf",
@@ -658,7 +684,7 @@
       "club": "infos.rtl.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Le dossier Lauterborn-Echternach concerne une liaison routière ou de transport entre ces localités. Le sujet relève de la mobilité régionale.",
+      "content": "Article sur le projet Lauterborn-Echternach, classé mobilité. Le titre ne précise pas l'objet exact du dossier, probablement un aménagement routier ou de transport.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797919607.4577.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919607.4577.pdf",
@@ -669,7 +695,7 @@
       "club": "100komma7.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "L'Autorité de la concurrence soupçonne des compagnies de bus de comportements anticoncurrentiels. Le sujet touche au transport public routier.",
+      "content": "L'Autorité de la concurrence soupçonne des opérateurs de bus de adopter des pratiques anticoncurrentielles. Le sujet concerne le transport public au Luxembourg.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797919634.4848.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919634.4848.pdf",
@@ -680,10 +706,21 @@
       "club": "today.RTL.lu",
       "category": "Veille presse LU",
       "badge": "INFO",
-      "content": "Article sur l'industrie automobile (« car manufacturing ») traitant d'aspects politiques. Le sujet concerne le marché auto au Luxembourg ou en Europe.",
+      "content": "Article sur l'industrie automobile (« Car manufacturing ») traitant d'enjeux économiques et politiques du secteur.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797919659.832.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919659.832.pdf",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-saaskia-web-z6lIzo",
+      "club": "lessentiel.lu FR",
+      "category": "Veille presse LU",
+      "badge": "INFO",
+      "content": "Luxair prévoit prochainement le Wi-Fi à bord de ses avions. Le sujet concerne le transport aérien, sans lien direct avec la mobilité routière.",
+      "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
+      "url": "https://saaskia.keepcontact.lu/data/files/1797919689.8881.pdf",
+      "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919689.8881.pdf",
       "date": "2026-12-22"
     },
     {
@@ -691,7 +728,7 @@
       "club": "lequotidien.lu",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Les opposants au contournement de Bascharage refusent d'abandonner leur combat. Le dossier concerne un projet routier structurant pour la mobilité nationale.",
+      "content": "Les opposants au projet de contournement de Bascharage maintiennent leur position. Le dossier touche à l'infrastructure routière et à la mobilité locale.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797919712.4992.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919712.4992.pdf",
@@ -702,7 +739,7 @@
       "club": "Tageblatt",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Une nouvelle image est installée sur un passage piéton (« Zebrastreifen »). Le sujet relève de la sécurité routière et de la sécurité des piétons.",
+      "content": "Nouveau visuel installé sur un passage piéton. Le sujet relève de la sécurité routière et de l'aménagement de la voirie.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797919745.5615.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919745.5615.pdf",
@@ -713,7 +750,7 @@
       "club": "L'Essentiel",
       "category": "Veille presse LU",
       "badge": "SURVEILLER",
-      "content": "Les communes font du doublement de l'avenue de l'Europe une priorité. Le projet relève de la mobilité urbaine et des infrastructures routières.",
+      "content": "Le doublement de l'avenue de l'Europe est jugé prioritaire par les communes. Le dossier concerne l'infrastructure routière et la mobilité locale.",
       "relevance": "Article de veille presse — secteur automobile et mobilité luxembourgeois.",
       "url": "https://saaskia.keepcontact.lu/data/files/1797919810.449.pdf",
       "pdf_url": "https://saaskia.keepcontact.lu/data/files/1797919810.449.pdf",
