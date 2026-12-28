@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25",
-  "next_edition": "",
+  "generated_at": "2026-12-28",
+  "next_edition": "2027-01-04",
   "editions": [
     {
       "date": "2026-07-16",
@@ -581,9 +581,83 @@
     {
       "date": "2026-12-25",
       "label": "Semaine du 2026-12-25"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "Semaine du 2026-12-28"
     }
   ],
   "items": [
+    {
+      "id": "2026-12-28-tcs-1",
+      "date": "2026-06-19",
+      "club": "TCS",
+      "category": "Mobilité",
+      "content": "Le TCS a intégré à son sociétariat le plus récent un service de Wallbox-Assistance : en cas de panne de la borne de recharge à domicile, les membres reçoivent une borne de remplacement en prêt jusqu'à la réparation de la leur ; les membres inscrits avant 2018 peuvent demander à en bénéficier.",
+      "relevance": "Service différenciant pour les membres roulant en électrique à domicile ; piste concrète pour l'ACL face à la croissance du parc VE au Luxembourg : une assistance de remplacement de borne pourrait devenir un argument de sociétariat.",
+      "badge": "SURVEILLER",
+      "url": "https://www.tcs.ch/fr/societariat-avantages/societariats/wallbox-assistance.php"
+    },
+    {
+      "id": "2026-12-28-rac-1",
+      "date": "2026-11-01",
+      "club": "RAC",
+      "category": "EU",
+      "content": "RAC Insurance a été élue Car Insurance Provider of the Year aux Moneyfacts Awards 2026, pour la 5e année consécutive (titre détenu chaque année depuis 2022, et une première fois en 2019), sur la base de retours de centaines de milliers de consommateurs combinés à une analyse d'experts.",
+      "relevance": "Signal de solidité de l'image de marque RAC sur l'assurance automobile ; repère de notoriété sectorielle utile pour un club proposant une offre d'assurance comparable.",
+      "badge": "INFO",
+      "url": "https://media.rac.co.uk/rac-wins-moneyfacts-car-insurance-provider-of-year-for-fifth-year-in-a-row"
+    },
+    {
+      "id": "2026-12-28-anwb-1",
+      "date": "2026-11-01",
+      "club": "ANWB",
+      "category": "Mobilité",
+      "content": "Le 10e Elektrisch Rijden Monitor de l'ANWB confirme qu'en septembre 2026, pour la première fois, plus de 50 % des voitures neuves vendues aux Pays-Bas étaient 100 % électriques (745 000 véhicules électriques au total) ; l'enquête, menée auprès de 2 324 personnes dont 551 conducteurs de VE, montre aussi un écart croissant entre partisans et opposants du tout-électrique depuis 2017.",
+      "relevance": "Signal fort de bascule rapide du marché vers l'électrique dans un pays comparable ; question pour l'ACL : à quel rythme anticiper une bascule similaire au Luxembourg dans l'offre de services aux membres (recharge, assistance VE) ?",
+      "badge": "NOTABLE",
+      "url": "https://www.anwb.nl/belangenbehartiging/duurzaam/elektrisch-rijden-monitor-2026"
+    },
+    {
+      "id": "2026-12-28-anwb-2",
+      "date": "2026-10-01",
+      "club": "ANWB",
+      "category": "Mobilité",
+      "content": "Le nombre de clients actifs de la carte de recharge ANWB Laadpas est passé de 121 000 en 2024 à 263 000 en 2026, avec 4,8 millions de sessions de recharge réalisées cet été, selon une enquête ANWB publiée en octobre 2026.",
+      "relevance": "Illustre la vitesse d'adoption des services de recharge par abonnement chez un club voisin ; tendance à suivre pour calibrer une éventuelle offre ACL de carte de recharge multi-opérateurs.",
+      "badge": "SURVEILLER",
+      "url": "https://www.anwb.nl/auto/nieuws/2026/oktober/laadpasonderzoek-zomervakantie-2026"
+    },
+    {
+      "id": "2026-12-28-touring-1",
+      "date": "2026-09-01",
+      "club": "Touring Belgique",
+      "category": "EU",
+      "content": "Touring Belgique dresse un bilan positif de l'été 2026, avec environ 8 % de dossiers d'assistance supplémentaires en juillet 2026 par rapport à juillet 2025 et une saison qualifiée de bien maîtrisée malgré une fin d'été plus chargée.",
+      "relevance": "Indicateur d'activité opérationnelle utile en comparatif pour situer la charge de l'assistance routière ACL lors des pics de vacances au Luxembourg.",
+      "badge": "INFO",
+      "url": "https://www.touring.be/fr/node/6217"
+    },
+    {
+      "id": "2026-12-28-oeamtc-1",
+      "date": "2026-12-15",
+      "club": "ÖAMTC",
+      "category": "EU",
+      "content": "Dans le 2e volet de sa série Was ändert sich 2027, l'ÖAMTC détaille les changements juridiques à venir en Autriche : uniformisation des amendes routières, poursuite transfrontalière des infractions au niveau européen (directive CBE (UE) 2024/3237, transposition attendue pour juillet 2027) et extension du permis B aux véhicules électriques utilitaires jusqu'à 4,25 tonnes.",
+      "relevance": "Le relèvement du seuil de permis B pour les utilitaires électriques et l'harmonisation transfrontalière des infractions routières sont deux pistes réglementaires que l'ACL pourrait relayer auprès de ses membres professionnels et transfrontaliers.",
+      "badge": "SURVEILLER",
+      "url": "https://www.oeamtc.at/presse/oeamtc-was-aendert-sich-2027-im-oesterreichischen-strassenverkehr-teil-2-recht-91148050"
+    },
+    {
+      "id": "2026-12-28-oeamtc-2",
+      "date": "2026-12-15",
+      "club": "ÖAMTC",
+      "category": "Mobilité",
+      "content": "Le 3e volet Was ändert sich 2027 de l'ÖAMTC recense les évolutions techniques 2027 : nouveaux intervalles de contrôle technique (système 4-2-2-2-1 dès mai 2027), généralisation du Battery Pass, de l'eCall nouvelle génération, de la norme Euro 7, et nouvelles exigences de communication véhicule-borne pour les points de recharge installés ou rénovés dès janvier 2027.",
+      "relevance": "Panorama réglementaire 2027 directement transposable à la communication ACL sur le contrôle technique et les nouvelles obligations de recharge électrique au Luxembourg.",
+      "badge": "SURVEILLER",
+      "url": "https://www.oeamtc.at/presse/oeamtc-was-aendert-sich-2027-im-oesterreichischen-strassenverkehr-teil-3-technik-91148052"
+    },
     {
       "id": "2026-12-23-saaskia-web-qPrBjP",
       "club": "lesfrontaliers.lu",
@@ -14498,17 +14572,16 @@
     }
   ],
   "trends": [
-    "Les communications saisonnières chiffrées de fin d'année se généralisent (ADAC, RAC, AA, ACI, ANWB) : prévisions de trafic de Noël et suivis de prix carburant occupent l'espace médiatique de la quasi-totalité des clubs européens surveillés cette semaine.",
-    "La digitalisation complète des vignettes autoroutières se confirme : l'Autriche a supprimé au 1er décembre 2026 la vignette autocollante physique au profit du tout-numérique, relayé indépendamment par l'ADAC et l'ANWB, signe d'un changement réglementaire désormais bien installé chez les clubs voisins.",
-    "L'électrification continue de transformer les services cœur de métier des clubs : le TCS publie un bilan chiffré de l'électromobilité suisse (40 % des nouvelles immatriculations), l'ANWB documente la hausse des pannes de batterie traitées par son service de dépannage Wegenwacht, et Roole intègre un planificateur d'itinéraire électrique coconçu avec un organisme de recherche public dans son application de navigation gratuite.",
-    "La transparence tarifaire des carburants devient un sujet de communication à part entière outre-Manche : l'AA dénonce une \"loterie des prix\" selon le code postal pendant que le RAC documente une baisse record en novembre, deux approches différentes du même sujet par deux clubs concurrents sur un même marché.",
-    "Les données chiffrées de sécurité routière restent un pilier de la communication institutionnelle des clubs (Touring Belgique sur la conduite sous stupéfiants, RACE sur la certification qualité de son service d'assistance), illustrant un usage constant du chiffre comme outil de crédibilité."
+    "Généralisation des services dédiés à la recharge électrique à domicile (TCS Wallbox-Assistance, ANWB Laadpas) comme nouveau standard de sociétariat.",
+    "Franchissement du seuil des 50 % de ventes de véhicules neufs 100 % électriques aux Pays-Bas, signe d'une bascule rapide du marché nord-européen.",
+    "Densification du cadre réglementaire européen pour 2027 (contrôle technique, infrastructures de recharge, répression transfrontalière des infractions) vulgarisée par les clubs (ÖAMTC).",
+    "Les indicateurs d'activité estivale et les distinctions sectorielles (assurance) restent des leviers de communication récurrents pour valoriser la performance et la notoriété des clubs (Touring Belgique, RAC).",
+    "Croissance rapide de la base d'abonnés aux cartes de recharge électrique chez les clubs du nord de l'Europe, signal avancé d'une demande comparable à terme au Luxembourg (ANWB)."
   ],
   "signals": [
-    "L'intégration par Roole d'un planificateur d'itinéraire électrique développé avec IFPEN dans une application de navigation gratuite (1,5 million de téléchargements revendiqués) est à surveiller pour évaluer la viabilité d'un service comparable pour les membres ACL roulant en électrique.",
-    "La généralisation de la vignette autoroutière 100 % numérique en Autriche, déjà actée depuis le 1er décembre 2026, pourrait inspirer une réflexion sur la dématérialisation complète d'autres dispositifs similaires utilisés par les membres ACL en déplacement transfrontalier.",
-    "La hausse documentée des pannes de batterie traitées par l'ANWB Wegenwacht est un indicateur avancé à suivre pour anticiper une évolution comparable des interventions de dépannage de l'ACL avec la progression du parc électrique luxembourgeois.",
-    "La controverse naissante de l'AA sur la \"loterie des prix\" du carburant selon le code postal au Royaume-Uni est à surveiller pour vérifier si une problématique de disparité territoriale similaire existe sur le marché luxembourgeois.",
-    "La stabilité persistante de la part des accidents mortels liés à un choc contre un obstacle en bord de route en Belgique (29 % en 2025) mérite une vérification croisée avec les statistiques luxembourgeoises pour objectiver un éventuel plaidoyer sur des routes plus pardonnantes."
+    "Relèvement du seuil de permis B (4,25 tonnes) pour les véhicules électriques utilitaires en Autriche, susceptible d'inspirer une évolution similaire au Luxembourg.",
+    "Montée en puissance du Battery Pass et de l'eCall nouvelle génération dans les obligations réglementaires européennes dès 2027, à anticiper dans la communication ACL.",
+    "Apparition de services d'assistance dédiés spécifiquement aux pannes de bornes de recharge à domicile (TCS), une niche de service encore absente de l'offre de la plupart des clubs.",
+    "Hausse des dossiers d'assistance médicale et des rapatriements à l'étranger chez Touring Belgique cet été, tendance à surveiller pour dimensionner les capacités d'assistance voyage de l'ACL."
   ]
 }
