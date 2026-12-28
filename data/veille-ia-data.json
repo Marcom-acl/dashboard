@@ -1,6 +1,156 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "items": [
+    {
+      "date": "2026-10-20",
+      "theme": "IA générative en marketing",
+      "titre": "Google lance un espace Gemini dédié aux petites entreprises",
+      "synthese": "Google a ajouté dans l'application Gemini un espace dédié aux propriétaires de petites entreprises, permettant de construire sa marque, d'analyser ses finances et de générer des visuels cohérents avec son identité. L'utilisateur peut importer son site, sa charte graphique, ses polices et ses couleurs pour définir un style ; Gemini utilise ensuite le modèle d'image Nano Banana 2.1 pour produire des visuels de campagne respectant ce style. L'outil propose aussi une connexion directe à Google Business Profile et des \"notebooks\" d'entreprise proactifs qui remontent des informations automatiquement. Le déploiement a commencé le 20 octobre 2026 et se poursuit progressivement dans le monde pour tous les utilisateurs de l'application Gemini. Séparément, Google a présenté lors de Google Marketing Live 2026 un agent unifié basé sur Gemini couvrant Google Ads, Analytics, Merchant Center et Google Marketing Platform, destiné à des annonceurs plus importants.",
+      "actionACL": "Tester gratuitement l'espace \"entreprise\" de l'application Gemini en important la charte graphique ACL (couleurs, polices) pour générer des visuels de campagne cohérents à moindre coût, en complément ou alternative à Canva. Vérifier les conditions d'utilisation des images générées avant toute diffusion publique.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "NOTABLE",
+      "sources": [
+        {
+          "name": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners/"
+        },
+        {
+          "name": "PYMNTS",
+          "url": "https://www.pymnts.com/google/2026/google-debuts-gemini-features-geared-to-small-businesses/"
+        },
+        {
+          "name": "Marketing4eCommerce",
+          "url": "https://marketing4ecommerce.net/en/google-gemini-ai-operations/"
+        },
+        {
+          "name": "TheTechOutlook",
+          "url": "https://www.thetechoutlook.com/new-release/software-apps/google-announces-new-gemini-tools-for-small-business-owners/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "IA générative en marketing",
+      "titre": "Salesforce ajoute Palmata, un outil de visibilité IA à Marketing Cloud",
+      "synthese": "Le 16 décembre 2026, Salesforce a étendu son portefeuille Marketing Cloud avec de nouveaux outils de découverte et des agents IA supplémentaires. Palmata suit la manière dont des assistants comme ChatGPT ou Gemini décrivent, comparent et classent une marque, puis suggère des modifications de contenu pour améliorer sa visibilité dans les réponses IA (AEO, Answer Engine Optimization). Listen Labs, Qualified Piper et Campaign Agent, déjà disponibles, ciblent respectivement l'écoute client, la qualification des leads et l'exécution de campagnes. Salesforce ajoute aussi un support du protocole MCP sur Marketing Cloud Next, Marketing Cloud Engagement, Palmata et Contentful, et prévoit une activation agentique de Data 360 en bêta pour février 2027. Ces annonces confirment que les éditeurs CRM orientent désormais leurs outils marketing vers l'optimisation pour les moteurs de réponse IA, et non plus seulement pour les moteurs de recherche classiques.",
+      "actionACL": "Surveiller comment ACL apparaît dans les réponses de ChatGPT, Gemini ou Claude sur des requêtes liées à l'assurance auto, au dépannage ou aux clubs automobiles au Luxembourg, sans attendre un outil payant type Palmata. Tester manuellement quelques requêtes types chaque trimestre et ajuster le contenu du site si la marque est absente ou mal décrite.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "SURVEILLER",
+      "sources": [
+        {
+          "name": "Salesforce Newsroom",
+          "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/"
+        },
+        {
+          "name": "CMSWire",
+          "url": "https://www.cmswire.com/digital-marketing/salesforce-marketing-cloud-gains-ai-discovery-agentic-tools/"
+        },
+        {
+          "name": "CIO.com",
+          "url": "https://www.cio.com/article/4261365/salesforce-unveils-new-marketing-cloud-portfolio-for-ai-era.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "theme": "CRM & member marketing",
+      "titre": "Emma et Windfall relient données donateurs et envois email/SMS",
+      "synthese": "Emma, plateforme d'email et SMS pour organisations à but non lucratif, et Windfall, spécialiste du renseignement donateur, ont annoncé un partenariat le 9 décembre 2026. L'intégration connecte les données d'intelligence donateur et de scoring IA de Windfall directement aux campagnes email et SMS d'Emma, sans export manuel entre systèmes. L'objectif est de permettre aux équipes de collecte de fonds de cibler leurs communications selon la capacité de don estimée et la probabilité d'engagement, plutôt que de gérer ces informations dans des outils séparés. Le partenariat vise en priorité les associations et fondations nord-américaines de taille moyenne qui utilisent déjà l'un des deux outils.",
+      "actionACL": "S'inspirer du principe, relier un score d'engagement ou de propension à des envois email automatisés, pour une future segmentation des communications membres ACL, indépendamment de l'éditeur retenu. Ne pas adopter Emma ou Windfall directement, ces outils ciblant le marché nord-américain du fundraising associatif.",
+      "horizon": "moyen terme (3-12 mois)",
+      "badge": "SURVEILLER",
+      "sources": [
+        {
+          "name": "MarTechEdge",
+          "url": "https://martechedge.com/news/emma-and-windfall-connect-donor-intelligence-to-email-and-sms-campaigns"
+        },
+        {
+          "name": "TechIntelPro",
+          "url": "https://techintelpro.com/news/marketing/ai/emma-and-windfall-partner-to-connect-donor-insights"
+        },
+        {
+          "name": "BriefGlance",
+          "url": "https://briefglance.com/articles/the-end-of-the-siloed-nonprofit-crm-emma-and-windfalls-new-ai-partnership"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "theme": "Social & Ads",
+      "titre": "Meta limite la recommandation des visuels IA non signalés",
+      "synthese": "Meta a annoncé le 2 décembre 2026 l'extension de ses règles de signalement de contenu IA aux images photoréalistes sur Instagram et Facebook, jusqu'ici réservées aux vidéos et audios réalistes. Les images que les utilisateurs pourraient confondre avec de vraies photos doivent désormais être signalées comme générées par IA ; à défaut, elles restent publiées mais perdent leur éligibilité aux recommandations (Explorer, Reels suggérés). Les créateurs sont notifiés lorsque leur contenu voit sa portée restreinte et peuvent faire appel ; les récidivistes risquent le blocage de tout leur profil des recommandations. Les illustrations stylisées, les dessins et les retouches IA mineures restent exemptés de signalement obligatoire. Instagram et l'application Edits avertissent désormais les créateurs avant publication lorsque des signaux IA sont détectés dans un fichier. Meta reconnaît que ses détections peuvent se tromper, y compris en signalant par erreur de vraies photos comme générées par IA.",
+      "actionACL": "Vérifier systématiquement si les visuels générés par IA utilisés dans les publications Instagram et Facebook d'ACL (via Gemini, Canva Magic Studio, etc.) doivent être signalés comme IA avant publication, pour ne pas perdre en portée. Sensibiliser l'équipe Marcom à ce nouveau risque de restriction de reach sur les contenus IA non étiquetés.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "NOTABLE",
+      "sources": [
+        {
+          "name": "CryptoBriefing",
+          "url": "https://cryptobriefing.com/meta-unlabeled-ai-content-instagram-recommendations"
+        },
+        {
+          "name": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/instagram-limits-recommendations-for-unlabeled-realistic-ai-9f9c209a"
+        },
+        {
+          "name": "WccfTech",
+          "url": "https://wccftech.com/instagram-declares-war-on-undisclosed-ai-generated-content-will-restrict-the-reach-of-posts-and-repeat-offenders/"
+        },
+        {
+          "name": "TechEnclave",
+          "url": "https://techenclave.com/news/items/instagram-will-stop-recommending-realistic-ai-images-and-videos-without-labels"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "theme": "Social & Ads",
+      "titre": "Nouveau benchmark Meta Ads 2026-2027 : CPC en baisse, CTR en hausse",
+      "synthese": "ContentStudio a publié le 26 décembre 2026 un comparatif des benchmarks publicitaires Meta 2026-2027, construit à partir de données WordStream et Triple Whale. Le CPC médian pour les campagnes de trafic s'établit à 0,60 dollar, en baisse de 14,3 % sur un an, tandis que le CTR moyen progresse à 1,93 %, soit une hausse de 12,9 % par rapport à l'année précédente. Pour les campagnes de génération de leads, le CPC recule de 6,25 % à 1,80 dollar. Côté e-commerce, Triple Whale situe le ROAS moyen à 1,89 (+0,8 % sur un an) et le CPA à 40,10 dollars (+4,7 %). Les chiffres varient fortement selon le secteur : le rapport cite la finance et l'assurance comme un secteur à CPC élevé (environ 0,86 dollar) et CTR faible (environ 1,46 %), un profil proche de celui d'ACL.",
+      "actionACL": "Utiliser ces benchmarks (CPC trafic environ 0,60 dollar, CTR environ 1,93 %, segment finance/assurance à environ 0,86 dollar de CPC) comme repère lors du prochain bilan trimestriel des campagnes Meta Ads d'ACL. Comparer en priorité sur le secteur assurance/services, plus proche de l'activité d'ACL que la moyenne tous secteurs confondus.",
+      "horizon": "court terme (0-3 mois)",
+      "badge": "INFO",
+      "sources": [
+        {
+          "name": "ContentStudio",
+          "url": "https://contentstudio.io/blog/meta-ads-benchmarks"
+        },
+        {
+          "name": "WordStream",
+          "url": "https://www.wordstream.com/blog/facebook-ads-benchmarks-2026"
+        },
+        {
+          "name": "Triple Whale",
+          "url": "https://triplewhale.com/blog/facebook-ads-benchmarks"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "theme": "Design & branding",
+      "titre": "Crédit Mutuel dévoile sa nouvelle identité visuelle nationale",
+      "synthese": "Le Crédit Mutuel a dévoilé le 4 décembre 2026 une nouvelle identité visuelle pour sa marque nationale, fruit de quinze mois de travail collectif entre les équipes internes et les agences W Conran Design (identité graphique), Havas Paris Seven (campagne) et Sixième Son (signature sonore). Le nom s'affiche désormais sur deux lignes dans une nouvelle typographie, mais les trois cercles historiques du logo sont conservés. La nouvelle identité ne concerne dans un premier temps que 17 fédérations du groupe sur l'ensemble du Crédit Mutuel, les différentes branches pouvant conserver des identités distinctes. Le déploiement complet sur l'ensemble des canaux (agences, cartes bancaires, communication) est prévu pour 2027, le logo n'apparaissant qu'à partir de décembre 2026. Selon France Transactions, ce changement ne nécessite aucune démarche des 5 millions de clients concernés ni renouvellement anticipé des moyens de paiement.",
+      "actionACL": "Retenir la méthode, quinze mois de travail, conservation d'un élément emblématique du logo pour la continuité, déploiement progressif sur plusieurs années, signature sonore dédiée, comme référence si l'ACL envisage un jour une évolution de son identité visuelle. Partager cet exemple avec la direction pour illustrer le temps et le budget nécessaires à une refonte de marque réussie pour une institution de taille comparable.",
+      "horizon": "long terme (12+ mois)",
+      "badge": "NOTABLE",
+      "sources": [
+        {
+          "name": "Crédit Mutuel (communiqué officiel)",
+          "url": "https://www.creditmutuel.fr/fr/actualites/nouveau-logo-credit-mutuel.html"
+        },
+        {
+          "name": "CBnews",
+          "url": "https://www.cbnews.fr/marques/florence-genon-catalot-credit-mutuel-toutes-nos-actions-sont-orientees-collectif"
+        },
+        {
+          "name": "CBnews",
+          "url": "https://www.cbnews.fr/node/105174"
+        },
+        {
+          "name": "MoneyVox",
+          "url": "https://www.moneyvox.fr/banque/actualites/111580/credit-mutuel-ce-qui-change-pour-le-logo-de-votre-banque"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "theme": "IA générative en marketing",
